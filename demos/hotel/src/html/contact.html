@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Contact | Mentron Hotel</title>
+    <meta
+      name="description"
+      content="Plan a stay, ask about private dining or prepare an enquiry for the Mentron hotel demo."
+    />
+    <!-- include mainhead.html"-->
+    <script defer src="../assets/js/hotel-contact.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="site">
+      <!-- include header.html"-->
+      <main id="main">
+        <section
+          class="hero about-hero hotel-contact-hero"
+          aria-labelledby="contact-title"
+        >
+          <img
+            src="../assets/images/interior.png"
+            alt="A warmly lit interior at Mentron"
+            fetchpriority="high"
+          />
+          <div class="hero-panel">
+            <span class="eyebrow">Contact Mentron</span>
+            <h1 id="contact-title">How can we help?</h1>
+            <p>
+              Ask about your stay, plan a dinner together or tell us what would
+              make your visit more comfortable.
+            </p>
+            <a class="button white" href="#enquiry"
+              >Prepare an enquiry
+              <i class="ri-arrow-down-line" aria-hidden="true"></i
+            ></a>
+          </div>
+        </section>
+
+        <section class="section container" aria-labelledby="contact-topics">
+          <h2 id="contact-topics">What are you planning?</h2>
+          <div class="row g-4 service-comforts">
+            <div class="col-md-4" data-contact-reveal>
+              <article>
+                <i class="ri-hotel-bed-line" aria-hidden="true"></i>
+                <h3>A stay at Mentron</h3>
+                <p>
+                  Compare rooms, check guest capacity and preview the cost of a
+                  stay.
+                </p>
+                <a class="text-button" href="rooms.html#plan-stay"
+                  >Open the stay planner
+                  <i class="ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+              </article>
+            </div>
+            <div class="col-md-4" data-contact-reveal>
+              <article>
+                <i class="ri-restaurant-line" aria-hidden="true"></i>
+                <h3>Private dining</h3>
+                <p>
+                  Explore the space and sample menus for a meal with friends or
+                  family.
+                </p>
+                <a class="text-button" href="eat-and-drink.html#private-dining"
+                  >Explore private dining
+                  <i class="ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+              </article>
+            </div>
+            <div class="col-md-4" data-contact-reveal>
+              <article>
+                <i class="ri-chat-smile-2-line" aria-hidden="true"></i>
+                <h3>Arrival or access</h3>
+                <p>
+                  Prepare questions about arrival times, room access or anything
+                  you need during your stay.
+                </p>
+                <a
+                  class="text-button"
+                  href="#enquiry"
+                  data-contact-topic="arrival"
+                  >Draft an arrival enquiry
+                  <i class="ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="enquiry"
+          class="section contact-enquiry"
+          aria-labelledby="enquiry-title"
+        >
+          <div class="container">
+            <div class="row g-5 align-items-start">
+              <div class="col-lg-4" data-contact-reveal>
+                <h2 id="enquiry-title">Tell us what you have in mind.</h2>
+                <p>
+                  Dates and guest count help when you’re asking about a stay or
+                  a gathering.
+                </p>
+                <div class="room-arrival">
+                  <span
+                    ><i class="ri-login-box-line" aria-hidden="true"></i> Check
+                    in from 3 pm</span
+                  >
+                  <span
+                    ><i class="ri-logout-box-line" aria-hidden="true"></i> Check
+                    out by 11 am</span
+                  >
+                </div>
+              </div>
+              <div class="col-lg-7 offset-lg-1">
+                <form
+                  id="hotel-enquiry"
+                  class="stay-form"
+                  aria-describedby="enquiry-note"
+                >
+                  <p id="enquiry-note">
+                    This demo prepares a draft in your browser. It does not send
+                    your details.
+                  </p>
+                  <div class="row g-3">
+                    <div class="col-sm-6">
+                      <label for="enquiry-name">Name</label>
+                      <input
+                        class="form-control"
+                        id="enquiry-name"
+                        autocomplete="name"
+                        maxlength="100"
+                        required
+                      />
+                    </div>
+                    <div class="col-sm-6">
+                      <label for="enquiry-email">Email address</label>
+                      <input
+                        class="form-control"
+                        id="enquiry-email"
+                        type="email"
+                        autocomplete="email"
+                        maxlength="254"
+                        required
+                      />
+                    </div>
+                    <div class="col-12">
+                      <label for="enquiry-topic"
+                        >What’s your enquiry about?</label
+                      >
+                      <select class="form-select" id="enquiry-topic" required>
+                        <option value="">Choose a topic</option>
+                        <option value="stay">Rooms and stays</option>
+                        <option value="dining">
+                          Dining and private events
+                        </option>
+                        <option value="arrival">
+                          Arrival and accessibility
+                        </option>
+                        <option value="other">Something else</option>
+                      </select>
+                    </div>
+                    <div class="col-12">
+                      <label for="enquiry-message">Message</label>
+                      <textarea
+                        class="form-control"
+                        id="enquiry-message"
+                        rows="5"
+                        maxlength="2000"
+                        required
+                      ></textarea>
+                    </div>
+                    <div class="col-12">
+                      <button
+                        class="button"
+                        type="submit"
+                        disabled
+                        id="prepare-enquiry"
+                      >
+                        Preview my enquiry
+                        <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                      </button>
+                    </div>
+                  </div>
+                  <noscript
+                    ><p class="mt-3 mb-0">
+                      Enable JavaScript to prepare a message draft.
+                    </p></noscript
+                  >
+                  <div class="contact-draft" id="enquiry-preview" hidden>
+                    <label for="enquiry-draft">Your draft</label>
+                    <textarea
+                      rows="6"
+                      id="enquiry-draft"
+                      class="form-control"
+                      readonly
+                    ></textarea>
+                    <button
+                      class="text-button mt-3"
+                      id="copy-enquiry"
+                      type="button"
+                    >
+                      Copy draft
+                      <i class="ri-file-copy-line" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                  <p
+                    class="contact-feedback"
+                    id="enquiry-status"
+                    role="status"
+                  ></p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="section container about-faq"
+          aria-labelledby="contact-faq-title"
+        >
+          <div class="row g-5">
+            <div class="col-lg-4" data-contact-reveal>
+              <h2 id="contact-faq-title">Before you get in touch</h2>
+            </div>
+            <div class="col-lg-7 offset-lg-1">
+              <div class="accordion" id="contact-questions">
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button
+                      type="button"
+                      class="accordion-button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#contact-answer-stay"
+                      aria-controls="contact-answer-stay"
+                      aria-expanded="true"
+                    >
+                      Can I check room prices for my dates?
+                    </button>
+                  </h3>
+                  <div
+                    id="contact-answer-stay"
+                    class="accordion-collapse collapse show"
+                    data-bs-parent="#contact-questions"
+                  >
+                    <div class="accordion-body">
+                      The
+                      <a href="rooms.html#plan-stay">stay planner</a> calculates
+                      a sample estimate using your dates and room selection.
+                      Live prices and availability are unavailable in this demo.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button
+                      type="button"
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#contact-answer-access"
+                      aria-controls="contact-answer-access"
+                      aria-expanded="false"
+                    >
+                      What should I include in an accessibility enquiry?
+                    </button>
+                  </h3>
+                  <div
+                    id="contact-answer-access"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#contact-questions"
+                  >
+                    <div class="accordion-body">
+                      Include practical details such as step-free access, lift
+                      access or bathroom layout. For a live booking, confirm the
+                      room features with the property before reserving.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <!-- include footer.html"-->
+    </div>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": [":root {\n  --health-ink: #096c68;\n  --health-deep: #113533;\n  --health-text: #202a28;\n  --health-muted: #536461;\n  --health-yellow: #ffeb72;\n  --health-paper: #fff;\n  --health-line: #e1e9e6;\n  --health-mint: #edf8f3;\n  --health-blue: #e6f5fa;\n  --health-peach: #fff3e1;\n  --health-rose: #f9eaf1;\n  --health-font: \"Inter\", system-ui, sans-serif;\n}\n"],
+  "mappings": "AAAA;AACE,gBAAA;AACA,iBAAA;AACA,iBAAA;AACA,kBAAA;AACA,mBAAA;AACA,kBAAA;AACA,iBAAA;AACA,iBAAA;AACA,iBAAA;AACA,kBAAA;AACA,iBAAA;AACA;IAAA,OAAA;IAAA,SAAA;IAAA;;",
+  "names": []
+}

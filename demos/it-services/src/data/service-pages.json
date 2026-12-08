@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "managed-it",
+    "title": "Managed IT support",
+    "kicker": "SUPPORT THAT STAYS WITH YOU",
+    "lead": "Everyday IT, handled with care.",
+    "description": "Give your people a responsive support team that knows their systems, solves the issue and keeps work moving. We manage the day-to-day while steadily improving the technology behind it.",
+    "image": "startup.png",
+    "imageAlt": "An IT specialist working alongside a business team",
+    "metric": "< 1 hr",
+    "metricLabel": "typical first response",
+    "features": [
+      { "icon": "ri-customer-service-2-line", "title": "A real helpdesk", "text": "Reach a person who can take ownership, explain the fix and keep you updated." },
+      { "icon": "ri-computer-line", "title": "Device care", "text": "Keep laptops, accounts and workplace tools secure, current and ready to use." },
+      { "icon": "ri-pulse-line", "title": "Proactive monitoring", "text": "Spot recurring issues early and resolve many of them before they disrupt a team." }
+    ],
+    "steps": [
+      { "title": "Understand your setup", "text": "We map your users, devices, applications and the support experience you need." },
+      { "title": "Make support simple", "text": "Your team gets clear ways to ask for help and a named group that knows the environment." },
+      { "title": "Improve as we go", "text": "We review recurring requests and make practical changes that reduce friction." }
+    ],
+    "faqs": [
+      { "question": "What does managed IT support include?", "answer": "It can include user helpdesk, endpoint management, monitoring, patching, Microsoft 365 support and ongoing service reviews. We agree the scope around your needs before work begins." },
+      { "question": "Can you support a hybrid or multi-site team?", "answer": "Yes. Support is delivered remotely with planned on-site visits where they add value, so people can get help across locations." },
+      { "question": "How do you handle urgent issues?", "answer": "Requests are triaged by impact and urgency, with a clear escalation path and regular updates while the issue is being resolved." }
+    ]
+  },
+  {
+    "slug": "cybersecurity",
+    "title": "Cybersecurity",
+    "kicker": "PROTECTION BUILT INTO THE EVERYDAY",
+    "lead": "Reduce risk. Build confidence.",
+    "description": "Practical security that protects your people, devices and data without making work harder. Get clear priorities, stronger controls and a response plan your team can use.",
+    "image": "workshop.png",
+    "imageAlt": "A security team reviewing a business protection plan",
+    "metric": "24/7",
+    "metricLabel": "monitoring options",
+    "features": [
+      { "icon": "ri-shield-check-line", "title": "Risk review", "text": "Understand your exposure and focus investment on the controls that matter most." },
+      { "icon": "ri-lock-password-line", "title": "Identity & devices", "text": "Strengthen access, endpoint protection and account recovery across your business." },
+      { "icon": "ri-alarm-warning-line", "title": "Incident readiness", "text": "Know who acts, what happens next and how to keep essential work running." }
+    ],
+    "steps": [
+      { "title": "Find the gaps", "text": "Review identities, devices, data flows and existing security policies." },
+      { "title": "Prioritise the controls", "text": "Create a phased plan that fits your risk profile, team and operating reality." },
+      { "title": "Keep watch and adapt", "text": "Monitor key signals, review changes and update your response plan over time." }
+    ],
+    "faqs": [
+      { "question": "Is cybersecurity only for large businesses?", "answer": "No. Smaller organisations are also targets and often have fewer internal resources. We right-size the controls to your team, data and obligations." },
+      { "question": "Can you help us prepare for a security incident?", "answer": "Yes. We can document roles, escalation, containment and recovery steps, then help your team understand how to use the plan." },
+      { "question": "Do you replace our existing security tools?", "answer": "Not by default. We first review what you already have and recommend changes only where they close a meaningful gap or simplify management." }
+    ]
+  },
+  {
+    "slug": "cloud-workplace",
+    "title": "Cloud & workplace",
+    "kicker": "A CONNECTED WORKPLACE, WHEREVER YOU ARE",
+    "lead": "Make your tools work together.",
+    "description": "Build a flexible, secure workplace with cloud services, Microsoft 365 and collaboration tools configured around how your people actually work.",
+    "image": "enterprise.png",
+    "imageAlt": "Colleagues collaborating in a modern cloud-connected workplace",
+    "metric": "One team",
+    "metricLabel": "from migration to support",
+    "features": [
+      { "icon": "ri-cloud-line", "title": "Cloud foundations", "text": "Plan, migrate and manage cloud workloads with security and continuity in mind." },
+      { "icon": "ri-team-line", "title": "Microsoft 365", "text": "Get more from email, Teams, SharePoint and identity with a thoughtful setup." },
+      { "icon": "ri-device-line", "title": "Hybrid work", "text": "Give staff reliable access to the files, devices and applications they need." }
+    ],
+    "steps": [
+      { "title": "Map the way you work", "text": "Understand applications, permissions, data and the moments where work gets stuck." },
+      { "title": "Design the environment", "text": "Agree a secure architecture, migration sequence and user communication plan." },
+      { "title": "Move and optimise", "text": "Deliver the transition with support at hand, then tune the environment as people use it." }
+    ],
+    "faqs": [
+      { "question": "Can you migrate us without disrupting business?", "answer": "We plan around critical workflows, validate the migration in stages and keep people informed so the change is predictable." },
+      { "question": "Do you support Microsoft 365?", "answer": "Yes. We can help with setup, identity, collaboration, security configuration, adoption and ongoing administration." },
+      { "question": "Can we keep some systems on-site?", "answer": "Yes. We design for your actual requirements, including hybrid environments where some workloads remain on-site." }
+    ]
+  },
+  {
+    "slug": "it-consulting",
+    "title": "IT consulting",
+    "kicker": "A CLEARER PLAN FOR WHAT COMES NEXT",
+    "lead": "Make technology a business advantage.",
+    "description": "Turn technology decisions into a practical roadmap. We help you assess what you have, choose what to change and sequence investment around your business priorities.",
+    "image": "boardroom.png",
+    "imageAlt": "Business and technology leaders planning a practical IT roadmap",
+    "metric": "90 days",
+    "metricLabel": "to a focused first roadmap",
+    "features": [
+      { "icon": "ri-route-line", "title": "Technology roadmap", "text": "Connect business goals to sequenced projects, owners and realistic investment." },
+      { "icon": "ri-funds-line", "title": "Cost clarity", "text": "Understand contracts, licences and infrastructure costs before renewal decisions." },
+      { "icon": "ri-focus-3-line", "title": "Independent guidance", "text": "Get recommendations grounded in your needs, with trade-offs explained plainly." }
+    ],
+    "steps": [
+      { "title": "Listen and assess", "text": "Bring together leadership priorities, user needs, risks and the current technology estate." },
+      { "title": "Set the direction", "text": "Compare options and agree the outcomes, sequence and measures that matter." },
+      { "title": "Deliver with ownership", "text": "Turn recommendations into accountable work, with support through selection and delivery." }
+    ],
+    "faqs": [
+      { "question": "Can you advise without taking over IT operations?", "answer": "Yes. Advisory work can be a focused engagement alongside your internal team, with clear deliverables and knowledge transfer." },
+      { "question": "What does an IT roadmap include?", "answer": "Typically a current-state view, prioritised initiatives, dependencies, indicative costs, owners and a delivery sequence tied to business outcomes." },
+      { "question": "Can you help with a specific project?", "answer": "Yes. We can support vendor selection, cloud migration, security improvement, infrastructure changes and other defined initiatives." }
+    ]
+  }
+]

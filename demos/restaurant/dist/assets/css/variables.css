@@ -1,0 +1,24 @@
+:root {
+  --rd-ink: #211b19;
+  --rd-muted: #776e68;
+  --rd-paper: #f5efe5;
+  --rd-cream: #fbf8f2;
+  --rd-line: #dfd6ca;
+  --rd-red: #a8323b;
+  --rd-gold: #b69a68;
+  --rd-rose: #f1e2e4;
+  --rd-night: #191514;
+  --rd-serif:
+    Cormorant Garamond,
+    Iowan Old Style,
+    Palatino Linotype,
+    Book Antiqua,
+    Georgia,
+    serif;
+  --rd-sans:
+    Inter Local,
+    Inter,
+    Arial,
+    sans-serif;
+}
+/*# sourceMappingURL=variables.css.map */

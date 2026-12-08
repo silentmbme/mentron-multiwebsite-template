@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": [":root {\n  --log-teal: #0a6970;\n  --log-teal-deep: #06474e;\n  --log-ink: #11383e;\n  --log-lime: #d9ff49;\n  --log-paper: #f7fbf8;\n  --log-mist: #e9f3ef;\n  --log-muted: #6a8584;\n  --log-display: \"Inter\", Arial, sans-serif;\n  --log-body: \"Inter\", Arial, sans-serif;\n}\n"],
+  "mappings": "AAAA;AACE,cAAA;AACA,mBAAA;AACA,aAAA;AACA,cAAA;AACA,eAAA;AACA,cAAA;AACA,eAAA;AACA;IAAA,OAAA;IAAA,KAAA;IAAA;AACA;IAAA,OAAA;IAAA,KAAA;IAAA;;",
+  "names": []
+}

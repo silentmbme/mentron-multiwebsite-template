@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 76" role="img" aria-labelledby="title">
+  <title id="title">Mentron</title>
+  <rect x="2" y="6" width="64" height="64" rx="15" fill="#e76d38"/>
+  <path d="M16 48V32l18-14 18 14v16M25 48V37h18v11M14 53h40M34 17v15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 18v10M47 23h10" fill="none" stroke="#ffcfb6" stroke-width="3" stroke-linecap="round"/>
+  <text x="84" y="52" fill="#fff" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-2.4">mentron</text>
+</svg>

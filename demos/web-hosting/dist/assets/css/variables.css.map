@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": [":root {\n  --wh-night: #101b17;\n  --wh-night-2: #17251f;\n  --wh-ink: #19241e;\n  --wh-muted: #718078;\n  --wh-paper: #f5f7ed;\n  --wh-white: #fff;\n  --wh-line: rgba(17, 40, 29, 0.13);\n  --wh-lime: #c5f322;\n  --wh-green: #1d6247;\n  --wh-display: \"Barlow Condensed\", Impact, sans-serif;\n  --wh-body: \"DM Sans\", Arial, sans-serif;\n  --wh-shell: 1420px;\n}\n"],
+  "mappings": "AAAA;AACE,cAAA;AACA,gBAAA;AACA,YAAA;AACA,cAAA;AACA,cAAA;AACA,cAAA;AACA,aAAA,KAAA,EAAA,EAAA,EAAA,EAAA,EAAA,EAAA;AACA,aAAA;AACA,cAAA;AACA;IAAA,kBAAA;IAAA,MAAA;IAAA;AACA;IAAA,SAAA;IAAA,KAAA;IAAA;AACA,cAAA;;",
+  "names": []
+}

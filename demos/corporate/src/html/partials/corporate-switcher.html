@@ -1,0 +1,310 @@
+<div
+  class="offcanvas offcanvas-end corporate-switcher"
+  tabindex="-1"
+  id="switcher-canvas"
+  aria-labelledby="corporateSwitcherLabel"
+  aria-describedby="corporateSwitcherDescription"
+>
+  <div class="offcanvas-header">
+    <div class="corporate-switcher__heading">
+      <span class="corporate-switcher__eyebrow"
+        ><i class="ri-sparkling-2-line" aria-hidden="true"></i> Live design
+        controls</span
+      >
+      <h5 class="offcanvas-title" id="corporateSwitcherLabel">Style Studio</h5>
+      <p id="corporateSwitcherDescription">
+        Personalize the page while you explore.
+      </p>
+    </div>
+    <button
+      type="button"
+      class="corporate-switcher__close"
+      data-bs-dismiss="offcanvas"
+      aria-label="Close"
+    >
+      <i class="ri-close-line"></i>
+    </button>
+  </div>
+  <div class="offcanvas-body">
+    <section class="corporate-switcher__section">
+      <div class="corporate-switcher__section-head">
+        <div>
+          <h6>Color palette</h6>
+          <p>Choose an accent for this demo.</p>
+        </div>
+      </div>
+      <div
+        class="corporate-preset-grid"
+        role="group"
+        aria-label="Color presets"
+      >
+        <button
+          type="button"
+          class="corporate-preset is-active"
+          data-corp-preset="teal"
+          aria-pressed="true"
+        >
+          <i style="--preset: #5b50f1" aria-hidden="true"></i
+          ><span>Violet</span>
+        </button>
+        <button
+          type="button"
+          class="corporate-preset"
+          data-corp-preset="navy"
+          aria-pressed="false"
+        >
+          <i style="--preset: #345a9b" aria-hidden="true"></i><span>Navy</span>
+        </button>
+        <button
+          type="button"
+          class="corporate-preset"
+          data-corp-preset="emerald"
+          aria-pressed="false"
+        >
+          <i style="--preset: #2f8065" aria-hidden="true"></i
+          ><span>Emerald</span>
+        </button>
+        <button
+          type="button"
+          class="corporate-preset"
+          data-corp-preset="wine"
+          aria-pressed="false"
+        >
+          <i style="--preset: #98536c" aria-hidden="true"></i><span>Wine</span>
+        </button>
+        <button
+          type="button"
+          class="corporate-preset"
+          data-corp-preset="graphite"
+          aria-pressed="false"
+        >
+          <i style="--preset: #646b73" aria-hidden="true"></i
+          ><span>Graphite</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="corporate-switcher__section">
+      <div class="corporate-switcher__section-head">
+        <div>
+          <h6>Appearance</h6>
+          <p>Set the canvas tone.</p>
+        </div>
+      </div>
+      <div class="corporate-segmented">
+        <label
+          ><input
+            type="radio"
+            name="theme-style"
+            id="switcher-light-theme"
+            checked
+          /><span
+            ><i class="ri-sun-line" aria-hidden="true"></i> Light</span
+          ></label
+        >
+        <label
+          ><input
+            type="radio"
+            name="theme-style"
+            id="switcher-dark-theme"
+          /><span
+            ><i class="ri-moon-line" aria-hidden="true"></i> Dark</span
+          ></label
+        >
+      </div>
+    </section>
+
+    <section class="corporate-switcher__section">
+      <div class="corporate-switcher__section-head">
+        <div>
+          <h6>Reading direction</h6>
+          <p>Set the page flow for your language.</p>
+        </div>
+      </div>
+      <div
+        class="corporate-segmented"
+        role="group"
+        aria-label="Page reading direction"
+      >
+        <label
+          ><input
+            type="radio"
+            id="switcher-ltr"
+            name="direction"
+            checked
+          /><span
+            ><i class="ri-text-direction-l" aria-hidden="true"></i> Left to
+            right</span
+          ></label
+        >
+        <label
+          ><input type="radio" id="switcher-rtl" name="direction" /><span
+            ><i class="ri-text-direction-r" aria-hidden="true"></i> Right to
+            left</span
+          ></label
+        >
+      </div>
+    </section>
+
+    <section class="corporate-switcher__section">
+      <div class="corporate-switcher__section-head">
+        <div>
+          <h6>Typography</h6>
+          <p>Pair a display face with a readable body.</p>
+        </div>
+      </div>
+      <label class="corporate-field"
+        ><span>Headings</span
+        ><select id="corp-heading-font">
+          <option value="jakarta" selected>Plus Jakarta Sans</option>
+          <option value="manrope">Manrope</option>
+          <option value="outfit">Outfit</option>
+          <option value="bricolage">Bricolage Grotesque</option>
+          <option value="space">Space Grotesk</option>
+          <option value="archivo">Archivo</option>
+          <option value="unbounded">Unbounded</option>
+        </select></label
+      >
+      <label class="corporate-field"
+        ><span>Body</span
+        ><select id="corp-body-font">
+          <option value="dm" selected>DM Sans</option>
+          <option value="manrope">Manrope</option>
+          <option value="archivo">Archivo</option>
+          <option value="outfit">Outfit</option>
+          <option value="space">Space Grotesk</option>
+        </select></label
+      >
+    </section>
+
+    <section class="corporate-switcher__section">
+      <div class="corporate-switcher__section-head">
+        <div>
+          <h6>Shape language</h6>
+          <p>Adjust surfaces and controls.</p>
+        </div>
+      </div>
+      <span class="corporate-control-label">Card corners</span>
+      <div
+        class="corporate-segmented corporate-segmented--four"
+        role="group"
+        aria-label="Corner style"
+      >
+        <label
+          ><input type="radio" name="corp-corners" value="square" /><span
+            >Square</span
+          ></label
+        >
+        <label
+          ><input type="radio" name="corp-corners" value="subtle" /><span
+            >Subtle</span
+          ></label
+        >
+        <label
+          ><input
+            type="radio"
+            name="corp-corners"
+            value="default"
+            checked
+          /><span>Default</span></label
+        >
+        <label
+          ><input type="radio" name="corp-corners" value="round" /><span
+            >Round</span
+          ></label
+        >
+      </div>
+    </section>
+
+    <section class="corporate-switcher__section">
+      <div class="corporate-switcher__section-head"><h6>Buttons</h6></div>
+      <p class="corporate-switcher__section-note">
+        Choose the edge style for calls to action.
+      </p>
+      <div
+        class="corporate-segmented corporate-segmented--three"
+        role="group"
+        aria-label="Button style"
+      >
+        <label
+          ><input type="radio" name="corp-buttons" value="square" /><span
+            >Square</span
+          ></label
+        >
+        <label
+          ><input
+            type="radio"
+            name="corp-buttons"
+            value="rounded"
+            checked
+          /><span>Rounded</span></label
+        >
+        <label
+          ><input type="radio" name="corp-buttons" value="pill" /><span
+            >Pill</span
+          ></label
+        >
+      </div>
+    </section>
+
+    <section class="corporate-switcher__section">
+      <div class="corporate-switcher__section-head">
+        <div>
+          <h6>Page rhythm</h6>
+          <p>Fine-tune width and vertical breathing room.</p>
+        </div>
+      </div>
+      <label class="corporate-range"
+        ><span
+          >Content width
+          <output id="corp-container-output">1200px</output></span
+        ><input
+          type="range"
+          id="corp-container-width"
+          min="1120"
+          max="1520"
+          step="40"
+          value="1200"
+      /></label>
+      <label class="corporate-range"
+        ><span
+          >Section spacing <output id="corp-spacing-output">112px</output></span
+        ><input
+          type="range"
+          id="corp-section-spacing"
+          min="80"
+          max="144"
+          step="8"
+          value="112"
+      /></label>
+    </section>
+
+    <div class="visually-hidden" aria-hidden="true">
+      <input
+        type="radio"
+        id="switcher-full-width"
+        name="layout-width"
+        checked
+      /><input type="radio" id="switcher-boxed" name="layout-width" />
+      <input
+        type="radio"
+        id="switcher-loader-enable"
+        name="page-loader"
+      /><input
+        type="radio"
+        id="switcher-loader-disable"
+        name="page-loader"
+        checked
+      />
+      <div class="theme-container-primary"></div>
+      <div class="pickr-container-primary"></div>
+      <div class="theme-container-background"></div>
+      <div class="pickr-container-background"></div>
+    </div>
+  </div>
+  <div class="corporate-switcher__footer">
+    <button type="button" id="corp-reset-style" class="corporate-reset">
+      <i class="ri-refresh-line" aria-hidden="true"></i> Reset style</button
+    ><span>Changes are saved in this browser.</span>
+  </div>
+</div>

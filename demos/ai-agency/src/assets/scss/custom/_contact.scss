@@ -1,0 +1,991 @@
+.ai-contact .neo-contact-link {
+  color: var(--ai-accent);
+}
+
+.neo-contact-hero {
+  padding: 5.8rem 0.35rem 0;
+  background: var(--ai-paper-soft, #f4f4f7);
+}
+.neo-contact-hero__stage {
+  position: relative;
+  min-height: 710px;
+  overflow: hidden;
+  padding: 6rem 0 5rem;
+  border-radius: 20px 20px 58px 20px;
+  background:
+    radial-gradient(
+      circle at 84% 8%,
+      color-mix(in srgb, var(--ai-accent) 30%, transparent),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 14% 90%,
+      rgba(var(--ai-accent-rgb), 0.12),
+      transparent 28%
+    ),
+    linear-gradient(135deg, #08040f, #180920 60%, #08040e);
+  color: #fff;
+}
+.neo-contact-hero__stage::before {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 68px 68px;
+  mask-image: linear-gradient(180deg, #000, transparent 88%);
+  content: "";
+}
+.neo-contact-hero__mesh {
+  position: absolute;
+  top: -20%;
+  right: -10%;
+  width: 620px;
+  height: 620px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 80px rgba(255, 255, 255, 0.018),
+    0 0 0 160px rgba(255, 255, 255, 0.012);
+}
+.neo-contact-hero__copy {
+  position: relative;
+  z-index: 2;
+}
+.neo-contact-hero__breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2.2rem;
+  color: #958a9d;
+  font-size: 0.8rem;
+}
+.neo-contact-hero__breadcrumb a {
+  color: #d4c8da;
+}
+.neo-contact-hero__copy h1 {
+  margin: 1.3rem 0 1.5rem;
+  font: 650 clamp(4rem, 6.2vw, 7rem) / 0.92 var(--ai-heading);
+  letter-spacing: -0.08em;
+}
+.neo-contact-hero__copy h1 em {
+  color: var(--ai-accent-light, var(--ai-accent-2));
+  font-style: normal;
+  font-weight: 500;
+}
+.neo-contact-hero__copy > p {
+  max-width: 680px;
+  color: #a9afaf;
+  font-size: 0.96rem;
+  line-height: 1.78;
+}
+.neo-contact-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.neo-contact-hero__email {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.45rem 0.9rem 0.45rem 0.45rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.055);
+  color: #fff;
+  backdrop-filter: blur(8px);
+  transition:
+    border-color 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+.neo-contact-hero__email > i {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--ai-accent) 18%, transparent);
+  color: var(--ai-accent-light, var(--ai-accent-2));
+}
+.neo-contact-hero__email span {
+  display: grid;
+  gap: 0.16rem;
+}
+.neo-contact-hero__email small {
+  color: #9f94a6;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+}
+.neo-contact-hero__email strong {
+  font: 700 0.84rem var(--ai-heading);
+}
+.neo-contact-hero__email:hover,
+.neo-contact-hero__email:focus-visible {
+  border-color: var(--ai-accent-light, var(--ai-accent-2));
+  background: color-mix(in srgb, var(--ai-accent) 16%, transparent);
+  color: #fff;
+  transform: translateY(-3px);
+}
+.neo-contact-hero__panel {
+  position: relative;
+  z-index: 2;
+  min-height: 505px;
+  overflow: hidden;
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 18px 58px 18px 18px;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.11),
+    rgba(255, 255, 255, 0.045)
+  );
+  box-shadow: 0 35px 90px rgba(0, 0, 0, 0.26);
+  backdrop-filter: blur(16px);
+}
+.neo-contact-hero__panel::after {
+  position: absolute;
+  right: -85px;
+  bottom: -85px;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--ai-accent) 28%, transparent),
+    transparent 68%
+  );
+  content: "";
+}
+.neo-contact-hero__panel > header {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.neo-contact-hero__panel > header span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--ai-accent-light, var(--ai-accent-2));
+  font: 700 0.68rem var(--ai-heading);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.neo-contact-hero__panel > header a {
+  color: rgba(255, 255, 255, 0.28);
+  font: 500 1.8rem var(--ai-heading);
+}
+.neo-contact-hero__panel h2 {
+  position: relative;
+  z-index: 1;
+  margin: 3.8rem 0 2rem;
+  color: #fff;
+  font: 650 2.15rem/1.04 var(--ai-heading);
+  letter-spacing: -0.05em;
+}
+.neo-contact-hero__panel-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem;
+}
+.neo-contact-hero__panel-grid > span {
+  display: grid;
+  min-height: 82px;
+  align-content: center;
+  gap: 0.35rem;
+  padding: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.035);
+}
+.neo-contact-hero__panel-grid small {
+  color: #998da0;
+  font-size: 0.66rem;
+  text-transform: uppercase;
+}
+.neo-contact-hero__panel-grid strong {
+  color: var(--ai-accent-light, var(--ai-accent-2));
+  font: 650 0.84rem/1.4 var(--ai-heading);
+}
+.neo-contact-hero__panel > footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.neo-contact-hero__panel > footer span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: #aea3c3;
+  font-size: 0.72rem;
+}
+.neo-contact-hero__panel > footer span i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #70edac;
+  box-shadow: 0 0 0 5px rgba(112, 237, 172, 0.09);
+}
+.neo-contact-hero__panel > footer a {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ai-accent-text, var(--ai-accent));
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+.neo-contact-hero__panel > footer a:hover,
+.neo-contact-hero__panel > footer a:focus-visible {
+  background: var(--ai-accent);
+  color: #fff;
+  transform: translate(2px, -2px);
+}
+
+.neo-contact-workspace {
+  background: #fff;
+}
+.neo-contact-form {
+  overflow: hidden;
+  padding: 2rem;
+  border: 1px solid var(--ai-accent-border, #e1d9e5);
+  border-radius: 20px;
+  background: linear-gradient(
+    145deg,
+    #fff,
+    var(--ai-accent-soft, color-mix(in srgb, var(--ai-accent) 10%, white))
+  );
+  box-shadow: 0 25px 70px rgba(42, 14, 60, 0.09);
+}
+.neo-contact-form__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1.4rem;
+  border-bottom: 1px solid var(--ai-accent-border, #e4dce7);
+}
+.neo-contact-form__head > span {
+  display: grid;
+  gap: 0.35rem;
+}
+.neo-contact-form__head small {
+  color: var(--ai-accent);
+  font: 700 0.7rem var(--ai-heading);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+.neo-contact-form__head strong {
+  color: #19101f;
+  font: 700 1.5rem var(--ai-heading);
+}
+.neo-contact-form__head > a {
+  color: #8d8491;
+  font: 600 0.67rem var(--ai-heading);
+}
+.neo-contact-form .form-label {
+  margin-bottom: 0.5rem;
+  color: #4a414f;
+  font: 650 0.82rem var(--ai-heading);
+}
+.neo-contact-form :is(.form-control, .form-select) {
+  min-height: 56px;
+  border: 1px solid var(--ai-accent-border, #dcd4e0);
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.82);
+  color: #1a1420;
+  font-size: 0.92rem;
+  box-shadow: none;
+}
+.neo-contact-form textarea.form-control {
+  min-height: 150px;
+  padding-top: 0.85rem;
+  resize: vertical;
+}
+.neo-contact-form :is(.form-control, .form-select):focus {
+  border-color: var(--ai-accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--ai-accent) 10%, transparent);
+}
+.neo-contact-form .form-control::placeholder {
+  color: #a29aa6;
+}
+.neo-contact-form__check {
+  padding: 0.9rem 1rem 0.9rem 2.65rem;
+  border: 1px solid var(--ai-accent-border, #e2dae6);
+  border-radius: 10px;
+  background: var(
+    --ai-accent-soft,
+    color-mix(in srgb, var(--ai-accent) 10%, white)
+  );
+}
+.neo-contact-form__check .form-check-input {
+  margin-left: -1.65rem;
+}
+.neo-contact-form__check .form-check-label {
+  color: #6f6674;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+.neo-contact-form__submit {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.4rem;
+}
+.neo-contact-form__submit > small {
+  max-width: 300px;
+  color: #8d8491;
+  font-size: 0.68rem;
+  line-height: 1.55;
+  text-align: right;
+}
+.neo-contact-form__success {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1rem 0 0;
+  border: 1px solid #a9e2cd;
+  border-radius: 11px;
+  background: #effaf4;
+  color: #25573d;
+  font-size: 0.8rem;
+}
+.neo-contact-form__success > i {
+  font-size: 1.3rem;
+}
+.neo-contact-form__success span {
+  display: grid;
+  gap: 0.2rem;
+}
+.neo-contact-form__success a {
+  color: var(--ai-accent-text, var(--ai-accent));
+  font-weight: 700;
+}
+.neo-contact-aside {
+  position: sticky;
+  top: 7.5rem;
+  padding: 2rem;
+  border-radius: 20px;
+  background:
+    radial-gradient(
+      circle at 100% 0,
+      color-mix(in srgb, var(--ai-accent) 23%, transparent),
+      transparent 28%
+    ),
+    #100718;
+  color: #fff;
+}
+.neo-contact-aside h2 {
+  margin: 1.3rem 0 1rem;
+  font: 650 2.2rem/1.05 var(--ai-heading);
+  letter-spacing: -0.055em;
+}
+.neo-contact-aside > p {
+  color: #aca1a1;
+  font-size: 0.9rem;
+  line-height: 1.75;
+}
+.neo-contact-aside ol {
+  display: grid;
+  gap: 0.65rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.neo-contact-aside li {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  align-items: start;
+  gap: 0.7rem;
+  padding: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.045);
+}
+.neo-contact-aside li > a {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--ai-accent) 16%, transparent);
+  color: var(--ai-accent-light, var(--ai-accent-2));
+  font: 700 0.66rem var(--ai-heading);
+}
+.neo-contact-aside li > span {
+  display: grid;
+  gap: 0.25rem;
+}
+.neo-contact-aside li strong {
+  font: 700 0.88rem var(--ai-heading);
+}
+.neo-contact-aside li small {
+  color: #a99fac;
+  font-size: 0.75rem;
+  line-height: 1.55;
+}
+.neo-contact-aside__direct {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 1.4rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.neo-contact-aside__direct > i {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 11px;
+  background: #fff;
+  color: var(--ai-accent-text, var(--ai-accent));
+}
+.neo-contact-aside__direct span {
+  display: grid;
+  gap: 0.2rem;
+}
+.neo-contact-aside__direct small {
+  color: #9e94a3;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+}
+.neo-contact-aside__direct a {
+  color: var(--ai-accent-light, var(--ai-accent-2));
+  font: 700 0.82rem var(--ai-heading);
+}
+
+.neo-contact-paths {
+  background:
+    radial-gradient(
+      circle at 100% 0,
+      color-mix(in srgb, var(--ai-accent) 10%, transparent),
+      transparent 28%
+    ),
+    var(--ai-paper-soft, #f4f4f7);
+}
+.neo-contact-paths__head {
+  margin-bottom: 3.2rem;
+}
+.neo-contact-paths__head .neo-title {
+  margin-bottom: 0;
+}
+.neo-contact-paths__head p {
+  margin: 0;
+  color: #746c79;
+  line-height: 1.75;
+}
+.neo-contact-path {
+  position: relative;
+  display: flex;
+  min-height: 330px;
+  height: 100%;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 1.5rem;
+  border: 1px solid var(--ai-accent-border, #e0d9e4);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #18101e;
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+.neo-contact-path::after {
+  position: absolute;
+  right: -50px;
+  bottom: -60px;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--ai-accent) 8%, transparent);
+  content: "";
+  transition: transform 0.3s ease;
+}
+.neo-contact-path > span {
+  color: #a99faf;
+  font: 650 0.7rem var(--ai-heading);
+}
+.neo-contact-path > i {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  margin: 3rem 0 1.3rem;
+  place-items: center;
+  border-radius: 14px;
+  background: var(
+    --ai-accent-soft,
+    color-mix(in srgb, var(--ai-accent) 10%, white)
+  );
+  color: var(--ai-accent);
+  font-size: 1.2rem;
+}
+.neo-contact-path h3 {
+  font: 700 1.02rem var(--ai-heading);
+}
+.neo-contact-path p {
+  color: #716976;
+  font-size: 0.85rem;
+  line-height: 1.68;
+}
+.neo-contact-path a {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: auto;
+  color: var(--ai-accent);
+  font: 700 0.72rem var(--ai-heading);
+}
+.neo-contact-path:hover,
+.neo-contact-path:focus-visible {
+  border-color: var(--ai-accent-light, var(--ai-accent-2));
+  box-shadow: 0 24px 55px rgba(43, 14, 59, 0.12);
+  color: #18101e;
+  transform: translateY(-7px);
+}
+.neo-contact-path:hover::after,
+.neo-contact-path:focus-visible::after {
+  transform: scale(1.25);
+}
+
+.neo-contact-map {
+  overflow: hidden;
+  background: #fff;
+}
+.neo-contact-map__head {
+  margin-bottom: 3.2rem;
+}
+.neo-contact-map__head .neo-title {
+  margin-bottom: 0;
+}
+.neo-contact-map__head p {
+  margin: 0;
+  color: #746c79;
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+.neo-contact-map__frame {
+  position: relative;
+  min-height: 610px;
+  overflow: hidden;
+  border: 1px solid var(--ai-accent-border, #ded7e2);
+  border-radius: 22px 22px 64px 22px;
+  background: var(--ai-paper-soft, #e9e6ea);
+  box-shadow: 0 30px 80px rgba(42, 14, 60, 0.12);
+}
+.neo-contact-map__frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(0.8) saturate(0.42) contrast(1.08);
+}
+.neo-contact-map__frame::after {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(13, 7, 18, 0.22), transparent 58%),
+    linear-gradient(0deg, rgba(255, 255, 255, 0.22), transparent 45%);
+  content: "";
+  pointer-events: none;
+}
+.neo-contact-map__grid {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+  background-size: 74px 74px;
+  mask-image: linear-gradient(90deg, #000, transparent 76%);
+  pointer-events: none;
+}
+.neo-contact-map__card {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: clamp(1.25rem, 4vw, 4rem);
+  width: min(390px, calc(100% - 2.5rem));
+  padding: 1.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px 42px 16px 16px;
+  background:
+    radial-gradient(
+      circle at 100% 0,
+      color-mix(in srgb, var(--ai-accent) 28%, transparent),
+      transparent 34%
+    ),
+    rgba(10, 5, 15, 0.94);
+  box-shadow: 0 30px 70px rgba(16, 5, 23, 0.28);
+  color: #fff;
+  transform: translateY(-54%);
+  backdrop-filter: blur(14px);
+}
+.neo-contact-map__card > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--ai-accent-light, var(--ai-accent-2));
+  font: 700 0.7rem var(--ai-heading);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.neo-contact-map__card > span i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #71edae;
+  box-shadow: 0 0 0 6px rgba(113, 237, 174, 0.1);
+}
+.neo-contact-map__card h3 {
+  margin: 1.3rem 0 0.85rem;
+  font: 700 1.75rem/1.08 var(--ai-heading);
+  letter-spacing: -0.045em;
+}
+.neo-contact-map__card > p {
+  margin-bottom: 1.4rem;
+  color: #aaa0ae;
+  font-size: 0.84rem;
+  line-height: 1.7;
+}
+.neo-contact-map__card > div {
+  display: grid;
+  gap: 0.5rem;
+}
+.neo-contact-map__card > div > span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.045);
+}
+.neo-contact-map__card small {
+  color: #918796;
+  font-size: 0.68rem;
+}
+.neo-contact-map__card strong {
+  color: var(--ai-accent-light, var(--ai-accent-2));
+  font: 650 0.76rem var(--ai-heading);
+}
+.neo-contact-map__card > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 1.4rem;
+  color: var(--ai-accent-light, var(--ai-accent-2));
+  font: 700 0.74rem var(--ai-heading);
+  transition:
+    color 0.25s ease,
+    gap 0.25s ease;
+}
+.neo-contact-map__card > a:hover,
+.neo-contact-map__card > a:focus-visible {
+  gap: 0.8rem;
+  color: #fff;
+}
+.neo-contact-map__frame > footer {
+  position: absolute;
+  z-index: 3;
+  right: 1rem;
+  bottom: 1rem;
+  left: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+  pointer-events: none;
+}
+.neo-contact-map__frame > footer > span,
+.neo-contact-map__frame > footer > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 12px 34px rgba(28, 15, 35, 0.12);
+  color: #302636;
+  font-size: 0.68rem;
+  backdrop-filter: blur(10px);
+}
+.neo-contact-map__frame > footer > a {
+  color: var(--ai-accent-text, var(--ai-accent));
+  font-weight: 700;
+  pointer-events: auto;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+.neo-contact-map__frame > footer > a:hover,
+.neo-contact-map__frame > footer > a:focus-visible {
+  background: var(--ai-accent-text, var(--ai-accent));
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.neo-contact-faq {
+  overflow: hidden;
+  border-top: 1px solid var(--ai-accent-border, #e7dfea);
+  background:
+    radial-gradient(
+      circle at 5% 100%,
+      color-mix(in srgb, var(--ai-accent) 10%, transparent),
+      transparent 30%
+    ),
+    linear-gradient(
+      145deg,
+      #fff,
+      var(--ai-accent-soft, color-mix(in srgb, var(--ai-accent) 10%, white))
+    );
+  color: #19101f;
+}
+.neo-contact-faq::before {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(74, 44, 88, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(74, 44, 88, 0.035) 1px, transparent 1px);
+  background-size: 70px 70px;
+  content: "";
+  pointer-events: none;
+}
+.neo-contact-faq h2 {
+  margin: 1.2rem 0;
+  color: #17101c;
+  font: 650 clamp(2.8rem, 4.7vw, 4.8rem) / 1.02 var(--ai-heading);
+  letter-spacing: -0.065em;
+}
+.neo-contact-faq h2 em {
+  color: var(--ai-accent);
+  font-style: normal;
+  font-weight: 500;
+}
+.neo-contact-faq .col-lg-5 > p {
+  color: #716876;
+  line-height: 1.75;
+}
+.neo-contact-accordion {
+  position: relative;
+}
+.neo-contact-accordion .accordion-item {
+  margin-bottom: 0.65rem;
+  overflow: hidden;
+  border: 1px solid var(--ai-accent-border, #e2d9e6);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 12px 34px rgba(52, 24, 67, 0.06);
+  color: #19101f;
+}
+.neo-contact-accordion .accordion-button {
+  gap: 0.8rem;
+  padding: 1.15rem;
+  background: transparent;
+  color: #211527;
+  font: 700 0.9rem var(--ai-heading);
+  box-shadow: none;
+}
+.neo-contact-accordion .accordion-button:not(.collapsed) {
+  background: var(
+    --ai-accent-soft,
+    color-mix(in srgb, var(--ai-accent) 10%, white)
+  );
+  color: var(--ai-accent-text, var(--ai-accent));
+}
+.neo-contact-accordion .accordion-button span {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  place-items: center;
+  border-radius: 9px;
+  background: var(
+    --ai-accent-soft,
+    color-mix(in srgb, var(--ai-accent) 10%, white)
+  );
+  color: var(--ai-accent);
+  font-size: 0.58rem;
+}
+.neo-contact-accordion .accordion-button::after {
+  opacity: 0.55;
+}
+.neo-contact-accordion .accordion-body {
+  padding: 0 1.2rem 1.2rem 4.7rem;
+  background: var(
+    --ai-accent-soft,
+    color-mix(in srgb, var(--ai-accent) 10%, white)
+  );
+  color: #716876;
+  font-size: 0.84rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 1199.98px) {
+  .neo-contact-hero__copy h1 {
+    font-size: clamp(3.8rem, 6vw, 5.5rem);
+  }
+  .neo-contact-hero__panel {
+    min-height: 490px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .neo-contact-hero__stage {
+    padding: 4.5rem 0;
+  }
+  .neo-contact-hero__panel {
+    min-height: 0;
+  }
+  .neo-contact-aside {
+    position: relative;
+    top: auto;
+  }
+  .neo-contact-map__frame {
+    min-height: 680px;
+  }
+  .neo-contact-map__card {
+    top: 1.25rem;
+    transform: none;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .neo-contact-hero {
+    padding: 5rem 0.25rem 0;
+  }
+  .neo-contact-hero__stage {
+    border-radius: 14px 14px 30px 14px;
+  }
+  .neo-contact-hero__copy h1 {
+    font-size: clamp(3.1rem, 13vw, 4.7rem);
+  }
+  .neo-contact-hero__copy > p {
+    font-size: 0.88rem;
+  }
+  .neo-contact-hero__panel h2 {
+    margin-top: 2.5rem;
+  }
+  .neo-contact-form {
+    padding: 1.4rem;
+    border-radius: 16px;
+  }
+  .neo-contact-form__submit {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .neo-contact-form__submit > small {
+    text-align: left;
+  }
+  .neo-contact-paths__head {
+    margin-bottom: 2.5rem;
+  }
+  .neo-contact-path {
+    min-height: 285px;
+  }
+  .neo-contact-map__head {
+    margin-bottom: 2.5rem;
+  }
+  .neo-contact-map__frame {
+    display: grid;
+    min-height: 0;
+    overflow: visible;
+    border-radius: 16px;
+    background: transparent;
+    box-shadow: none;
+  }
+  .neo-contact-map__frame iframe {
+    position: relative;
+    height: 410px;
+    border: 1px solid var(--ai-accent-border, #ded7e2);
+    border-radius: 16px;
+  }
+  .neo-contact-map__frame::after,
+  .neo-contact-map__grid {
+    display: none;
+  }
+  .neo-contact-map__card {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    margin-top: 0.8rem;
+    border-radius: 16px 36px 16px 16px;
+  }
+  .neo-contact-map__frame > footer {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    align-items: stretch;
+    flex-direction: column;
+    margin-top: 0.8rem;
+  }
+  .neo-contact-map__frame > footer > span,
+  .neo-contact-map__frame > footer > a {
+    justify-content: center;
+  }
+  .neo-contact-faq h2 {
+    font-size: clamp(2.55rem, 11vw, 4rem);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .neo-contact-hero__stage {
+    padding: 3rem 0;
+  }
+  .neo-contact-hero__copy h1 {
+    font-size: clamp(2.8rem, 14vw, 3.85rem);
+  }
+  .neo-contact-hero__actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .neo-contact-hero__email {
+    justify-content: flex-start;
+  }
+  .neo-contact-hero__panel {
+    padding: 1.15rem;
+    border-radius: 14px 36px 14px 14px;
+  }
+  .neo-contact-hero__panel-grid {
+    grid-template-columns: 1fr;
+  }
+  .neo-contact-form__head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .neo-contact-aside {
+    padding: 1.4rem;
+  }
+  .neo-contact-accordion .accordion-body {
+    padding-left: 1.2rem;
+  }
+}

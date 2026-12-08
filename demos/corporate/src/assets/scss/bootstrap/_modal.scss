@@ -1,0 +1,25 @@
+@use "../variables";
+/* ######## MODAL ######## */
+.modal-header {
+  padding: 1.25rem;
+}
+
+.modal-content {
+  border: none;
+}
+
+.modal-body {
+  padding: 1.25rem;
+}
+
+.video-play {
+  .modal-content {
+    background-color: transparent;
+  }
+}
+
+.modal-footer {
+  padding: 1rem 1.25rem;
+  border-block-start: 1px solid variables.$border;
+}
+/* ######## MODAL END ######## */

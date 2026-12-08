@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- include head.html"-->
+    <title>Reserve a Table | Mentron Dining Room</title>
+    <meta
+      name="description"
+      content="Reserve a table at Mentron Dining Room in Hayes Valley, San Francisco. Join us for seasonal tasting menus, a good glass of wine and an unhurried evening."
+    />
+  </head>
+  <body class="rd-site rd-reservation-page">
+    <a class="rd-skip" href="#main">Skip to content</a>
+    <!-- include header.html"-->
+    <main id="main">
+      <section class="rd-res-page-hero" aria-labelledby="rd-res-page-title">
+        <img
+          src="../assets/images/dining-room.png"
+          alt="Warm candlelit dining room ready for dinner"
+          fetchpriority="high"
+        />
+        <div class="rd-res-page-hero__shade"></div>
+        <div class="container rd-res-page-hero__content" data-rd-reveal>
+          <span class="rd-kicker"
+            >Reservations · Hayes Valley, San Francisco</span
+          >
+          <h1 id="rd-res-page-title">
+            An evening has<br /><em>your name on it.</em>
+          </h1>
+          <p>
+            Choose a date and we’ll take care of the rest. Our dining room
+            welcomes guests Wednesday through Sunday.
+          </p>
+          <a href="#reservation" class="rd-button rd-button--red"
+            >Find your table
+            <i class="ri-arrow-down-line" aria-hidden="true"></i
+          ></a>
+        </div>
+        <div class="rd-res-page-hero__stamp">
+          <span>MENTRON</span><small>Dining Room · Est. 2016</small>
+        </div>
+      </section>
+
+      <section class="rd-res-page-booking rd-section" id="reservation">
+        <div class="container">
+          <div class="rd-res-page-booking__head" data-rd-reveal>
+            <div>
+              <span class="rd-kicker">Make a reservation</span>
+              <h2>Let’s make a night<br /><em>of it.</em></h2>
+            </div>
+            <p>
+              Tables are released 30 days ahead at 10 am Pacific. For a party of
+              seven or more, or a private gathering, our team will plan it with
+              you.
+            </p>
+          </div>
+          <div class="rd-res-page-booking__grid">
+            <div class="rd-res-page-details" data-rd-reveal>
+              <figure>
+                <img
+                  src="../assets/images/guests-dining.png"
+                  alt="Guests enjoying dinner together at Mentron"
+                  loading="lazy"
+                />
+                <figcaption>A good table makes room for everyone.</figcaption>
+              </figure>
+              <div class="rd-res-page-details__hours">
+                <div>
+                  <span class="rd-res-page-details__icon"
+                    ><i class="ri-time-line" aria-hidden="true"></i></span
+                  ><span
+                    ><b>When we’re here</b
+                    ><small
+                      >Wednesday–Sunday · 5:30–10 pm<br />Bar walk-ins from 5
+                      pm</small
+                    ></span
+                  >
+                </div>
+                <div>
+                  <span class="rd-res-page-details__icon"
+                    ><i class="ri-map-pin-line" aria-hidden="true"></i></span
+                  ><span
+                    ><b>Where to find us</b
+                    ><small
+                      >418 Hayes Street<br />San Francisco, CA 94102</small
+                    ></span
+                  >
+                </div>
+                <div>
+                  <span class="rd-res-page-details__icon"
+                    ><i class="ri-phone-line" aria-hidden="true"></i></span
+                  ><span
+                    ><b>Prefer to call?</b
+                    ><small
+                      ><a href="tel:+14155550172">(415) 555-0172</a><br />We’re
+                      happy to help.</small
+                    ></span
+                  >
+                </div>
+              </div>
+              <div class="rd-res-page-note">
+                <i class="ri-heart-3-line" aria-hidden="true"></i>
+                <p>
+                  Celebrating something? Tell us in the notes. We’ll do our best
+                  to make it feel like yours.
+                </p>
+              </div>
+            </div>
+            <form
+              class="rd-reservation-form rd-res-page-form"
+              data-rd-reservation-form
+              data-rd-reveal
+            >
+              <div class="rd-reservation-form__head">
+                <span>Mentron Dining Room</span><span>Table request · 01</span>
+              </div>
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <label for="rd-page-date">Date</label
+                  ><input
+                    class="form-control"
+                    id="rd-page-date"
+                    name="date"
+                    type="date"
+                    required
+                  />
+                </div>
+                <div class="col-sm-6">
+                  <label for="rd-page-guests">Guests</label
+                  ><select
+                    class="form-select"
+                    id="rd-page-guests"
+                    name="guests"
+                    required
+                  >
+                    <option value="">Choose a party size</option>
+                    <option>1 guest</option>
+                    <option>2 guests</option>
+                    <option>3 guests</option>
+                    <option>4 guests</option>
+                    <option>5 guests</option>
+                    <option>6 guests</option>
+                  </select>
+                </div>
+                <div class="col-sm-6">
+                  <label for="rd-page-time">Preferred time</label
+                  ><select
+                    class="form-select"
+                    id="rd-page-time"
+                    name="time"
+                    required
+                  >
+                    <option value="">Choose a time</option>
+                    <option>5:30 pm</option>
+                    <option>6:00 pm</option>
+                    <option>6:30 pm</option>
+                    <option>7:00 pm</option>
+                    <option>7:30 pm</option>
+                    <option>8:00 pm</option>
+                    <option>8:30 pm</option>
+                  </select>
+                </div>
+                <div class="col-sm-6">
+                  <label for="rd-page-seating">Seating</label
+                  ><select
+                    class="form-select"
+                    id="rd-page-seating"
+                    name="seating"
+                  >
+                    <option>The Dining Room · tasting menu</option>
+                    <option>The Chef’s Counter</option>
+                    <option>The Bar · walk-ins welcome</option>
+                  </select>
+                </div>
+                <div class="col-sm-6">
+                  <label for="rd-page-name">Your name</label
+                  ><input
+                    class="form-control"
+                    id="rd-page-name"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="Full name"
+                    required
+                  />
+                </div>
+                <div class="col-sm-6">
+                  <label for="rd-page-email">Email address</label
+                  ><input
+                    class="form-control"
+                    id="rd-page-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+                </div>
+                <div class="col-12">
+                  <label for="rd-page-notes"
+                    >Dietary needs or a note <span>(optional)</span></label
+                  ><textarea
+                    class="form-control"
+                    id="rd-page-notes"
+                    name="notes"
+                    rows="3"
+                    placeholder="Allergies, an occasion, or anything that helps us welcome you well"
+                  ></textarea>
+                </div>
+              </div>
+              <div class="rd-res-page-form__terms">
+                <i class="ri-information-line" aria-hidden="true"></i
+                ><span
+                  >A card may be requested to secure your table. We’ll share any
+                  deposit or cancellation terms before confirming.</span
+                >
+              </div>
+              <button type="submit" class="rd-button rd-button--red">
+                Request a table
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+              </button>
+              <p data-rd-form-status>
+                We’ll confirm your request by email within one business day.
+              </p>
+              <small
+                >For seven guests or more,
+                <a href="mailto:events@mentrondining.example"
+                  >plan a table with our team</a
+                >.</small
+              >
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="rd-res-page-next rd-section">
+        <div class="container">
+          <div class="rd-res-page-next__head" data-rd-reveal>
+            <span class="rd-kicker">A little before you arrive</span>
+            <h2>So the evening<br /><em>starts easy.</em></h2>
+          </div>
+          <div class="rd-res-page-next__steps">
+            <article data-rd-reveal>
+              <span>01</span>
+              <div>
+                <h3>Send your request</h3>
+                <p>
+                  Choose your date, party size and the seating that sounds
+                  right.
+                </p>
+              </div>
+              <i class="ri-calendar-check-line" aria-hidden="true"></i>
+            </article>
+            <article data-rd-reveal>
+              <span>02</span>
+              <div>
+                <h3>Hear from our team</h3>
+                <p>
+                  We’ll confirm availability and follow up about any details.
+                </p>
+              </div>
+              <i class="ri-mail-open-line" aria-hidden="true"></i>
+            </article>
+            <article data-rd-reveal>
+              <span>03</span>
+              <div>
+                <h3>Come as you are</h3>
+                <p>
+                  Arrive a few minutes early; we’ll have a glass ready and your
+                  table set.
+                </p>
+              </div>
+              <i class="ri-door-open-line" aria-hidden="true"></i>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="rd-res-page-faq rd-section">
+        <div class="container rd-res-page-faq__grid">
+          <div data-rd-reveal>
+            <span class="rd-kicker">Good to know</span>
+            <h2>A few things<br /><em>before dinner.</em></h2>
+            <p>
+              Have a question we missed?
+              <a href="tel:+14155550172">Give us a call</a> and a real person
+              will help.
+            </p>
+          </div>
+          <div
+            class="accordion rd-res-page-accordion"
+            id="reservationFaq"
+            data-rd-reveal
+          >
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#resFaqOne"
+                  aria-expanded="true"
+                  aria-controls="resFaqOne"
+                >
+                  Can you accommodate dietary needs?
+                </button>
+              </h3>
+              <div
+                id="resFaqOne"
+                class="accordion-collapse collapse show"
+                data-bs-parent="#reservationFaq"
+              >
+                <div class="accordion-body">
+                  Please share allergies or dietary needs at least 48 hours
+                  ahead. Our team will let you know what the kitchen can safely
+                  accommodate.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#resFaqTwo"
+                  aria-expanded="false"
+                  aria-controls="resFaqTwo"
+                >
+                  What if I’m running late or need to change plans?
+                </button>
+              </h3>
+              <div
+                id="resFaqTwo"
+                class="accordion-collapse collapse"
+                data-bs-parent="#reservationFaq"
+              >
+                <div class="accordion-body">
+                  Call us as soon as you can. We hold tables for 15 minutes and
+                  our team will help with changes when space allows.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#resFaqThree"
+                  aria-expanded="false"
+                  aria-controls="resFaqThree"
+                >
+                  Do you welcome walk-ins?
+                </button>
+              </h3>
+              <div
+                id="resFaqThree"
+                class="accordion-collapse collapse"
+                data-bs-parent="#reservationFaq"
+              >
+                <div class="accordion-body">
+                  Yes. The bar welcomes walk-ins from 5 pm, with a small
+                  seasonal menu and a few seats held for the evening.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#resFaqFour"
+                  aria-expanded="false"
+                  aria-controls="resFaqFour"
+                >
+                  Can I book for a larger group?
+                </button>
+              </h3>
+              <div
+                id="resFaqFour"
+                class="accordion-collapse collapse"
+                data-bs-parent="#reservationFaq"
+              >
+                <div class="accordion-body">
+                  For seven or more guests, or to reserve the private dining
+                  room, email
+                  <a href="mailto:events@mentrondining.example"
+                    >events@mentrondining.example</a
+                  >
+                  and we’ll plan the details together.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- include footer.html"-->
+    <script src="../assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/libs/swiper/swiper-bundle.min.js"></script>
+    <script src="../assets/libs/gsap/gsap.min.js"></script>
+    <script src="../assets/libs/gsap/ScrollTrigger.min.js"></script>
+    <script src="../assets/js/restaurant.js"></script>
+  </body>
+</html>

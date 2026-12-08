@@ -1,0 +1,172 @@
+<section
+  class="f-newsletter"
+  id="newsletter"
+  aria-labelledby="newsletter-title"
+>
+  <div class="f-container f-newsletter__inner">
+    <div>
+      <span class="f-eyebrow">A note from the workshop</span>
+      <h2 id="newsletter-title">Stay in the <em>loop.</em></h2>
+      <p>
+        New arrivals, considered spaces and stories from the makers — once a
+        month, never more.
+      </p>
+    </div>
+    <form class="f-newsletter__form" id="fNewsletter">
+      <label class="visually-hidden" for="fNewsletterEmail">Email address</label
+      ><input
+        id="fNewsletterEmail"
+        type="email"
+        required
+        placeholder="Your email address"
+        autocomplete="email"
+      /><button type="submit">
+        Join the list
+        <i class="ri-arrow-right-line" aria-hidden="true"></i></button
+      ><small id="fNewsletterStatus" role="status" aria-live="polite"
+        >No clutter. Unsubscribe whenever you like.</small
+      >
+    </form>
+  </div>
+</section>
+<footer class="f-footer">
+  <div class="f-container">
+    <div class="row gy-5 f-footer__main">
+      <div class="col-lg-4">
+        <a
+          class="f-brand f-brand--footer"
+          href="#top"
+          aria-label="Mentron Living home"
+          ><img
+            class="f-brand__logo"
+            src="../assets/images/furniture/mentron-logo.png"
+            alt="Mentron"
+            width="1847"
+            height="357"
+          /><small>Furniture for thoughtful living</small></a
+        >
+        <p>
+          Considered furniture and objects for calm, warm interiors. Made with
+          care, meant to stay.
+        </p>
+        <div class="f-footer__social">
+          <a href="#" aria-label="Instagram"
+            ><i class="ri-instagram-line"></i></a
+          ><a href="#" aria-label="Pinterest"
+            ><i class="ri-pinterest-line"></i></a
+          ><a href="#" aria-label="Facebook"
+            ><i class="ri-facebook-line"></i
+          ></a>
+        </div>
+      </div>
+      <nav class="col-6 col-md-4 col-lg-2" aria-label="Shop">
+        <h3>Shop</h3>
+        <a href="category.html?room=living">Living room</a
+        ><a href="category.html?room=bedroom">Bedroom</a
+        ><a href="category.html?room=dining">Dining</a
+        ><a href="category.html?room=workspace">Work &amp; study</a
+        ><a href="shop.html">All furniture</a>
+      </nav>
+      <nav class="col-6 col-md-4 col-lg-2" aria-label="Company">
+        <h3>Company</h3>
+        <a href="story.html">Our story</a
+        ><a href="story.html#craft">Our craft</a
+        ><a href="index.html#reviews">Customer notes</a
+        ><a href="journal.html">Journal</a>
+      </nav>
+      <nav class="col-md-4 col-lg-2" aria-label="Support">
+        <h3>Support</h3>
+        <a href="account.html">Your account</a
+        ><a href="contact.html">Contact us</a
+        ><a href="contact.html#care">Delivery & returns</a
+        ><a href="contact.html#care">Care guide</a>
+      </nav>
+      <div class="col-lg-2 f-footer__social-column">
+        <h3>Our social corner</h3>
+        <p>Spaces, textures and little details from our community.</p>
+        <a class="f-footer__follow" href="#reviews"
+          >Follow along <i class="ri-arrow-right-up-line"></i
+        ></a>
+      </div>
+    </div>
+    <div class="f-footer__bottom">
+      <span>© 2026 Mentron Living. A considered home begins here.</span>
+      <div><a href="#top">Privacy</a><a href="#top">Terms</a></div>
+      <a class="f-footer__top" href="#top" aria-label="Back to top"
+        ><i class="ri-arrow-up-line"></i
+      ></a>
+    </div>
+  </div>
+</footer>
+<div
+  class="modal fade f-search"
+  id="fSearch"
+  tabindex="-1"
+  aria-labelledby="fSearchTitle"
+  aria-hidden="true"
+>
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title" id="fSearchTitle">Find something lovely.</h2>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="modal-body">
+        <label class="visually-hidden" for="fSearchInput"
+          >Search the collection</label
+        >
+        <div class="f-search__field">
+          <i class="ri-search-line" aria-hidden="true"></i
+          ><input
+            id="fSearchInput"
+            type="search"
+            placeholder="Try ‘chair’ or ‘table’"
+          /><button type="button" data-search-submit>Search</button>
+        </div>
+        <p>Search the pieces in this collection.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div
+  class="offcanvas offcanvas-end f-bag"
+  tabindex="-1"
+  id="fBag"
+  aria-labelledby="fBagTitle"
+>
+  <div class="offcanvas-header">
+    <h2 id="fBagTitle">Your bag <span data-cart-count>0</span></h2>
+    <button
+      type="button"
+      class="btn-close"
+      data-bs-dismiss="offcanvas"
+      aria-label="Close"
+    ></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="f-bag__items" id="fBagItems">
+      <div class="f-bag__empty">
+        <i class="ri-shopping-bag-3-line" aria-hidden="true"></i>
+        <p>Your bag is waiting for something good.</p>
+        <a
+          class="f-button f-button--dark"
+          href="#best-sellers"
+          data-bs-dismiss="offcanvas"
+          >Explore best sellers</a
+        >
+      </div>
+    </div>
+    <div class="f-bag__checkout">
+      <span><b>Subtotal</b><strong id="fBagSubtotal">$0</strong></span
+      ><small>Shipping and taxes calculated at checkout.</small
+      ><button class="f-button f-button--dark" type="button" data-checkout>
+        Continue to checkout <i class="ri-arrow-right-line"></i>
+      </button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,59 @@
+@use "../variables";
+/* ######## PAGINATION ######## */
+.page-link {
+  color: variables.$color;
+  border-color: variables.$border;
+  background-color: variables.$custom-white;
+  font-size: 13px;
+
+  &:hover {
+    border-color: variables.$border;
+    background-color: variables.$primary-01;
+    color: variables.$primary;
+  }
+
+  &:focus {
+    box-shadow: none;
+    background-color: variables.$primary-01;
+    color: variables.$primary;
+  }
+}
+
+.page-item {
+  &.page-prev {
+    &.disabled {
+      color: variables.$color;
+      opacity: 0.8;
+      .page-link {
+        background-color: variables.$custom-white;
+        border-color: variables.$border;
+        opacity: 0.7;
+      }
+    }
+  }
+
+  &.active {
+    .page-link {
+      background-color: variables.$primary;
+      color: variables.$white;
+      border-color: variables.$primary;
+      box-shadow: none;
+
+      &:hover {
+        background-color: variables.$primary;
+        color: variables.$white;
+      }
+    }
+  }
+}
+
+.disabled {
+  .page-link,
+  .page-link.disabled {
+    color: variables.$color;
+    background-color: variables.$light;
+    border-color: variables.$border;
+    opacity: 0.7;
+  }
+}
+/* ######## PAGINATION END ######## */

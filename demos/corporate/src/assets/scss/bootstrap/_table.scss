@@ -1,0 +1,97 @@
+@use "../variables";
+/* ######## TABLES ######## */
+.table {
+  color: #{variables.$color};
+  border-color: #{variables.$border};
+  vertical-align: middle;
+}
+
+.table > :not(caption) > * > * {
+  padding: 1.2rem 1.5rem;
+}
+
+th {
+  font-weight: 500;
+}
+
+.pricing-table {
+  font-weight: 500;
+
+  th,
+  td:not(.pricing-feature) {
+    text-align: center;
+  }
+
+  .pricing-feature {
+    color: #{variables.$color-dark};
+    font-weight: 600;
+
+    &.pricing-category {
+      background-color: #{variables.$gray-100};
+    }
+  }
+
+  .main-feature {
+    background-color: variables.$light;
+  }
+
+  th {
+    vertical-align: baseline;
+  }
+
+  &.colored-table-header th {
+    vertical-align: middle;
+  }
+
+  td {
+    vertical-align: middle;
+  }
+}
+
+.border-end-primary {
+  border-inline-end: 1px solid variables.$primary;
+}
+
+.table-bg-primary-light {
+  background-color: variables.$primary-01 !important;
+  border-color: variables.$primary !important;
+}
+
+.table {
+  tbody tr:last-child {
+    .table-bg-primary-light {
+      border-block-end: 1px solid variables.$primary !important;
+    }
+  }
+}
+
+.pricing-feature {
+  border-inline-end-width: 0 !important;
+}
+
+.table-bg-primary {
+  background-color: #{variables.$primary-01} !important;
+}
+
+.table-hover > tbody > tr:hover > * {
+  background-color: variables.$light;
+  --bs-table-bg-state: variables.$light;
+  color: variables.$color;
+  --bs-table-accent-bg: transparent;
+}
+
+.border-hidden {
+  border-style: hidden;
+}
+
+.table th,
+.table td {
+  padding: 1.25rem 1.75rem;
+  font-size: 0.95rem;
+}
+
+.table {
+  --bs-table-bg: variables.$custom-white;
+  --bs-table-color-state: variables.$default-text-color;
+}
+/* ######## TABLES END ######## */

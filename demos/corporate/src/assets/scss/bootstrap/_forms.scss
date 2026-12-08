@@ -1,0 +1,126 @@
+@use "../variables";
+/* ######## FORMS ######## */
+.form-control,
+.form-select {
+  border: 1px solid variables.$input-border;
+  color: variables.$color;
+  border-radius: 0.3125rem;
+  background-color: variables.$custom-white;
+  transition: all ease 0.3s;
+
+  &:hover,
+  &:focus:hover,
+  &:focus {
+    color: variables.$color;
+    box-shadow: none;
+    border-color: variables.$input-border;
+    background-color: variables.$custom-white;
+  }
+
+  &::placeholder {
+    color: variables.$color;
+    opacity: 0.4;
+    font-size: 14px;
+  }
+}
+
+.form-range[type="range"] {
+  &::-webkit-slider-thumb {
+    background: #{variables.$primary};
+  }
+
+  &::-moz-range-thumb {
+    background: #{variables.$primary};
+  }
+
+  &::-ms-thumb {
+    background: #{variables.$primary};
+  }
+}
+
+.form-check-input {
+  border: 1px solid #{variables.$input-border};
+
+  &:checked {
+    background-color: #{variables.$primary};
+    border-color: #{variables.$primary};
+  }
+
+  &:focus {
+    border-color: #{variables.$primary-02};
+    box-shadow: none;
+  }
+}
+
+.form-switch-lg {
+  padding-inline-start: 3em;
+
+  .form-check-input {
+    width: 2.5em;
+    height: 1.5em;
+    margin-block-start: 0;
+    margin-inline-start: -3em;
+  }
+}
+
+.custom-form-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+
+  .form-control {
+    padding-inline-end: 100px;
+    padding-inline-start: 20px;
+    line-height: 2.5;
+
+    &.form-control-lg {
+      min-height: calc(1.5em + 1rem + 21px);
+      padding-inline-end: 127px;
+    }
+  }
+
+  .custom-form-btn {
+    position: absolute;
+    inset-inline-end: 0.55rem;
+  }
+}
+
+.form-text {
+  font-size: 14px;
+  font-weight: 400;
+  color: #{variables.$muted};
+}
+
+.form-label {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  margin-block-end: 0.5rem;
+}
+
+.input-group-text {
+  border-color: variables.$input-border;
+  background-color: variables.$custom-white;
+}
+
+.form-control-lg {
+  font-size: 1rem;
+}
+
+.input-group .btn {
+  z-index: 5;
+}
+
+.form-control.is-valid,
+.was-validated .form-control:valid {
+  border-color: rgb(var(--success-rgb));
+}
+
+.form-floating:not(.form-control:disabled)::before {
+  background-color: variables.$custom-white;
+}
+
+.form-check-input.form-checked-dark:checked {
+  background-color: rgb(1, 1, 4);
+  border-color: rgb(1, 1, 4);
+}
+/* ######## FORMS END ######## */

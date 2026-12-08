@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": ["$forest: #303631;\n$yellow: #d9c6a2;\n$paper: #f7f6f2;\n:root {\n  --sk-forest: #303631;\n  --sk-ink: #292d29;\n  --sk-yellow: #d9c6a2;\n  --sk-paper: #f7f6f2;\n  --sk-serif: \"Marcellus\", Georgia, serif;\n  --sk-body: \"DM Sans\", Arial, sans-serif;\n}\n"],
+  "mappings": "AAGA;AACE,eAAA;AACA,YAAA;AACA,eAAA;AACA,cAAA;AACA;IAAA,WAAA;IAAA,OAAA;IAAA;AACA;IAAA,SAAA;IAAA,KAAA;IAAA;;",
+  "names": []
+}

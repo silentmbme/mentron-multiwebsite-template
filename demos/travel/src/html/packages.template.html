@@ -1,0 +1,36 @@
+<!-- include head.html"-->
+<title>Thoughtful travel packages | Mentron Travel</title>
+<meta name="description" content="Browse travel journeys across islands, cities and wild places. Every Mentron package is thoughtfully planned around you.">
+</head>
+<body class="tr-site tr-packages-page">
+  <a class="tr-skip" href="#main-content">Skip to content</a>
+  <!-- include header.html"-->
+  <main id="main-content">
+    <section class="tr-packages-page-hero" aria-labelledby="packages-page-title">
+      <img class="tr-packages-page-hero__image" src="../assets/images/travel-hero-people.png" alt="A traveler looking out across snow-covered Alpine peaks" fetchpriority="high">
+      <div class="tr-packages-page-hero__shade"></div>
+      <div class="tr-container tr-packages-page-hero__inner">
+        <nav class="tr-breadcrumb tr-breadcrumb--light" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="ri-arrow-right-s-line" aria-hidden="true"></i><span>Packages</span></nav>
+        <div class="tr-packages-page-hero__copy" data-tr-reveal><span class="tr-eyebrow tr-eyebrow--light"><span></span> THOUGHTFULLY PLANNED, ALWAYS PERSONAL</span><h1 id="packages-page-title">A good trip<br><em>starts with a feeling.</em></h1><p>Explore a few places we love. Then we’ll shape the dates, stays and small details around you.</p><a class="tr-nav__cta" href="index.html#plan">Plan with a specialist <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+        <div class="tr-packages-page-hero__note"><i class="ri-compass-3-line" aria-hidden="true"></i><span><small>MADE FOR YOUR PACE</small><b>Every itinerary is a starting point.</b></span></div>
+      </div>
+    </section>
+    <section class="tr-section tr-packages tr-packages-page-list" id="packages" aria-labelledby="packages-title">
+      <div class="tr-container">
+        <div class="tr-section-head" data-tr-reveal><div><span class="tr-eyebrow">FIND YOUR KIND OF AWAY</span><h2 id="packages-title">Places to go.<br><em>Space to make them yours.</em></h2></div><p>Each journey is a considered first draft — your travel specialist will tailor the rhythm and details with you.</p></div>
+        <div class="tr-package-filters" role="group" aria-label="Filter trips"><button class="is-active" type="button" data-trip-filter="all" aria-pressed="true">All journeys</button><button type="button" data-trip-filter="island" aria-pressed="false">Island time</button><button type="button" data-trip-filter="culture" aria-pressed="false">Culture &amp; city</button><button type="button" data-trip-filter="wild" aria-pressed="false">Wild places</button></div>
+        <p class="tr-trip-status" data-tr-trip-status aria-live="polite">Showing all thoughtfully planned journeys.</p>
+        <div class="row g-4 tr-package-grid" data-tr-package-grid>{{packageCards}}</div>
+        <div class="tr-packages__note"><span><i class="ri-sparkling-2-line" aria-hidden="true"></i> Every journey can be made your own.</span><a href="index.html#plan">Start with a conversation <i class="ri-arrow-right-line" aria-hidden="true"></i></a></div>
+      </div>
+    </section>
+    <section class="tr-packages-page-cta"><div class="tr-container"><div><span class="tr-eyebrow">SOMETHING ELSE IN MIND?</span><h2>Tell us the feeling.<br><em>We’ll find the place.</em></h2></div><a class="tr-nav__cta" href="index.html#plan">Build a trip together <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div></section>
+  </main>
+  <!-- include footer.html"-->
+  <script src="../assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/libs/gsap/gsap.min.js"></script>
+  <script src="../assets/libs/gsap/ScrollTrigger.min.js"></script>
+  <script src="../assets/libs/swiper/swiper-bundle.min.js"></script>
+  <script src="../assets/js/travel.js"></script>
+</body>
+</html>

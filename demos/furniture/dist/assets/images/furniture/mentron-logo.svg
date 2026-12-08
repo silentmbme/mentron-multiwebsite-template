@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" role="img" aria-labelledby="title">
+  <title id="title">Mentron</title>
+  <g fill="#b78338">
+    <path d="M4 132 55 30c15-30 55-31 72 0l14 26h-35l-41 81c-14 26-41 26-61-5Z"/>
+    <path d="m100 132 51-102c15-30 55-31 72 0l15 28h-35l-41 79c-14 26-41 26-62-5Z"/>
+    <path d="m211 132 31-58 34 58h-65Z"/>
+  </g>
+  <text x="310" y="121" fill="#211b16" font-family="Arial, Helvetica, sans-serif" font-size="116" font-weight="600" letter-spacing="-5">mentron</text>
+</svg>

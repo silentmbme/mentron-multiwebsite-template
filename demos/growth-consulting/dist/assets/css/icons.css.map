@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/icons.scss"],
+  "sourcesContent": ["@charset \"UTF-8\";\n@import url(\"../icon-fonts/RemixIcons/fonts/remixicon.css\");\n\n.g-live {\n  display: inline-block;\n  width: 7px;\n  height: 7px;\n  border-radius: 50%;\n  background: #ff753b;\n  box-shadow: 0 0 0 4px rgba(255, 117, 59, 0.15);\n}\n"],
+  "mappings": ";AAGA,CAAA;AACE,WAAA;AACA,SAAA;AACA,UAAA;AACA,iBAAA;AACA,cAAA;AACA,cAAA,EAAA,EAAA,EAAA,IAAA,KAAA,GAAA,EAAA,GAAA,EAAA,EAAA,EAAA;;",
+  "names": []
+}

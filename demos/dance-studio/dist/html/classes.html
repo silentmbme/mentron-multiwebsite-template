@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    
+    
+    <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#091c1b" />
+<link
+  rel="icon"
+  type="image/svg+xml"
+  href="../assets/images/brand/mentron-favicon.svg"
+/>
+<link
+  href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="stylesheet" href="../assets/libs/bootstrap/css/bootstrap.min.css" />
+<link rel="stylesheet" href="../assets/css/icons.css" />
+<link rel="stylesheet" href="../assets/css/styles.css" />
+<script
+  defer
+  src="../assets/libs/bootstrap/js/bootstrap.bundle.min.js"
+></script>
+<script defer src="../assets/libs/gsap/gsap.min.js"></script>
+<script defer src="../assets/libs/gsap/ScrollTrigger.min.js"></script>
+<script defer src="../assets/js/dance.js"></script>
+
+    <script defer src="../assets/js/dance-classes.js"></script>
+  <title>Dance Classes | Mentron Dance Studio</title>
+    <meta name="description" content="Compare contemporary, ballet foundations, salsa and hip-hop classes for beginner and open-level dancers." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Dance Classes | Mentron Dance Studio" />
+    <meta property="og:description" content="Compare contemporary, ballet foundations, salsa and hip-hop classes for beginner and open-level dancers." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mentron Dance Studio" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Dance Classes | Mentron Dance Studio" />
+    <meta name="twitter:description" content="Compare contemporary, ballet foundations, salsa and hip-hop classes for beginner and open-level dancers." />
+  </head>
+  <body id="top" class="studio-classes-page">
+    <a class="studio-skip" href="#main">Skip to content</a>
+    <div class="studio-hero studio-about-hero studio-classes-hero">
+      <img
+        class="studio-hero-image"
+        src="../assets/images/hip-hop.jpg"
+        alt=""
+        width="887"
+        height="443"
+        fetchpriority="high"
+      />
+      <header class="studio-header">
+  <nav
+    class="navbar navbar-expand-lg container studio-container"
+    aria-label="Main navigation"
+  >
+    <a class="studio-brand" href="index.html">
+  <span class="studio-brand-art"
+    ><img
+      src="../assets/images/mentron-logo.png"
+      alt="Mentron"
+      width="1847"
+      height="357"
+  /></span>
+  <span class="studio-brand-label">Dance Studio</span>
+</a>
+
+    <button
+      class="navbar-toggler studio-menu"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#studio-nav"
+      aria-controls="studio-nav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <i class="ri-menu-line" aria-hidden="true"></i>
+    </button>
+    <div id="studio-nav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="classes.html">Classes</a></li>
+        <li><a class="nav-link" href="journal.html">Journal</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+      <div class="container studio-container studio-hero-main">
+        <p class="studio-kicker"><span>Dance classes at Mentron</span></p>
+        <h1>
+          <span><b>Find your</b></span
+          ><span><b>next move.</b></span>
+        </h1>
+        <p>
+          Compare four dance styles and see what you’ll practise at your level.
+        </p>
+        <a class="studio-button studio-button-outline" href="#class-list"
+          >Browse classes <i class="ri-arrow-down-line" aria-hidden="true"></i
+        ></a>
+      </div>
+    </div>
+    <main id="main" tabindex="-1">
+      <section
+        id="class-list"
+        class="studio-space container studio-container"
+        aria-labelledby="class-list-title"
+      >
+        <div class="studio-about-section-head" data-dance-reveal>
+          <h2 id="class-list-title">Choose a <em>dance style.</em></h2>
+          <p>
+            Use the filters to compare movement, technique and what to expect in
+            class.
+          </p>
+        </div>
+        <form class="studio-class-filters" aria-label="Filter dance classes">
+          <div>
+            <label for="class-style-filter">Dance style</label
+            ><select class="form-select" id="class-style-filter">
+              <option value="all">All styles</option>
+              <option value="contemporary">Contemporary</option>
+              <option value="ballet">Ballet foundations</option>
+              <option value="salsa">Salsa</option>
+              <option value="hip-hop">Hip-hop</option>
+            </select>
+          </div>
+          <div>
+            <label for="class-level-filter">Experience level</label
+            ><select class="form-select" id="class-level-filter">
+              <option value="beginner">Beginner</option>
+              <option value="open">Open level</option>
+            </select>
+          </div>
+        </form>
+        <p class="studio-class-count" id="class-list-status" role="status">
+          4 beginner classes
+        </p>
+        <div class="studio-class-catalogue" data-dance-stagger>
+          <article class="studio-class-entry" data-class-style="contemporary">
+            <button
+              class="studio-style"
+              type="button"
+              data-panel="class-contemporary"
+              aria-label="Preview Contemporary"
+            >
+              <img
+                src="../assets/images/contemporary.jpg"
+                width="887"
+                height="443"
+                alt=""
+                loading="lazy"
+              />
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+            </button>
+            <div class="studio-class-entry-copy">
+              <p class="studio-kicker">Floorwork and expressive phrases</p>
+              <h3>Contemporary</h3>
+              <p data-class-level="beginner">
+                Practise weight shifts and connect them in a short phrase.
+              </p>
+              <p data-class-level="open" hidden>
+                Explore transitions between standing and floorwork, then vary
+                the timing of a phrase.
+              </p>
+              <a
+                class="studio-button studio-button-dark"
+                data-class-planner
+                href="classes.html?style=contemporary&amp;level=beginner#plan-a-class"
+                >Choose this class
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </div>
+          </article>
+          <article class="studio-class-entry" data-class-style="ballet">
+            <button
+              class="studio-style"
+              type="button"
+              data-panel="class-ballet"
+              aria-label="Preview Ballet foundations"
+            >
+              <img
+                src="../assets/images/ballet.jpg"
+                width="887"
+                height="443"
+                alt=""
+                loading="lazy"
+              />
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+            </button>
+            <div class="studio-class-entry-copy">
+              <p class="studio-kicker">Balance and musicality</p>
+              <h3>Ballet foundations</h3>
+              <p data-class-level="beginner">
+                Start at the barre with pliés and tendus, then try simple
+                exercises in the centre.
+              </p>
+              <p data-class-level="open" hidden>
+                Bring the barre exercises into centre work and practise a longer
+                sequence.
+              </p>
+              <a
+                class="studio-button studio-button-dark"
+                data-class-planner
+                href="classes.html?style=ballet&amp;level=beginner#plan-a-class"
+                >Choose this class
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </div>
+          </article>
+          <article class="studio-class-entry" data-class-style="salsa">
+            <button
+              class="studio-style"
+              type="button"
+              data-panel="class-salsa"
+              aria-label="Preview Salsa"
+            >
+              <img
+                src="../assets/images/salsa.jpg"
+                width="887"
+                height="443"
+                alt=""
+                loading="lazy"
+              />
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+            </button>
+            <div class="studio-class-entry-copy">
+              <p class="studio-kicker">Rhythm and partner patterns</p>
+              <h3>Salsa</h3>
+              <p data-class-level="beginner">
+                Find the beat, practise the basic step and try a simple turn.
+                Come on your own or with a partner.
+              </p>
+              <p data-class-level="open" hidden>
+                Build turns and changes of direction into a longer partner
+                pattern.
+              </p>
+              <a
+                class="studio-button studio-button-dark"
+                data-class-planner
+                href="classes.html?style=salsa&amp;level=beginner#plan-a-class"
+                >Choose this class
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </div>
+          </article>
+          <article class="studio-class-entry" data-class-style="hip-hop">
+            <button
+              class="studio-style"
+              type="button"
+              data-panel="class-hip-hop"
+              aria-label="Preview Hip-hop"
+            >
+              <img
+                src="../assets/images/hip-hop.jpg"
+                width="887"
+                height="443"
+                alt=""
+                loading="lazy"
+              />
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+            </button>
+            <div class="studio-class-entry-copy">
+              <p class="studio-kicker">Groove and footwork</p>
+              <h3>Hip-hop</h3>
+              <p data-class-level="beginner">
+                Learn the bounce and rock, then put a few steps together with
+                the music.
+              </p>
+              <p data-class-level="open" hidden>
+                Play with accents and changes of pace in a longer combination.
+              </p>
+              <a
+                class="studio-button studio-button-dark"
+                data-class-planner
+                href="classes.html?style=hip-hop&amp;level=beginner#plan-a-class"
+                >Choose this class
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section
+        class="studio-about-method studio-space"
+        aria-labelledby="class-level-title"
+      >
+        <div class="container studio-container">
+          <h2 id="class-level-title" data-dance-reveal>
+            Which level <em>fits you?</em>
+          </h2>
+          <div class="studio-class-levels" data-dance-stagger>
+            <article>
+              <h3>Beginner</h3>
+              <p>
+                Pick this if you’re new to the style or want to revisit the
+                basics. Expect short sections, repeated practice and time to ask
+                questions.
+              </p>
+              <a href="#class-list" data-pick-level="beginner"
+                >Browse beginner classes
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </article>
+            <article>
+              <h3>Open level</h3>
+              <p>
+                Pick this when you’re comfortable with the basics and want to
+                try longer combinations or variations. Work at the pace that
+                suits you.
+              </p>
+              <a href="#class-list" data-pick-level="open"
+                >Browse open-level classes
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section
+        class="studio-space studio-contact"
+        id="plan-a-class"
+        aria-labelledby="class-planner-title"
+      >
+        <div
+          class="container studio-container row g-5 mx-auto align-items-center"
+        >
+          <div class="col-lg-5 studio-contact-intro" data-dance-reveal>
+            <h2 id="class-planner-title">Find your <em>starting point.</em></h2>
+            <p>
+              Choose a style and your experience level for a suggested starting
+              point.
+            </p>
+          </div>
+          <div class="col-lg-6 offset-lg-1">
+            <form id="class-planner" data-dance-reveal>
+              <label for="plan-style">Dance style</label>
+              <select class="form-select" id="plan-style">
+                <option value="contemporary">Contemporary</option>
+                <option value="ballet">Ballet foundations</option>
+                <option value="salsa">Salsa</option>
+                <option value="hip-hop">Hip-hop</option>
+              </select>
+              <label for="plan-level">Experience</label>
+              <select class="form-select" id="plan-level">
+                <option value="beginner">I’m new to this style</option>
+                <option value="open">I’ve taken classes before</option>
+              </select>
+              <button class="studio-button studio-button-red" type="submit">
+                See class suggestion
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+              </button>
+              <p id="plan-result" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section
+        class="studio-space container studio-container row g-5 mx-auto"
+        aria-labelledby="class-faq-title"
+      >
+        <div class="col-lg-5" data-dance-reveal>
+          <h2 id="class-faq-title">Before you <em>step in.</em></h2>
+          <a
+            class="studio-button studio-button-red"
+            href="classes.html#plan-a-class"
+            >Try the class planner
+            <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+          ></a>
+        </div>
+        <div class="col-lg-7 studio-about-faq" data-dance-reveal>
+          <details open>
+            <summary>Can I try a different style if I already dance?</summary>
+            <p>
+              Yes. Choose the beginner option if the technique is new to you,
+              even if you’ve taken classes in another style.
+            </p>
+          </details>
+          <details>
+            <summary>Do I need a partner for salsa?</summary>
+            <p>
+              No. Start with individual footwork and practise partner patterns
+              as the class progresses.
+            </p>
+          </details>
+          <details>
+            <summary>Does the planner reserve a class?</summary>
+            <p>
+              The planner is part of the demo and suggests a style and level. It
+              doesn’t book a place.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="studio-footer">
+  <div class="container studio-container">
+    <div class="studio-footer-cta" data-dance-reveal>
+      <div>
+        <h2>Ready to hit the floor?</h2>
+        <p>Pick a style and find a class for your level.</p>
+      </div>
+      <a
+        class="studio-button studio-button-outline"
+        href="classes.html#plan-a-class"
+        >Plan your first class
+        <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+      ></a>
+    </div>
+    <div class="studio-footer-main">
+      <div class="studio-footer-brand">
+        <a class="studio-brand" href="index.html">
+  <span class="studio-brand-art"
+    ><img
+      src="../assets/images/mentron-logo.png"
+      alt="Mentron"
+      width="1847"
+      height="357"
+  /></span>
+  <span class="studio-brand-label">Dance Studio</span>
+</a>
+
+        <p>
+          Explore ballet, salsa, contemporary and hip-hop, with beginner and
+          open-level options.
+        </p>
+      </div>
+      <nav aria-label="Explore the studio">
+        <h3>Explore</h3>
+        <a href="about.html">About the studio</a>
+        <a href="journal.html">Studio journal</a>
+        <a href="contact.html">Contact the studio</a>
+        <a href="index.html#gallery">Photo gallery</a>
+      </nav>
+      <nav aria-label="Class previews">
+        <h3>Classes</h3>
+        <button type="button" data-panel="class-contemporary">
+          Contemporary
+        </button>
+        <button type="button" data-panel="class-ballet">
+          Ballet foundations
+        </button>
+        <button type="button" data-panel="class-salsa">Salsa</button>
+        <button type="button" data-panel="class-hip-hop">Hip-hop</button>
+      </nav>
+      <div class="studio-footer-photo">
+        <button
+          type="button"
+          data-panel="photo-salsa"
+          aria-label="Open the salsa gallery photo"
+        >
+          <img
+            src="../assets/images/salsa.jpg"
+            alt=""
+            loading="lazy"
+            width="887"
+            height="443"
+          /><i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+    <div class="studio-footer-bottom">
+      <span>Mentron Dance Studio · Demo template</span
+      ><a href="#top"
+        >Back to top <i class="ri-arrow-up-line" aria-hidden="true"></i
+      ></a>
+    </div>
+  </div>
+</footer>
+
+    <dialog
+  class="studio-dialog"
+  id="studio-dialog"
+  aria-labelledby="studio-dialog-title"
+>
+  <form method="dialog">
+    <button type="submit" class="studio-close" aria-label="Close">
+      <i class="ri-close-line" aria-hidden="true"></i>
+    </button>
+  </form>
+  <div id="studio-dialog-content"></div>
+  <div class="studio-gallery-controls" id="studio-gallery-controls" hidden>
+    <button type="button" data-photo-shift="-1" aria-label="Previous photo">
+      <i class="ri-arrow-left-line" aria-hidden="true"></i>
+    </button>
+    <span role="status" id="studio-photo-count"></span>
+    <button type="button" data-photo-shift="1" aria-label="Next photo">
+      <i class="ri-arrow-right-line" aria-hidden="true"></i>
+    </button>
+  </div>
+</dialog>
+<template id="class-contemporary"
+  ><img
+    src="../assets/images/contemporary.jpg"
+    alt=""
+    loading="lazy"
+    width="887"
+    height="443" />
+  <div class="studio-dialog-copy">
+    <h2 id="studio-dialog-title">Contemporary</h2>
+    <p>
+      Start with weight shifts and a guided warm-up, then link the movements in
+      a short phrase.
+    </p>
+    <a
+      class="studio-button studio-button-dark"
+      href="classes.html?style=contemporary#plan-a-class"
+      data-plan="contemporary"
+      >Choose this style
+      <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+    ></a></div
+></template>
+<template id="class-ballet"
+  ><img
+    src="../assets/images/ballet.jpg"
+    alt=""
+    loading="lazy"
+    width="887"
+    height="443" />
+  <div class="studio-dialog-copy">
+    <h2 id="studio-dialog-title">Ballet foundations</h2>
+    <p>
+      Work through pliés, tendus and simple centre exercises at a pace that
+      gives you time to find your balance.
+    </p>
+    <a
+      class="studio-button studio-button-dark"
+      href="classes.html?style=ballet#plan-a-class"
+      data-plan="ballet"
+      >Choose this style
+      <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+    ></a></div
+></template>
+<template id="class-salsa"
+  ><img
+    src="../assets/images/salsa.jpg"
+    alt=""
+    loading="lazy"
+    width="887"
+    height="443" />
+  <div class="studio-dialog-copy">
+    <h2 id="studio-dialog-title">Salsa</h2>
+    <p>
+      Practise the basic step on your own before trying partner patterns. You
+      can come alone.
+    </p>
+    <a
+      class="studio-button studio-button-dark"
+      href="classes.html?style=salsa#plan-a-class"
+      data-plan="salsa"
+      >Choose this style
+      <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+    ></a></div
+></template>
+<template id="class-hip-hop"
+  ><img
+    src="../assets/images/hip-hop.jpg"
+    alt=""
+    loading="lazy"
+    width="887"
+    height="443" />
+  <div class="studio-dialog-copy">
+    <h2 id="studio-dialog-title">Hip-hop</h2>
+    <p>
+      Learn the bounce and rock, experiment with rhythm and then put the steps
+      together in a short combination.
+    </p>
+    <a
+      class="studio-button studio-button-dark"
+      href="classes.html?style=hip-hop#plan-a-class"
+      data-plan="hip-hop"
+      >Choose this style
+      <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+    ></a></div
+></template>
+<template id="photo-contemporary"
+  ><img
+    src="../assets/images/contemporary.jpg"
+    alt="Contemporary dancer in rehearsal"
+    loading="lazy"
+    width="887"
+    height="443"
+  />
+  <div class="studio-dialog-copy">
+    <h2 id="studio-dialog-title">Contemporary</h2>
+  </div></template
+>
+<template id="photo-ballet"
+  ><img
+    src="../assets/images/ballet.jpg"
+    alt="Ballet foundations dancer in rehearsal"
+    loading="lazy"
+    width="887"
+    height="443"
+  />
+  <div class="studio-dialog-copy">
+    <h2 id="studio-dialog-title">Ballet foundations</h2>
+  </div></template
+>
+<template id="photo-salsa"
+  ><img
+    src="../assets/images/salsa.jpg"
+    alt="Salsa dancer in rehearsal"
+    loading="lazy"
+    width="887"
+    height="443"
+  />
+  <div class="studio-dialog-copy">
+    <h2 id="studio-dialog-title">Salsa</h2>
+  </div></template
+>
+<template id="photo-hip-hop"
+  ><img
+    src="../assets/images/hip-hop.jpg"
+    alt="Hip-hop dancer in rehearsal"
+    loading="lazy"
+    width="887"
+    height="443"
+  />
+  <div class="studio-dialog-copy">
+    <h2 id="studio-dialog-title">Hip-hop</h2>
+  </div></template
+>
+
+  </body>
+</html>

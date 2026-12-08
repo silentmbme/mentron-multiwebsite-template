@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": [":root {\n  --m-bg: #f3f0ff;\n  --m-surface: #fff;\n  --m-ink: #17132d;\n  --m-muted: #6f6a82;\n  --m-line: #ddd8ef;\n  --m-primary: #6b57f5;\n  --m-primary-dark: #4933d3;\n  --m-accent: #ffbc12;\n  --m-coral: #ff745e;\n  --m-display: \"Unbounded\", system-ui, sans-serif;\n  --m-heading: \"Manrope\", system-ui, sans-serif;\n  --m-body: \"Inter\", system-ui, sans-serif;\n  --m-shell: 1780px;\n}\n"],
+  "mappings": "AAAA;AACE,UAAA;AACA,eAAA;AACA,WAAA;AACA,aAAA;AACA,YAAA;AACA,eAAA;AACA,oBAAA;AACA,cAAA;AACA,aAAA;AACA;IAAA,WAAA;IAAA,SAAA;IAAA;AACA;IAAA,SAAA;IAAA,SAAA;IAAA;AACA;IAAA,OAAA;IAAA,SAAA;IAAA;AACA,aAAA;;",
+  "names": []
+}

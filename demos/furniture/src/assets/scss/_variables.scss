@@ -1,0 +1,27 @@
+$cream: #f7f3ec;
+$paper: #fbfaf7;
+$sand: #eee7dc;
+$ink: #211d18;
+$muted: #777067;
+$line: #e6dfd4;
+$brass: #a67535;
+$brass-light: #c49352;
+$night: #191713;
+$sage: #737b65;
+$body-font: "DM Sans", "Inter Local", Arial, sans-serif;
+$display-font: "Playfair Display", "Bodoni MT", Georgia, serif;
+
+:root {
+  --f-cream: #{$cream};
+  --f-paper: #{$paper};
+  --f-sand: #{$sand};
+  --f-ink: #{$ink};
+  --f-muted: #{$muted};
+  --f-line: #{$line};
+  --f-brass: #{$brass};
+  --f-brass-light: #{$brass-light};
+  --f-night: #{$night};
+  --f-sage: #{$sage};
+  --f-body: #{$body-font};
+  --f-display: #{$display-font};
+}

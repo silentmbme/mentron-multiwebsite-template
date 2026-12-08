@@ -1,0 +1,1686 @@
+@use "../variables";
+/* ######## CARDS END######## */
+.card {
+  margin-block-end: 1.5rem;
+  border: 1px solid variables.$border;
+  border-radius: 0.625rem;
+  box-shadow: none;
+  width: 100%;
+  color: variables.$color;
+  position: relative;
+  background-color: variables.$background;
+  &.custom-card {
+    box-shadow: none;
+  }
+
+  .filled {
+    display: none;
+  }
+
+  .feature-avatar-1 {
+    background-color: #{variables.$gray-100};
+    color: #{variables.$white};
+  }
+
+  .overlay-content {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+  }
+
+  .feature-content {
+    background-color: #{variables.$gray-100};
+  }
+
+  &:hover,
+  &.hover-active {
+    .filled {
+      display: inline-block;
+    }
+
+    .outline {
+      display: none;
+    }
+
+    .feature-avatar {
+      transform: scale(1.2);
+    }
+
+    .feature-avatar-1 {
+      background-color: #{variables.$primary};
+      color: variables.$white;
+      transform: scale(0.8);
+      transition: transform ease 0.3s;
+
+      &.feature-avatar-1-secondary {
+        background-color: rgba(var(--secondary-rgb), 0.1);
+      }
+
+      &.feature-avatar-1-success {
+        background-color: rgba(var(--success-rgb), 0.1);
+      }
+
+      &.feature-avatar-1-danger {
+        background-color: rgba(var(--danger-rgb), 0.1);
+      }
+
+      &.feature-avatar-1-pink {
+        background-color: rgba(var(--pink-rgb), 0.1);
+      }
+      &.bg-secondary-gradient {
+        background-color: #{variables.$secondary};
+      }
+      &.bg-info-gradient {
+        background-color: #{variables.$info};
+      }
+      &.bg-warning-gradient {
+        background-color: #{variables.$warning};
+      }
+    }
+
+    .feature-avatar-2 {
+      background-color: #{variables.$primary};
+      color: variables.$white;
+
+      &.feature-avatar-2-primary {
+        background-color: #{variables.$primary};
+      }
+
+      &.feature-avatar-2-secondary {
+        background-color: rgba(var(--secondary-rgb), 0.1);
+      }
+
+      &.feature-avatar-2-success {
+        background-color: rgba(var(--success-rgb), 0.1);
+      }
+
+      &.feature-avatar-2-danger {
+        background-color: rgba(var(--danger-rgb), 0.1);
+      }
+
+      &.feature-avatar-2-pink {
+        background-color: rgba(var(--pink-rgb), 0.1);
+      }
+    }
+
+    .feature-avatar-3 {
+      background-color: variables.$white-2;
+    }
+
+    .overlay-content {
+      opacity: 1;
+    }
+
+    .muted-content {
+      color: variables.$white;
+      opacity: 0.7;
+    }
+  }
+
+  .tool-img-white {
+    display: none;
+  }
+}
+
+.card-body {
+  padding: 1.25rem;
+  color: #{variables.$color};
+}
+
+.feature-card {
+  transition: all ease 0.3s;
+  border-width: 1px;
+  border-style: solid;
+  box-shadow: none;
+  cursor: pointer;
+}
+
+.feature-card-1 {
+  background-color: #{variables.$primary};
+  color: variables.$white;
+  z-index: 1;
+
+  &::before {
+    content: "variables.$";
+    position: absolute;
+    font-size: 150px;
+    font-weight: 600;
+    color: variables.$white;
+    inset-inline-end: 5%;
+    inset-block-start: 50%;
+    transform: translateY(-50%);
+    opacity: 0.1;
+    z-index: -1;
+  }
+}
+
+.feature-card-2 {
+  box-shadow: none;
+  border: 1px solid #{variables.$border};
+  background-color: rgba(255, 255, 255, 0.08);
+  transition: all 0.2s ease-out;
+
+  &:not(.active):hover,
+  &.active {
+    border-color: transparent;
+  }
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 4px 25px variables.$black-1;
+    transform: translate(0, -5px);
+  }
+}
+
+.feature-card-3 {
+  transition: all ease 0.3s;
+  overflow: hidden;
+  z-index: 1;
+  cursor: pointer;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -8%;
+    inset-block-end: -0%;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: variables.$white;
+    visibility: hidden;
+    opacity: 0.07;
+    z-index: -1;
+  }
+
+  &::before {
+    inset-inline-end: 0%;
+    inset-block-end: -25%;
+  }
+
+  &:hover {
+    background-color: #{variables.$primary};
+
+    &::before,
+    &::after {
+      visibility: visible;
+    }
+  }
+
+  &.secondary {
+    &:hover {
+      background-color: #{variables.$secondary};
+    }
+  }
+}
+
+.feature-card-4 {
+  .bg-deck {
+    background-color: #{variables.$gray-100};
+  }
+
+  &:hover {
+    .bg-deck {
+      background-color: #{variables.$gray-200};
+    }
+  }
+
+  .icon {
+    background-color: variables.$custom-white;
+  }
+
+  &.feature-card-4-primary {
+    .bg-deck {
+      background-color: #{variables.$primary-01};
+    }
+
+    .icon {
+      background-color: variables.$primary-05;
+
+      .feature-avatar {
+        background-color: variables.$primary;
+        color: variables.$white;
+      }
+    }
+
+    &.hover {
+      &:hover {
+        .bg-deck {
+          background-color: #{variables.$primary};
+        }
+
+        .avatar {
+          transform: scale(1);
+          background-color: variables.$white;
+          color: variables.$primary;
+        }
+
+        .icon {
+          background-color: variables.$primary;
+        }
+      }
+
+      .bg-deck {
+        background-color: #{variables.$primary-01};
+      }
+    }
+  }
+
+  &.feature-card-4-secondary {
+    .bg-deck {
+      background-color: rgba(var(--secondary-rgb), 0.1);
+    }
+
+    .icon {
+      background-color: rgba(var(--secondary-rgb), 0.5);
+
+      .feature-avatar {
+        background-color: variables.$secondary;
+        color: variables.$white;
+      }
+    }
+
+    &.hover {
+      &:hover {
+        .bg-deck {
+          background-color: variables.$secondary;
+        }
+
+        .avatar {
+          transform: scale(1);
+          background-color: variables.$white;
+          color: variables.$secondary;
+        }
+
+        .icon {
+          background-color: variables.$secondary;
+        }
+      }
+
+      .bg-deck {
+        background-color: rgba(var(--secondary-rgb), 0.1);
+      }
+    }
+  }
+
+  &.feature-card-4-success {
+    .bg-deck {
+      background-color: rgba(var(--success-rgb), 0.1);
+    }
+
+    .icon {
+      background-color: rgba(var(--success-rgb), 0.5);
+
+      .feature-avatar {
+        background-color: variables.$success;
+        color: variables.$white;
+      }
+    }
+
+    &.hover {
+      &:hover {
+        .bg-deck {
+          background-color: variables.$success;
+        }
+
+        .avatar {
+          transform: scale(1);
+          background-color: variables.$white;
+          color: variables.$success;
+        }
+
+        .icon {
+          background-color: variables.$success;
+        }
+      }
+
+      .bg-deck {
+        background-color: rgba(var(--success-rgb), 0.1);
+      }
+    }
+  }
+
+  &.feature-card-4-danger {
+    .bg-deck {
+      background-color: rgba(var(--danger-rgb), 0.1);
+    }
+
+    .icon {
+      background-color: rgba(var(--danger-rgb), 0.5);
+
+      .feature-avatar {
+        background-color: variables.$danger;
+        color: variables.$white;
+      }
+    }
+
+    &.hover {
+      &:hover {
+        .bg-deck {
+          background-color: variables.$danger;
+        }
+
+        .avatar {
+          transform: scale(1);
+          background-color: variables.$white;
+          color: variables.$danger;
+        }
+
+        .icon {
+          background-color: variables.$danger;
+        }
+      }
+
+      .bg-deck {
+        background-color: rgba(var(--danger-rgb), 0.1);
+      }
+    }
+  }
+
+  &.feature-card-4-info {
+    .bg-deck {
+      background-color: rgba(var(--info-rgb), 0.1);
+    }
+
+    .icon {
+      background-color: rgba(var(--info-rgb), 0.5);
+
+      .feature-avatar {
+        background-color: variables.$info;
+        color: variables.$white;
+      }
+    }
+
+    &.hover {
+      &:hover {
+        .bg-deck {
+          background-color: variables.$info;
+        }
+
+        .avatar {
+          transform: scale(1);
+          background-color: variables.$white;
+          color: variables.$info;
+        }
+
+        .icon {
+          background-color: variables.$info;
+        }
+      }
+
+      .bg-deck {
+        background-color: rgba(var(--info-rgb), 0.1);
+      }
+    }
+  }
+
+  &.feature-card-4-warning {
+    .bg-deck {
+      background-color: rgba(var(--warning-rgb), 0.1);
+    }
+
+    .icon {
+      background-color: rgba(var(--warning-rgb), 0.5);
+
+      .feature-avatar {
+        background-color: variables.$warning;
+        color: variables.$white;
+      }
+    }
+
+    &.hover {
+      &:hover {
+        .bg-deck {
+          background-color: variables.$warning;
+        }
+
+        .avatar {
+          transform: scale(1);
+          background-color: variables.$white;
+          color: variables.$warning;
+        }
+
+        .icon {
+          background-color: variables.$warning;
+        }
+      }
+
+      .bg-deck {
+        background-color: rgba(var(--warning-rgb), 0.1);
+      }
+    }
+  }
+  .feature-card-4-icon {
+    position: absolute;
+    content: "";
+    inset-block-start: -38px;
+  }
+}
+
+.feature-card-5 {
+  background-color: variables.$custom-white;
+  margin: 20px;
+  z-index: 1;
+  border-radius: 0.625rem;
+
+  &.feature-card-5-primary {
+    &:hover {
+      &::after {
+        background-color: #{variables.$primary-02};
+      }
+    }
+
+    &::after {
+      background-color: #{variables.$primary-005};
+    }
+  }
+
+  &.feature-card-5-secondary {
+    &:hover {
+      &::after {
+        background-color: rgba(var(--secondary-rgb), 0.2);
+      }
+    }
+
+    &::after {
+      background-color: rgba(var(--secondary-rgb), 0.05);
+    }
+  }
+
+  &.feature-card-5-success {
+    &:hover {
+      &::after {
+        background-color: rgba(var(--success-rgb), 0.2);
+      }
+    }
+
+    &::after {
+      background-color: rgba(var(--success-rgb), 0.05);
+    }
+  }
+}
+
+.feature-card-8 {
+  background-color: variables.$white;
+  margin: 20px;
+  z-index: 1;
+
+  &::after {
+    content: "";
+    width: calc(100% + 30px);
+    height: 90%;
+    border-radius: 7px;
+    position: absolute;
+    inset-block-start: -15px;
+    inset-inline-start: 50%;
+    transform: translateX(-50%);
+    background-color: #{variables.$gray-200};
+    transition: all ease-in-out 0.3s;
+    z-index: -1;
+  }
+
+  &.feature-card-8-primary {
+    &:hover {
+      &::after {
+        background-color: #{variables.$primary-02};
+      }
+    }
+  }
+
+  &.feature-card-8-secondary {
+    &:hover {
+      &::after {
+        background-color: rgba(var(--secondary-rgb), 0.2);
+      }
+    }
+  }
+
+  &.feature-card-8-success {
+    &:hover {
+      &::after {
+        background-color: rgba(var(--success-rgb), 0.2);
+      }
+    }
+  }
+}
+
+.feature-card-6 {
+  &:hover,
+  &.hover-active {
+    background-color: #{variables.$primary};
+    color: variables.$white;
+  }
+}
+
+.feature-card-7 {
+  position: relative;
+  background-color: variables.$custom-white;
+  transform-style: preserve-3d;
+
+  &::before,
+  &::after {
+    content: "";
+    height: 100%;
+    position: absolute;
+    border-radius: calc(0.625rem + 10px);
+    inset-inline-start: 50%;
+    opacity: 0;
+    transition: opacity ease 0.3s;
+  }
+
+  &::before {
+    width: 96%;
+    inset-block-end: -6%;
+    background-color: #{variables.$primary-05};
+    transform: translateX(-50%) translateZ(-1px);
+  }
+
+  &::after {
+    width: 91%;
+    inset-block-end: -12%;
+    background-color: #{variables.$primary-02};
+    transform: translateX(-50%) translateZ(-2px);
+  }
+
+  &:hover,
+  &.hover-active {
+    &::before,
+    &::after {
+      opacity: 1;
+    }
+  }
+
+  &.feature-card-7-secondary {
+    &::before {
+      background-color: rgba(var(--secondary-rgb), 0.5);
+    }
+
+    &::after {
+      background-color: rgba(var(--secondary-rgb), 0.2);
+    }
+  }
+
+  &.feature-card-7-success {
+    &::before {
+      background-color: rgba(var(--success-rgb), 0.5);
+    }
+
+    &::after {
+      background-color: rgba(var(--success-rgb), 0.2);
+    }
+  }
+
+  &.feature-card-7-danger {
+    &::before {
+      background-color: rgba(var(--danger-rgb), 0.5);
+    }
+
+    &::after {
+      background-color: rgba(var(--danger-rgb), 0.2);
+    }
+  }
+
+  &.feature-card-7-info {
+    &::before {
+      background-color: rgba(var(--info-rgb), 0.5);
+    }
+
+    &::after {
+      background-color: rgba(var(--info-rgb), 0.2);
+    }
+  }
+
+  &.feature-card-7-warning {
+    &::before {
+      background-color: rgba(var(--warning-rgb), 0.5);
+    }
+
+    &::after {
+      background-color: rgba(var(--warning-rgb), 0.2);
+    }
+  }
+}
+
+.feature-card-9 {
+  transition: all 350ms ease-in;
+  padding-block-end: 0;
+  overflow: hidden;
+  z-index: 1;
+
+  &:hover {
+    background-color: #{variables.$primary};
+    color: variables.$white;
+
+    .card-body,
+    h5 {
+      color: variables.$white;
+    }
+
+    svg {
+      fill: variables.$white;
+    }
+
+    &::before,
+    &::after {
+      visibility: visible;
+    }
+
+    .subtitle {
+      color: variables.$white;
+    }
+
+    .svg-image-bg {
+      background-color: #{variables.$white-3};
+    }
+  }
+
+  &.hover {
+    background-color: #{variables.$primary};
+    color: variables.$white;
+
+    svg {
+      fill: variables.$white;
+    }
+
+    &::before,
+    &::after {
+      visibility: visible;
+    }
+
+    .subtitle {
+      color: variables.$white;
+    }
+  }
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -8%;
+    inset-block-start: 0;
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background-color: variables.$white;
+    visibility: hidden;
+    opacity: 0.07;
+    z-index: -1;
+  }
+
+  &::before {
+    inset-inline-end: 0;
+    inset-block-start: -12%;
+  }
+}
+
+.feature-card-10 {
+  background-color: variables.$custom-white;
+  transition: 0.3s;
+
+  .icon {
+    padding: 15px 18px;
+    border-end-start-radius: 15px;
+    border-start-start-radius: 5px;
+    border-end-end-radius: 5px;
+    border-start-end-radius: 5px;
+    color: variables.$white;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset-inline-start: 10px;
+      inset-block-start: -3px;
+      height: 30px;
+      width: 30px;
+      border-radius: 50%;
+      background-color: variables.$custom-white;
+      opacity: 0.2;
+    }
+  }
+
+  &:hover {
+    transform: translate(0, 3px);
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.feature-card-11 {
+  border-start-start-radius: 50% 10%;
+  border-start-end-radius: 20% 40%;
+  border-end-end-radius: 50% 10%;
+  border-end-start-radius: 20% 40%;
+  background-color: transparent;
+  margin-block-end: 0;
+
+  .icon {
+    padding: 13px 16px;
+    border-start-start-radius: 55% 30%;
+    border-start-end-radius: 3px;
+    border-end-end-radius: 3px;
+    border-end-start-radius: 3px;
+    color: variables.$white;
+    margin-inline-end: 15px;
+    background-color: rgba(255, 255, 255, 0.2);
+    font-size: 15px;
+    transition: all ease 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset-inline-start: -10px;
+      inset-block-start: -10px;
+      height: 30px;
+      width: 30px;
+      border-radius: 10px;
+      background-color: variables.$white;
+      opacity: 0.08;
+    }
+  }
+
+  &:hover {
+    .icon {
+      transform: rotate(45deg);
+    }
+  }
+}
+
+.feature-card-12 {
+  transition-duration: 0.3s;
+
+  &:hover {
+    box-shadow: 0px 6px 18px 4px rgb(6 10 48 / 8%);
+    transform: translateY(10px);
+  }
+}
+
+.feature-card-13 {
+  transition: all 0.3s ease-in-out;
+  z-index: 1;
+  text-align: start;
+  background: variables.$custom-white 95% 95% / auto no-repeat scroll;
+  background-size: 20% 32%;
+
+  &:hover {
+    background: #{variables.$primary-09} 95% 95% / auto no-repeat scroll !important;
+    background-size: 20% 32% !important;
+    color: variables.$white;
+    transform: scale(1.03);
+
+    .subtitle {
+      color: variables.$white;
+    }
+
+    .svg-image-bg {
+      background-color: #{variables.$white-1};
+      color: #{variables.$white};
+    }
+    &::before {
+      background-color: #{variables.$white};
+    }
+  }
+
+  &.hover {
+    background: #{variables.$primary} 95% 95% / auto no-repeat scroll;
+    background-size: 20% 32%;
+    color: variables.$white;
+    transform: scale(1.03);
+
+    .subtitle {
+      color: variables.$white;
+    }
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset-inline-end: -30px;
+    inset-block-start: -11%;
+    height: 80px;
+    filter: contrast(0.95);
+    width: 80px;
+    background-color: #{variables.$gray1};
+    z-index: -1;
+    border-radius: 50%;
+    opacity: 0.06;
+  }
+}
+
+.feature-card-15 {
+  transition-duration: 0.4s;
+  margin-block-end: 2rem;
+
+  &:hover {
+    transform: translateY(-7px);
+    border-color: #{variables.$primary-04};
+  }
+
+  &.bg-image {
+    &.primary {
+      background-image: radial-gradient(
+        circle at 95% 10%,
+        var(--primary005) 9.5%,
+        transparent -4%
+      );
+      .main-features {
+        color: variables.$primary;
+      }
+    }
+    &.secondary {
+      background-image: radial-gradient(
+        circle at 95% 10%,
+        rgba(var(--secondary-rgb), 0.05) 9.5%,
+        transparent -4%
+      );
+      .main-features {
+        color: variables.$secondary;
+      }
+    }
+    &.warning {
+      background-image: radial-gradient(
+        circle at 95% 10%,
+        rgba(var(--warning-rgb), 0.075) 9.5%,
+        transparent -4%
+      );
+      .main-features {
+        color: variables.$warning;
+      }
+    }
+    &.info {
+      background-image: radial-gradient(
+        circle at 95% 10%,
+        rgba(var(--info-rgb), 0.05) 9.5%,
+        transparent -4%
+      );
+      .main-features {
+        color: variables.$info;
+      }
+    }
+    &.success {
+      background-image: radial-gradient(
+        circle at 95% 10%,
+        rgba(var(--success-rgb), 0.05) 9.5%,
+        transparent -4%
+      );
+      .main-features {
+        color: variables.$success;
+      }
+    }
+    &.danger {
+      background-image: radial-gradient(
+        circle at 95% 10%,
+        rgba(var(--danger-rgb), 0.05) 9.5%,
+        transparent -4%
+      );
+      .main-features {
+        color: variables.$danger;
+      }
+    }
+    &:hover {
+      box-shadow:
+        0 0 0 rgba(0, 0, 0, 0.05),
+        0 0 0 white,
+        -0.2rem 0 0.75rem 0 rgba(0, 0, 0, 0.1);
+    }
+    &.add-class {
+      background-image: radial-gradient(
+        circle at 114% 52%,
+        rgba(var(--primary-rgb), 0.03) 25.5%,
+        transparent -4%
+      );
+    }
+  }
+
+  .feature-bg {
+    position: relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset-inline-end: -16%;
+      inset-block-start: 24%;
+      height: 50px;
+      width: 50px;
+      border-end-start-radius: 3px;
+      z-index: 0;
+    }
+  }
+
+  &.primary {
+    .feature-bg {
+      &::before {
+        background: linear-gradient(
+          218deg,
+          transparent 10%,
+          variables.$primary-02 90%
+        );
+      }
+    }
+  }
+
+  &.blue {
+    .feature-bg {
+      &::before {
+        background: linear-gradient(
+          218deg,
+          transparent 10%,
+          rgba(var(--blue-rgb), 0.2) 90%
+        );
+      }
+    }
+  }
+
+  &.pink {
+    .feature-bg {
+      &::before {
+        background: linear-gradient(
+          218deg,
+          transparent 10%,
+          rgba(var(--pink-rgb), 0.2) 90%
+        );
+      }
+    }
+  }
+
+  &.info {
+    .feature-bg {
+      &::before {
+        background: linear-gradient(
+          218deg,
+          transparent 10%,
+          rgba(var(--info-rgb), 0.2) 90%
+        );
+      }
+    }
+  }
+
+  &.success {
+    .feature-bg {
+      &::before {
+        background: linear-gradient(
+          218deg,
+          transparent 10%,
+          rgba(var(--success-rgb), 0.2) 90%
+        );
+      }
+    }
+  }
+
+  &.purple {
+    .feature-bg {
+      &::before {
+        background: linear-gradient(
+          218deg,
+          transparent 10%,
+          rgba(var(--purple-rgb), 0.2) 90%
+        );
+      }
+    }
+  }
+
+  &.danger {
+    .feature-bg {
+      &::before {
+        background: linear-gradient(
+          218deg,
+          transparent 10%,
+          rgba(var(--danger-rgb), 0.2) 90%
+        );
+      }
+    }
+  }
+
+  &.secondary {
+    .feature-bg {
+      &::before {
+        background: linear-gradient(
+          218deg,
+          transparent 10%,
+          rgba(var(--secondary-rgb), 0.2) 90%
+        );
+      }
+    }
+  }
+
+  &.teal {
+    .feature-bg {
+      &::before {
+        background: linear-gradient(
+          218deg,
+          transparent 10%,
+          rgba(var(--teal-rgb), 0.2) 90%
+        );
+      }
+    }
+  }
+
+  &.coffee {
+    .feature-bg {
+      background: linear-gradient(to right, #936237 0%, #603e23 100%);
+    }
+
+    .feature-icon {
+      background: rgb(96 62 35 / 20%);
+      border: 1px solid #936237;
+
+      .avatar {
+        background: linear-gradient(to right, #936237 0%, #603e23 100%);
+      }
+    }
+  }
+
+  &.warning {
+    .feature-bg {
+      &::before {
+        background: linear-gradient(
+          218deg,
+          transparent 10%,
+          rgba(var(--warning-rgb), 0.2) 90%
+        );
+      }
+    }
+  }
+  &:hover {
+    &.secondary-border {
+      border-color: variables.$secondary;
+    }
+
+    &.pink-border {
+      border-color: variables.$pink;
+    }
+    &.info-border {
+      border-color: variables.$info;
+    }
+  }
+  &.sub-card {
+    &:before {
+      position: absolute;
+      content: "";
+      width: 100px;
+      height: 100px;
+      inset-inline-start: -48px;
+      inset-block-end: 58px;
+      background-color: variables.$primary;
+      opacity: 0.03;
+      transform: rotate(45deg);
+      border-start-end-radius: 1.25rem;
+    }
+  }
+}
+
+.feature-card-16 {
+  transition: all 350ms ease-in;
+  padding-block-end: 0;
+  overflow: hidden;
+  z-index: 1;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -6%;
+    inset-block-start: 0;
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background-color: variables.$primary;
+    opacity: 0.05;
+    z-index: -1;
+  }
+
+  &::before {
+    inset-inline-end: 3px;
+    inset-block-start: -10%;
+  }
+
+  &.secondary {
+    &::before,
+    &::after {
+      background-color: variables.$secondary;
+    }
+  }
+
+  &.success {
+    &::before,
+    &::after {
+      background-color: variables.$success;
+    }
+  }
+
+  &.danger {
+    &::before,
+    &::after {
+      background-color: variables.$danger;
+    }
+  }
+
+  &.warning {
+    &::before,
+    &::after {
+      background-color: variables.$warning;
+    }
+  }
+
+  &.pink {
+    &::before,
+    &::after {
+      background-color: variables.$pink;
+    }
+  }
+
+  &.info {
+    &::before,
+    &::after {
+      background-color: variables.$info;
+    }
+  }
+}
+
+.feature-card-17 {
+  position: relative;
+  margin-block-end: 3rem !important;
+
+  .icon {
+    position: absolute;
+    inset-block-start: -12%;
+    inset-inline-start: 45%;
+  }
+
+  &.primary {
+    border-block-start: 2px solid variables.$primary;
+  }
+
+  &.secondary {
+    border-block-start: 2px solid variables.$secondary;
+  }
+
+  &.success {
+    border-block-start: 2px solid variables.$success;
+  }
+
+  &.danger {
+    border-block-start: 2px solid variables.$danger;
+  }
+
+  &.info {
+    border-block-start: 2px solid variables.$info;
+  }
+
+  &.pink {
+    border-block-start: 2px solid variables.$pink;
+  }
+}
+
+.feature-card-18 {
+  padding-block-end: 0;
+  overflow: hidden;
+  z-index: 1;
+
+  &:hover {
+    svg {
+      fill: variables.$white;
+    }
+
+    &::before,
+    &::after {
+      visibility: visible;
+    }
+
+    .subtitle {
+      color: variables.$white;
+    }
+
+    &.pr-card {
+      background: variables.$primary-01;
+    }
+    &.succ-card {
+      background: rgba(var(--success-rgb), 0.1);
+    }
+    &.snd-card {
+      background: rgba(var(--secondary-rgb), 0.1);
+    }
+    &.dgr-card {
+      background: rgba(var(--danger-rgb), 0.1);
+    }
+    &.warning-card {
+      background: rgba(var(--warning-rgb), 0.1);
+    }
+    &.info-card {
+      background: rgba(var(--info-rgb), 0.1);
+    }
+
+    .feature-avatar {
+      i {
+        transition: 0.2s ease-in-out;
+      }
+    }
+  }
+
+  &.hover {
+    background-color: #{variables.$primary};
+    color: variables.$white;
+
+    svg {
+      fill: variables.$white;
+    }
+
+    &::before,
+    &::after {
+      visibility: visible;
+    }
+
+    .subtitle {
+      color: variables.$white;
+    }
+  }
+
+  &::before {
+    inset-inline-end: 0;
+    inset-block-start: -12%;
+  }
+}
+
+.card-aside-column {
+  min-width: 5rem;
+  width: 30%;
+  -ms-flex: 0 0 30%;
+  flex: 0 0 30%;
+  background: no-repeat center/cover;
+}
+
+.card-header {
+  background-color: variables.$white;
+  border-color: variables.$border;
+}
+
+.feature-card-box-shadow {
+  transition: all 0.3s;
+  &:hover {
+    box-shadow: 0 0 5px 4px #{variables.$primary-01};
+  }
+}
+
+.feature-cards1 {
+  &:hover {
+    box-shadow: -2px 3px 10px 0 rgba(0, 0, 0, 0.06);
+  }
+  &.primary {
+    background-color: rgba(var(--primary-rgb), 0.05);
+  }
+  &.secondary {
+    background-color: rgba(var(--secondary-rgb), 0.05);
+  }
+  &.info {
+    background-color: rgba(var(--info-rgb), 0.05);
+  }
+  &.warning {
+    background-color: rgba(var(--warning-rgb), 0.05);
+  }
+}
+
+.feature-cards2 {
+  &::after {
+    content: "";
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: 0;
+    width: 0;
+    height: 2px;
+    background: #{variables.$primary};
+    transition: 0.3s;
+  }
+
+  &:hover::after {
+    width: 100%;
+  }
+}
+
+.project-cards {
+  &:before {
+    content: "";
+    display: block;
+    position: absolute;
+    border: 2px solid variables.$warning;
+    width: 100%;
+    height: 100%;
+    inset-inline-end: 10px;
+    top: 10px;
+    z-index: 1;
+    border-radius: 7px;
+  }
+}
+
+[data-theme-mode="dark"] {
+  .feature-hover-card::before {
+    filter: invert(1);
+  }
+}
+.feature-hover-card {
+  transition: 0.4s;
+  &.primary {
+    &:hover {
+      background-color: #{variables.$primary};
+    }
+    .icon-style {
+      background-color: variables.$primary;
+    }
+  }
+  &.secondary {
+    &:hover {
+      background-color: #{variables.$secondary};
+    }
+    .icon-style {
+      background-color: variables.$secondary;
+    }
+  }
+  &.warning {
+    &:hover {
+      background-color: #{variables.$warning};
+    }
+    .icon-style {
+      background-color: variables.$warning;
+    }
+  }
+  &.info {
+    &:hover {
+      background-color: #{variables.$info};
+    }
+    .icon-style {
+      background-color: variables.$info;
+    }
+  }
+  &.success {
+    &:hover {
+      background-color: #{variables.$success};
+    }
+    .icon-style {
+      background-color: variables.$success;
+    }
+  }
+  &.danger {
+    &:hover {
+      background-color: #{variables.$danger};
+    }
+    .icon-style {
+      background-color: variables.$danger;
+    }
+  }
+  &:hover {
+    color: white;
+    .sub-title {
+      color: white;
+    }
+
+    .sub-title1 {
+      color: white;
+      opacity: 0.8;
+    }
+  }
+
+  .sub-title1 {
+    font-size: 15px;
+  }
+  .icon-style {
+    width: 3.5rem;
+    height: 3.5rem;
+    font-size: 20px;
+    box-shadow: 0 3px 5px #{variables.$black-1};
+    margin-block-end: 1rem;
+    text-align: center;
+    line-height: 3rem;
+    padding: 6px;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 100%;
+    background-repeat: no-repeat;
+    inset-inline-end: 0px;
+    opacity: 0.025;
+    background-size: cover;
+  }
+  &.add-class {
+    &::before {
+      filter: invert(1);
+    }
+  }
+}
+
+.feature-cards3 {
+  &:hover {
+    background-color: #{variables.$primary};
+    color: white;
+
+    .icon-style1 {
+      background-color: white;
+      color: #{variables.$primary};
+      box-shadow: -9px -8px 0px variables.$white-2;
+    }
+    .card-body,
+    .sub-title {
+      color: white;
+    }
+    .sub-title1 {
+      color: white;
+      opacity: 0.8;
+    }
+  }
+
+  .icon-style1 {
+    background-color: #{variables.$primary};
+    color: white;
+    border-radius: 0.635rem;
+    transition: all 0.3s ease-out 0s;
+    box-shadow: 9px 8px 0px #{variables.$primary-02};
+  }
+}
+
+.hover-primary-transparent {
+  transition: 0.3s;
+  &:hover {
+    background-color: #{variables.$primary-01};
+  }
+}
+.card-header {
+  padding: 1rem 1.25rem;
+  background-color: transparent;
+}
+.card-title {
+  margin-block-end: 0;
+  font-weight: 700;
+}
+
+.carosel-shape-horizontal {
+  position: absolute;
+  width: 100%;
+  height: 115px;
+  inset-inline-start: 0px;
+  z-index: -1;
+  opacity: 0.94;
+  &.color1 {
+    background-color: #f9c56c;
+  }
+  &.color2 {
+    background-color: #bbb8e1;
+  }
+  &.color3 {
+    background-color: #bbb9cd;
+  }
+  &.color4 {
+    background-color: #9fd8e7;
+  }
+  &.color5 {
+    background-color: #cbacc0;
+  }
+  &.color6 {
+    background-color: #dda27f;
+  }
+}
+
+.team-bg {
+  .team-social-icons {
+    width: 34px;
+    height: 34px;
+  }
+  .card-body {
+    padding: 1.75rem;
+  }
+}
+
+.blog-image-card {
+  position: relative;
+}
+
+.hover-card {
+  position: relative;
+  .add-style {
+    position: absolute;
+    content: "";
+    width: 90px;
+    height: 90px;
+    border: 8px solid variables.$primary-01;
+    inset-block-start: -23px;
+    inset-inline-end: -31px;
+    border-radius: 50%;
+    background: variables.$primary-01;
+    opacity: 0.2;
+  }
+}
+
+.team-card1 {
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.06);
+}
+
+.card-style-2 {
+  overflow: hidden;
+  &:hover {
+    border-color: variables.$primary-02;
+    box-shadow: 0 3px 10px 0px rgba(0, 0, 0, 0.1);
+    .badge.top-right-badge .badge-text {
+      max-width: 100px;
+      margin-left: 3px;
+    }
+    .btns-container-1 {
+      display: inline-flex;
+    }
+    .img-box-2 {
+      transform: scale(1.05);
+    }
+    .scale-img {
+      opacity: 0.55;
+    }
+  }
+  .top-right-badge {
+    padding: 0.3rem 0.6rem;
+    border-radius: 50rem;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    position: absolute;
+    inset-block-start: 1rem;
+    inset-inline-end: 1rem;
+    z-index: 1;
+    .badge-icon {
+      font-size: 0.875rem;
+    }
+    .badge-text {
+      max-width: 0;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      overflow: hidden;
+      margin: 0;
+      transition: all ease-in-out 0.25s;
+    }
+  }
+  .btns-container-1 {
+    position: absolute;
+    inset-inline-start: 50%;
+    inset-block-start: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    z-index: 2;
+  }
+  .card-img-top {
+    position: relative;
+  }
+  .btn-rounded {
+    height: 2.25rem;
+    width: 2.25rem;
+    padding: 0.75rem;
+    background-color: variables.$custom-white;
+    border: 1px solid variables.$border;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+    color: variables.$primary;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .img-box-2 {
+    transition: transform ease 0.5s;
+    background-color: rgb(var(--light-rgb));
+    max-height: 200px;
+    display: flex;
+    justify-content: center;
+    img {
+      max-width: 100%;
+      max-height: 100%;
+      min-height: 100%;
+      border-radius: 0.3rem;
+      -o-object-fit: contain;
+      object-fit: contain;
+      height: auto;
+    }
+  }
+  .btn-style-1 {
+    position: absolute;
+    inset-inline-end: 0px;
+    inset-block-end: 0px;
+    border-start-start-radius: 0.625rem;
+    border-start-end-radius: 0;
+    border-end-end-radius: 0;
+    border-end-start-radius: 0;
+    box-shadow: none !important;
+  }
+}
+.badge.top-left-badge {
+  padding: 0.45rem 0.65rem;
+  border-radius: 50rem;
+  position: absolute;
+  z-index: 1;
+  inset-block-start: 1rem;
+  inset-inline-start: 1rem;
+}
+
+.card.custom-card .card-footer {
+  background-color: transparent !important;
+  -webkit-border-before: 1px solid variables.$border;
+  border-block-start: 1px solid variables.$border;
+  padding: 1rem 1.25rem;
+  font-size: 0.813rem;
+}
+/* ######## CARDS END######## */
+
+/* Card Main Styles */
+.card {
+  .card-main-content {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 1.75rem;
+  }
+  .main-card-body {
+    padding: 3rem;
+    h5 {
+      line-height: 2.1rem;
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+  }
+}
+/* Card Main Styles */

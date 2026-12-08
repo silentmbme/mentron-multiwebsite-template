@@ -1,0 +1,375 @@
+@use "../variables";
+/* ######## BACKGROUND ######## */
+/* Start::background color */
+.bg-primary {
+  background-color: #{variables.$primary} !important;
+}
+
+.bg-secondary {
+  background-color: #{variables.$secondary} !important;
+}
+
+.bg-success {
+  background-color: #{variables.$success} !important;
+}
+
+.bg-pink {
+  background-color: #{variables.$pink} !important;
+}
+
+.bg-warning {
+  background-color: #{variables.$warning} !important;
+}
+
+.bg-danger {
+  background-color: #{variables.$danger} !important;
+}
+
+.bg-purple {
+  background-color: #{variables.$purple} !important;
+}
+
+.bg-info {
+  background-color: #{variables.$info} !important;
+}
+.bg-light {
+  background-color: variables.$light !important;
+}
+.bg-teal {
+  background-color: variables.$teal !important;
+}
+.bg-light {
+  background-color: variables.$light !important;
+}
+.bg-orange {
+  background-color: variables.$orange !important;
+}
+/* End::background color */
+
+/* Start::gray set */
+.bg-gray-100 {
+  background-color: #{variables.$gray-100};
+}
+
+.bg-gray-200 {
+  background-color: #{variables.$gray-200};
+}
+
+.bg-gray-600 {
+  background-color: #{variables.$gray-600};
+}
+
+/* End::gray set */
+
+/* Start::background transparent */
+.bg-primary-transparent {
+  background-color: rgba(var(--primary-rgb), 0.15);
+  border: 1px solid var(--primary01);
+}
+
+.bg-primary-transparent01 {
+  background-color: rgba(var(--primary-rgb), 0.1) !important;
+}
+
+.bg-primary-transparent015 {
+  background-color: rgba(var(--primary-rgb), 0.15) !important;
+}
+
+.bg-primary-transparent-08 {
+  background-color: #f4f9f8 !important;
+}
+
+.bg-secondary-transparent {
+  background-color: rgba(var(--secondary-rgb), 0.15);
+  border: 1px solid rgba(var(--secondary-rgb), 0.15);
+}
+
+.bg-secondary-transparent01 {
+  background-color: rgba(var(--secondary-rgb), 0.15);
+}
+
+.bg-info-transparent {
+  background-color: rgba(var(--info-rgb), 0.15);
+  border: 1px solid rgba(var(--info-rgb), 0.15);
+}
+
+.bg-info-transparent01 {
+  background-color: rgba(var(--info-rgb), 0.15);
+}
+
+.bg-success-transparent {
+  background-color: rgba(var(--success-rgb), 0.15);
+  border: 1px solid rgba(var(--success-rgb), 0.15);
+}
+
+.bg-success-transparent01 {
+  background-color: rgba(var(--success-rgb), 0.15);
+}
+
+.bg-warning-transparent {
+  background-color: rgba(var(--warning-rgb), 0.15);
+  border: 1px solid rgba(var(--warning-rgb), 0.15);
+}
+
+.bg-warning-transparent01 {
+  background-color: rgba(var(--warning-rgb), 0.15);
+}
+
+.bg-danger-transparent {
+  background-color: rgba(var(--danger-rgb), 0.15);
+  border: 1px solid rgba(var(--danger-rgb), 0.15);
+}
+
+.bg-danger-transparent01 {
+  background-color: rgba(var(--danger-rgb), 0.15);
+}
+
+.bg-pink-transparent {
+  background-color: rgba(var(--pink-rgb), 0.15);
+  border: 1px solid rgba(var(--pink-rgb), 0.15);
+}
+
+.bg-pink-transparent01 {
+  background-color: rgba(var(--pink-rgb), 0.15);
+}
+
+.bg-purple-transparent {
+  background-color: rgba(var(--purple-rgb), 0.15);
+  border: 1px solid rgba(var(--purple-rgb), 0.15);
+}
+
+.bg-purple-transparent01 {
+  background-color: rgba(var(--purple-rgb), 0.15);
+}
+
+.bg-teal-transparent {
+  background-color: rgba(var(--teal-rgb), 0.15);
+  border: 1px solid rgba(var(--teal-rgb), 0.15);
+}
+
+.bg-teal-transparent01 {
+  background-color: rgba(var(--teal-rgb), 0.15);
+}
+
+/* End::background transparent */
+
+/* Start::background gradient */
+.bg-primary-gradient {
+  background: #{variables.$primary-gradient1};
+}
+
+.bg-primary-gradient-dark {
+  background: #{variables.$primary-gradient-dark};
+}
+
+.bg-secondary-gradient {
+  background: #{variables.$secondary-gradient};
+}
+
+.bg-success-gradient {
+  background: #{variables.$success-gradient};
+}
+
+.bg-warning-gradient {
+  background: #{variables.$warning-gradient};
+}
+
+.bg-pink-gradient {
+  background: #{variables.$pink-gradient};
+}
+
+.bg-danger-gradient {
+  background: #{variables.$danger-gradient};
+}
+
+.bg-info-gradient {
+  background: #{variables.$info-gradient};
+}
+
+.bg-purple-gradient {
+  background: #{variables.$purple-gradient};
+}
+
+.bg-teal-gradient {
+  background: #{variables.$teal-gradient};
+}
+
+.bg-orange-gradient {
+  background: #{variables.$orange-gradient};
+}
+
+.bg-gray-transparent {
+  background-color: #dfecfa;
+}
+
+.bg-gray-custom {
+  background-color: #f4f9f8;
+}
+
+.bg-gray-custom1 {
+  background-color: #f4f9f8;
+}
+
+.bg-gray-gradient {
+  background: linear-gradient(to right, #739dd3 0%, rgb(157 190 229) 100%);
+}
+
+.bg-blue-gradient {
+  background: variables.$blue-gradient;
+}
+
+.bg-black-1 {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.bg-black-2 {
+  background-color: rgba(0, 0, 0, 0.2) !important;
+}
+.bg-black-3 {
+  background-color: rgba(0, 0, 0, 0.3) !important;
+}
+.bg-black-4 {
+  background-color: rgba(0, 0, 0, 0.4) !important;
+}
+.bg-black-5 {
+  background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+.bg-custom-white {
+  background-color: variables.$custom-white;
+}
+
+.bg-white-08 {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.bg-white-1 {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.bg-white-2 {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.bg-white-3 {
+  background-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.bg-white-9 {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.bg-white-83 {
+  background-color: rgba(255, 255, 255, 0.83) !important;
+}
+
+.bg-white-95 {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+}
+
+.bg-primary-01 {
+  background-color: #{variables.$primary-01} !important;
+}
+
+.bg-primary-dark {
+  background-color: #{variables.$primary-dark} !important;
+}
+
+.bg-primary-light2 {
+  background-color: #{variables.$primary-light2} !important;
+}
+
+.bg-primary-002 {
+  background-color: #{variables.$primary-002} !important;
+}
+
+.bg-primary-003 {
+  background-color: #{variables.$primary-003} !important;
+}
+
+.bg-primary-004 {
+  background-color: #{variables.$primary-004} !important;
+}
+
+.bg-primary-005 {
+  background-color: #{variables.$primary-005} !important;
+}
+
+.bg-primary-009 {
+  background-color: #{variables.$primary-009} !important;
+}
+
+.bg-primary-006 {
+  background-color: #{variables.$primary-006} !important;
+}
+
+.bg-primary-02 {
+  background-color: #{variables.$primary-02} !important;
+}
+
+.bg-primary-03 {
+  background-color: #{variables.$primary-03} !important;
+}
+
+.bg-primary-04 {
+  background-color: #{variables.$primary-04} !important;
+}
+
+.bg-primary-05 {
+  background-color: #{variables.$primary-05} !important;
+}
+
+.bg-primary-06 {
+  background-color: #{variables.$primary-06} !important;
+}
+
+.bg-primary-07 {
+  background-color: #{variables.$primary-07} !important;
+}
+
+.bg-primary-08 {
+  background-color: #{variables.$primary-08} !important;
+}
+
+.bg-primary-09 {
+  background-color: #{variables.$primary-09} !important;
+}
+
+// Radial Gradient Backgrounds //
+
+.bg-radial-gradient {
+  background: radial-gradient(
+    circle,
+    rgba(13, 202, 240, 1) 20%,
+    variables.$primary-08 100%
+  );
+}
+
+.bg-primary-radial-gradient {
+  background: radial-gradient(
+    circle,
+    variables.$primary-light2 0%,
+    variables.$primary 100%
+  );
+}
+
+.bg-linkedin {
+  background: #0985c7;
+  color: variables.$white;
+
+  &:hover {
+    background: #0985c7;
+    color: variables.$white;
+    opacity: 0.9;
+  }
+}
+
+/* End::background gradient */
+.bg-background {
+  background-color: #f7faff;
+}
+[data-theme-mode="dark"] {
+  .bg-background {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+}
+/* ######## BACKGROUND END ######## */

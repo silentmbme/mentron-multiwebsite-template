@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative world map</title>
+  <desc id="desc">A stylized map showing collaboration across the Americas, Europe and Asia-Pacific.</desc>
+  <defs>
+    <linearGradient id="sea" x2="1" y2="1"><stop stop-color="#e8e5ed"/><stop offset="1" stop-color="#d5dce2"/></linearGradient>
+    <pattern id="grid" width="60" height="56" patternUnits="userSpaceOnUse"><path d="M60 0H0V56" fill="none" stroke="#fff" stroke-opacity=".54" stroke-width="1"/></pattern>
+    <filter id="pin"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#a64b33" flood-opacity=".3"/></filter>
+  </defs>
+  <rect width="1200" height="560" fill="url(#sea)"/>
+  <rect width="1200" height="560" fill="url(#grid)"/>
+  <g fill="#f5f0ee" stroke="#c7bac5" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M70 126 101 107 135 104 157 79 193 70 226 83 257 81 282 101 300 123 325 123 348 143 339 166 317 175 296 197 274 205 258 224 245 252 219 257 203 243 190 217 166 206 148 185 118 180 96 161 72 158Z"/>
+    <path d="M202 229 221 237 240 263 249 283 269 288 283 300 280 318 260 315 248 301 231 294 216 270Z"/>
+    <path d="M281 302 315 301 344 319 363 349 354 381 341 404 326 445 300 488 287 479 282 444 267 410 262 379 249 354 258 323Z"/>
+    <path d="M329 104 348 80 379 62 410 67 425 89 414 111 390 127 355 124Z"/>
+    <path d="M521 150 545 135 568 140 580 128 609 131 620 150 608 171 586 177 566 170 549 180 531 169Z"/>
+    <path d="M555 194 590 182 630 197 651 226 645 260 631 291 614 314 598 353 578 366 560 343 553 303 538 270 540 234Z"/>
+    <path d="M620 139 642 125 676 129 701 108 742 111 769 94 813 107 847 104 881 121 912 113 946 135 980 143 1010 168 1003 194 975 202 946 190 920 205 892 199 872 217 848 218 826 238 803 233 785 211 763 202 735 204 714 187 692 184 680 163 652 169Z"/>
+    <path d="M718 212 735 220 753 253 752 277 736 287 722 270 713 241Z"/>
+    <path d="M810 254 833 263 848 284 866 286 880 308 868 321 844 311 827 294Z"/>
+    <path d="M943 355 970 340 1003 342 1037 358 1050 384 1038 410 1011 420 983 413 965 394 938 385Z"/>
+    <path d="M1092 437 1107 448 1100 470 1084 475 1078 457Z"/>
+    <path d="M518 495 588 486 681 494 740 504 844 491 919 500 1037 493 1125 505 1134 537 467 537Z" opacity=".5"/>
+  </g>
+  <g fill="none" stroke="#dc6a42" stroke-width="2.5" stroke-dasharray="6 8" opacity=".86">
+    <path d="M221 207Q396 73 583 172"/>
+    <path d="M583 172Q786 78 980 251"/>
+    <path d="M583 172Q700 335 980 379"/>
+  </g>
+  <g fill="#ff6b38" stroke="#fff" stroke-width="5" filter="url(#pin)">
+    <circle cx="221" cy="207" r="9"/><circle cx="583" cy="172" r="9"/><circle cx="980" cy="379" r="9"/>
+  </g>
+  <g fill="#4c3a59" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">
+    <text x="147" y="244">AMERICAS</text><text x="537" y="132">EUROPE</text><text x="918" y="424">ASIA-PACIFIC</text>
+  </g>
+</svg>

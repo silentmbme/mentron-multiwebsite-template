@@ -1,0 +1,217 @@
+@use "../variables";
+/* ######## DROPDOWN ######## */
+.dropdown-menu {
+  border-color: variables.$border;
+  background-color: variables.$custom-white;
+  z-index: 101;
+}
+
+.dropdown-item {
+  color: variables.$color;
+  display: block;
+  width: 100%;
+  padding: 0.5rem 0.8rem;
+  clear: both;
+  font-weight: 400;
+  text-align: inherit;
+  white-space: nowrap;
+  background-color: transparent;
+  font-size: 14px;
+  border: 0;
+
+  &:hover {
+    background-color: variables.$primary-005;
+    color: variables.$color;
+  }
+
+  &.active,
+  &:active {
+    color: variables.$primary;
+    background-color: variables.$primary-005;
+  }
+}
+
+@media screen and (max-device-width: 991px) and (orientation: landscape) {
+  .categories-dropdowns {
+    .main-dropdown {
+      height: 14rem;
+      overflow: auto;
+    }
+  }
+}
+
+.categories-dropdowns {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.categories-dropdowns li {
+  cursor: pointer;
+  position: relative;
+}
+
+.categories-dropdowns ul li {
+  &:last-child .categories-dropdowns__item {
+    border-block-end: 0;
+  }
+}
+
+.categories-dropdowns ul {
+  transition: all 320ms ease;
+  display: none;
+  inset-inline-start: -0.8rem;
+  position: absolute;
+  inset-block-start: 3.17rem;
+  background-color: variables.$custom-white;
+  min-width: 20rem;
+  border-radius: 0.25rem;
+  list-style: none;
+  z-index: 9999;
+  padding-block-end: 12px;
+  border: 1px solid variables.$border;
+  padding-inline-start: 0;
+  box-shadow: 1px 3px 8px rgba(0, 0, 0, 0.1);
+  font-size: 0.95rem;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset-block-start: -6px;
+    inset-inline-start: 11.2%;
+    width: 12px;
+    height: 12px;
+    border: 1px solid transparent;
+    border-block-start-color: variables.$border;
+    border-inline-start-color: variables.$border;
+    transform: rotate(45deg);
+    background-color: variables.$custom-white;
+    z-index: 901;
+    display: block;
+    transition-duration: 0.25s;
+  }
+}
+
+.categorydropdown {
+  position: relative;
+  height: 2.625rem;
+  width: 2.625rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+  border: 1px solid variables.$border;
+  background-color: rgba(233, 227, 227, 0.1);
+  color: variables.$white;
+  &:hover {
+    color: variables.$white;
+  }
+}
+
+.categories-dropdowns ul ul {
+  transition: all 320ms ease;
+  inset-inline-start: 100%;
+  position: absolute;
+  inset-block-start: 1rem;
+  margin-inline-start: 1px;
+  padding: 10px 5px;
+
+  li {
+    padding-block: 5px;
+    padding-inline-end: 15px;
+    padding-inline-start: 30px;
+    transition: all 320ms ease;
+    font-size: 0.95rem;
+  }
+
+  &::before {
+    display: none;
+  }
+}
+
+@media (max-width: 991px) {
+  .main-dropdown .categories-dropdowns__item.is-expanded {
+    ~ .category-menu {
+      display: block;
+    }
+  }
+}
+
+.categories-dropdowns__item {
+  transition: all 320ms ease;
+  padding: 9px 20px;
+  color: variables.$color-dark;
+
+  span:first-child {
+    border-radius: 50%;
+    color: variables.$primary;
+    font-size: 16px;
+  }
+
+  &:hover {
+    color: variables.$primary;
+  }
+
+  &.categories-dropdowns_label {
+    padding-block-start: 15px;
+    padding-block-end: 3px;
+    border-block-end: 1px solid var(--border);
+    margin-block-end: 5px;
+    background: variables.$custom-white;
+    margin-block-end: 5px;
+    border-start-start-radius: 0.25rem;
+    border-start-end-radius: 0.25rem;
+  }
+}
+
+.category-item {
+  color: variables.$color-dark;
+
+  &::before {
+    content: "";
+    height: 6px;
+    width: 6px;
+    border: 1px solid variables.$primary;
+    border-radius: 50%;
+    position: absolute;
+    inset-inline-start: 13px;
+    inset-block-start: 12px;
+    transition: all ease 0.3s;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .categories-dropdowns {
+    .category-dropdown {
+      position: initial;
+    }
+
+    ul {
+      inset-inline-start: 5%;
+      inset-inline-end: 5%;
+      inset-block-start: 5rem;
+      min-width: auto;
+
+      &::before {
+        display: none;
+      }
+
+      ul {
+        inset-inline-start: 0;
+        position: relative;
+        inset-block-start: 0;
+        padding: 7px 15px;
+        border-radius: 0;
+        box-shadow: none;
+      }
+    }
+  }
+}
+
+@media (min-width: 992px) {
+  .categories-dropdowns .main-dropdown li:hover > ul {
+    display: block;
+  }
+}
+/* ######## DROPDOWN END ######## */

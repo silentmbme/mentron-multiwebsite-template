@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": [":root {\n  --market-green: #07523d;\n  --market-deep: #073d2e;\n  --market-leaf: #b8f16f;\n  --market-paper: #f8faf6;\n  --market-ink: #14231d;\n  --market-muted: #52645a;\n  --market-line: #dce6dd;\n  --market-display: \"DM Serif Display\", Georgia, serif;\n  --market-body: \"Manrope\", Arial, sans-serif;\n}\n"],
+  "mappings": "AAAA;AACE,kBAAA;AACA,iBAAA;AACA,iBAAA;AACA,kBAAA;AACA,gBAAA;AACA,kBAAA;AACA,iBAAA;AACA;IAAA,kBAAA;IAAA,OAAA;IAAA;AACA;IAAA,SAAA;IAAA,KAAA;IAAA;;",
+  "names": []
+}

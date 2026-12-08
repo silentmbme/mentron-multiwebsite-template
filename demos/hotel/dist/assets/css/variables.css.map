@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": [":root {\n  --hotel-brown: #65523f;\n  --hotel-ink: #332f2d;\n  --hotel-ivory: #fbf7e9;\n  --hotel-gold: #e8bd15;\n  --hotel-muted: #706b65;\n  --hotel-heading: \"Playfair Display\", Georgia, serif;\n}\n"],
+  "mappings": "AAAA;AACE,iBAAA;AACA,eAAA;AACA,iBAAA;AACA,gBAAA;AACA,iBAAA;AACA;IAAA,kBAAA;IAAA,OAAA;IAAA;;",
+  "names": []
+}

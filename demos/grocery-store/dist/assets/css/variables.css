@@ -1,0 +1,18 @@
+:root {
+  --market-green: #07523d;
+  --market-deep: #073d2e;
+  --market-leaf: #b8f16f;
+  --market-paper: #f8faf6;
+  --market-ink: #14231d;
+  --market-muted: #52645a;
+  --market-line: #dce6dd;
+  --market-display:
+    "DM Serif Display",
+    Georgia,
+    serif;
+  --market-body:
+    "Manrope",
+    Arial,
+    sans-serif;
+}
+/*# sourceMappingURL=variables.css.map */

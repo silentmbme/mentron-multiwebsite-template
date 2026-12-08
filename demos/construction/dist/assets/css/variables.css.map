@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": [":root {\n  --build-ink: #14243a;\n  --build-navy: #13253d;\n  --build-navy-deep: #0d182b;\n  --build-muted: #66717f;\n  --build-paper: #f7f5ef;\n  --build-sand: #ece7dc;\n  --build-orange: #e76d38;\n  --build-orange-dark: #bd4b21;\n  --build-line: #dedbd1;\n  --build-display: \"Plus Jakarta Sans\", \"Inter\", sans-serif;\n  --build-body: \"DM Sans\", \"Inter\", sans-serif;\n}\n"],
+  "mappings": "AAAA;AACE,eAAA;AACA,gBAAA;AACA,qBAAA;AACA,iBAAA;AACA,iBAAA;AACA,gBAAA;AACA,kBAAA;AACA,uBAAA;AACA,gBAAA;AACA;IAAA,mBAAA;IAAA,OAAA;IAAA;AACA;IAAA,SAAA;IAAA,OAAA;IAAA;;",
+  "names": []
+}

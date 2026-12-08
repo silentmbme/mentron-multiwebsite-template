@@ -1,0 +1,18 @@
+:root {
+  --health-ink: #096c68;
+  --health-deep: #113533;
+  --health-text: #202a28;
+  --health-muted: #536461;
+  --health-yellow: #ffeb72;
+  --health-paper: #fff;
+  --health-line: #e1e9e6;
+  --health-mint: #edf8f3;
+  --health-blue: #e6f5fa;
+  --health-peach: #fff3e1;
+  --health-rose: #f9eaf1;
+  --health-font:
+    "Inter",
+    system-ui,
+    sans-serif;
+}
+/*# sourceMappingURL=variables.css.map */

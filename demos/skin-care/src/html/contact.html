@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- include mainhead.html"-->
+    <title>Contact | Mentron Skin</title>
+    <meta
+      name="description"
+      content="Start a conversation with Mentron Skin. Explore studio hours, ask about a care pathway and try our demonstration enquiry form."
+    />
+  </head>
+  <body class="sk-story-page sk-contact-page">
+    <a class="sk-skip" href="#main">Skip to content</a>
+    <section class="sk-hero sk-story-hero" id="home">
+      <img
+        class="sk-hero-image"
+        src="../assets/images/hero.png"
+        alt="A peaceful moment of personal skincare"
+        fetchpriority="high"
+      />
+      <!-- include header.html"-->
+      <div class="sk-container sk-hero-inner">
+        <span class="sk-tag">Contact the studio</span>
+        <h1>Every good visit<br />begins with<br /><em>a conversation.</em></h1>
+        <p>
+          A question about your routine. A treatment you are curious about. Or
+          simply a place to begin. We are here to listen.
+        </p>
+        <a class="sk-btn sk-btn--yellow" href="#enquiry">Make an enquiry</a>
+      </div>
+      <div class="sk-story-caption">
+        <span>MENTRON SKIN</span><span>Questions welcome. Always.</span>
+      </div>
+    </section>
+    <main id="main">
+      <section
+        class="sk-section sk-contact-enquiry"
+        id="enquiry"
+        aria-labelledby="enquiry-heading"
+      >
+        <div class="sk-container">
+          <div class="row g-5">
+            <div class="col-lg-5" data-reveal>
+              <span class="sk-tag">A little time to connect</span>
+              <h2 id="enquiry-heading">Tell us what<br />is on your mind.</h2>
+              <p class="sk-contact-intro">
+                You do not need to have a treatment in mind. Start with a
+                question, and take the next step at your own pace.
+              </p>
+              <div class="sk-contact-information">
+                <div>
+                  <i class="ri-mail-line" aria-hidden="true"></i>
+                  <div>
+                    <h3>Email the studio</h3>
+                    <a href="mailto:hello@mentron.example"
+                      >hello@mentron.example</a
+                    ><small>Illustrative contact address</small>
+                  </div>
+                </div>
+                <div>
+                  <i class="ri-time-line" aria-hidden="true"></i>
+                  <div>
+                    <h3>Studio hours</h3>
+                    <dl>
+                      <div>
+                        <dt>Monday &ndash; Saturday</dt>
+                        <dd>9:00 am &ndash; 6:00 pm</dd>
+                      </div>
+                      <div>
+                        <dt>Sunday</dt>
+                        <dd>Closed</dd>
+                      </div>
+                    </dl>
+                    <small>Example hours for this studio concept</small>
+                  </div>
+                </div>
+              </div>
+              <figure class="sk-contact-photo">
+                <img
+                  src="../assets/images/care.jpg"
+                  alt="Personal attention during a studio skincare session"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <i class="ri-hand-heart-line" aria-hidden="true"></i
+                  ><span>Personal attention,<br />from the first hello.</span>
+                </figcaption>
+              </figure>
+            </div>
+            <div class="col-lg-7" data-reveal>
+              <div class="sk-contact-form-panel">
+                <div class="sk-contact-form-heading">
+                  <span class="sk-tag">Your enquiry</span>
+                  <h3>A few details to begin.</h3>
+                  <p>
+                    Fields marked <span aria-hidden="true">*</span> are
+                    required.
+                  </p>
+                </div>
+                <form id="skContactForm" aria-describedby="contactDemoNote">
+                  <div class="row g-4">
+                    <div class="col-md-6">
+                      <label class="form-label" for="contactName"
+                        >Your name <span aria-hidden="true">*</span></label
+                      ><input
+                        class="form-control"
+                        id="contactName"
+                        name="name"
+                        type="text"
+                        autocomplete="name"
+                        required
+                        maxlength="100"
+                        placeholder="Your full name"
+                      />
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="contactEmail"
+                        >Email address <span aria-hidden="true">*</span></label
+                      ><input
+                        class="form-control"
+                        id="contactEmail"
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        required
+                        maxlength="254"
+                        placeholder="you@example.com"
+                      />
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label" for="contactInterest"
+                        >What would you like to discuss?
+                        <span aria-hidden="true">*</span></label
+                      ><select
+                        class="form-select"
+                        id="contactInterest"
+                        name="interest"
+                        required
+                      >
+                        <option value="" selected disabled>
+                          Choose a starting point
+                        </option>
+                        <option value="skin-consultation">
+                          A first skin consultation
+                        </option>
+                        <option value="hydration-facial">
+                          Hydration facial
+                        </option>
+                        <option value="texture-tone">Texture &amp; tone</option>
+                        <option value="skin-renewal">Skin renewal</option>
+                        <option value="targeted-care">Targeted care</option>
+                        <option value="ongoing-support">
+                          Ongoing skin support
+                        </option>
+                        <option value="general">
+                          Something else / I am not sure yet
+                        </option>
+                      </select>
+                    </div>
+                    <div class="col-12">
+                      <fieldset>
+                        <legend class="form-label">
+                          Have you visited before?
+                        </legend>
+                        <div class="sk-contact-choices">
+                          <label
+                            ><input
+                              class="form-check-input"
+                              type="radio"
+                              name="visit"
+                              value="first"
+                              checked
+                            /><span>This would be my first visit</span></label
+                          ><label
+                            ><input
+                              class="form-check-input"
+                              type="radio"
+                              name="visit"
+                              value="returning"
+                            /><span>I have visited before</span></label
+                          >
+                        </div>
+                      </fieldset>
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label" for="contactMessage"
+                        >Your message <span aria-hidden="true">*</span></label
+                      ><textarea
+                        class="form-control"
+                        id="contactMessage"
+                        name="message"
+                        rows="5"
+                        minlength="10"
+                        maxlength="2000"
+                        required
+                        aria-describedby="contactMessageHint"
+                        placeholder="What would you like to ask us?"
+                      ></textarea>
+                      <div class="sk-contact-message-meta">
+                        <small id="contactMessageHint"
+                          >A short, general enquiry is all you need. At least 10
+                          characters.</small
+                        ><span id="contactCharacterCount" aria-hidden="true"
+                          >0 / 2000</span
+                        >
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <div class="sk-contact-demo-note" id="contactDemoNote">
+                        <i class="ri-information-line" aria-hidden="true"></i>
+                        <p>
+                          This is a demo form. Your details stay in this browser
+                          tab; no message is sent and no appointment is booked.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <button
+                        class="sk-btn"
+                        id="contactSubmit"
+                        type="submit"
+                        disabled
+                      >
+                        Check my enquiry
+                        <i
+                          class="ri-arrow-right-up-line"
+                          aria-hidden="true"
+                        ></i></button
+                      ><noscript
+                        ><p class="mt-3">
+                          Enable JavaScript to try the enquiry form.
+                        </p></noscript
+                      >
+                      <p
+                        class="sk-contact-status"
+                        id="contactStatus"
+                        role="status"
+                        tabindex="-1"
+                        hidden
+                      ></p>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="sk-contact-next sk-section">
+        <div class="sk-container">
+          <div class="row g-4 g-lg-5 align-items-start">
+            <div class="col-lg-5" data-reveal>
+              <span class="sk-tag">Take your time</span>
+              <h2>A little clarity<br />before you decide.</h2>
+              <p>
+                Good care begins with understanding. Explore the studio, meet
+                the person behind the approach, or take a closer look at a care
+                pathway.
+              </p>
+            </div>
+            <div class="col-lg-7">
+              <div class="sk-contact-explore">
+                <a href="treatments.html" data-reveal
+                  ><i class="ri-leaf-line" aria-hidden="true"></i>
+                  <div>
+                    <h3>Find your starting point</h3>
+                    <p>Explore six thoughtful care pathways.</p>
+                  </div>
+                  <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+                ></a>
+                <a href="our-specialist.html" data-reveal
+                  ><i class="ri-user-heart-line" aria-hidden="true"></i>
+                  <div>
+                    <h3>Meet your specialist</h3>
+                    <p>
+                      Get to know the person and philosophy behind your visit.
+                    </p>
+                  </div>
+                  <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+                ></a>
+                <a href="our-story.html" data-reveal
+                  ><i class="ri-book-open-line" aria-hidden="true"></i>
+                  <div>
+                    <h3>Step inside our story</h3>
+                    <p>Discover what personal care means to Mentron.</p>
+                  </div>
+                  <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="sk-section" id="contact-questions">
+        <div class="sk-container">
+          <div class="row g-4 g-lg-5">
+            <div class="col-lg-5" data-reveal>
+              <span class="sk-tag">Before you reach out</span>
+              <h2>A few answers.<br />A clearer beginning.</h2>
+              <p>
+                There is no need to have everything figured out before starting
+                a conversation.
+              </p>
+            </div>
+            <div class="col-lg-7 sk-faq">
+              <details open>
+                <summary>
+                  Can I enquire without choosing a treatment?<i
+                    class="ri-add-circle-fill"
+                    aria-hidden="true"
+                  ></i>
+                </summary>
+                <p>
+                  Of course. Select “Something else / I am not sure yet” and
+                  tell us what you would like to understand. A consultation can
+                  be your starting point.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Does this form confirm an appointment?<i
+                    class="ri-add-circle-fill"
+                    aria-hidden="true"
+                  ></i>
+                </summary>
+                <p>
+                  No. This demonstration checks the form locally only. It does
+                  not send an enquiry, confirm availability or reserve an
+                  appointment.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  What should I include in my enquiry?<i
+                    class="ri-add-circle-fill"
+                    aria-hidden="true"
+                  ></i>
+                </summary>
+                <p>
+                  A brief question and the care pathway you are interested in
+                  are a useful place to begin. Detailed conversations can happen
+                  during a consultation.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Can I visit a studio at the address on this site?<i
+                    class="ri-add-circle-fill"
+                    aria-hidden="true"
+                  ></i>
+                </summary>
+                <p>
+                  This is an illustrative studio website, so there is no live
+                  clinic address or appointment service. Profiles, contact
+                  details and hours are demonstration content.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- include footer.html"-->
+  </body>
+</html>

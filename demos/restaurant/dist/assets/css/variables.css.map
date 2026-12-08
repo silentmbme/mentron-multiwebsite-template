@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": ["$rd-ink: #211b19;\n$rd-muted: #776e68;\n$rd-paper: #f5efe5;\n$rd-cream: #fbf8f2;\n$rd-line: #dfd6ca;\n$rd-red: #a8323b;\n$rd-gold: #b69a68;\n$rd-rose: #f1e2e4;\n$rd-night: #191514;\n$rd-serif:\n  \"Cormorant Garamond\", \"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\",\n  Georgia, serif;\n$rd-sans: \"Inter Local\", Inter, Arial, sans-serif;\n\n:root {\n  --rd-ink: #{$rd-ink};\n  --rd-muted: #{$rd-muted};\n  --rd-paper: #{$rd-paper};\n  --rd-cream: #{$rd-cream};\n  --rd-line: #{$rd-line};\n  --rd-red: #{$rd-red};\n  --rd-gold: #{$rd-gold};\n  --rd-rose: #{$rd-rose};\n  --rd-night: #{$rd-night};\n  --rd-serif: #{$rd-serif};\n  --rd-sans: #{$rd-sans};\n}\n"],
+  "mappings": "AAcA;AACE,YAAA;AACA,cAAA;AACA,cAAA;AACA,cAAA;AACA,aAAA;AACA,YAAA;AACA,aAAA;AACA,aAAA;AACA,cAAA;AACA;IAAA,UAAA,QAAA;IAAA,MAAA,IAAA,KAAA;IAAA,SAAA,QAAA;IAAA,KAAA,OAAA;IAAA,OAAA;IAAA;AACA;IAAA,MAAA,KAAA;IAAA,KAAA;IAAA,KAAA;IAAA;;",
+  "names": []
+}

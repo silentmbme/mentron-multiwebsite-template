@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": [":root {\n  --g-plum: #382a56;\n  --g-plum-deep: #211635;\n  --g-ink: #332648;\n  --g-muted: #766e7f;\n  --g-orange: #ff682f;\n  --g-cream: #faf7f4;\n  --g-line: #e8e0dc;\n  --g-display: \"Outfit\", sans-serif;\n  --g-body: \"Outfit\", sans-serif;\n}\n"],
+  "mappings": "AAAA;AACE,YAAA;AACA,iBAAA;AACA,WAAA;AACA,aAAA;AACA,cAAA;AACA,aAAA;AACA,YAAA;AACA,eAAA,QAAA,EAAA;AACA,YAAA,QAAA,EAAA;;",
+  "names": []
+}

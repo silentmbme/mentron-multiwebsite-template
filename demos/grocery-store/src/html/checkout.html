@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Checkout | Mentron Market</title>
+    <meta
+      name="description"
+      content="Choose a fulfilment option and review what’s in your basket."
+    />
+    <!-- include mainhead.html"-->
+  </head>
+  <body id="top">
+    <a class="market-skip" href="#main">Skip to content</a>
+    <!-- include header.html"-->
+    <main
+      id="main"
+      class="market-container market-basket market-checkout"
+      data-market-basket="checkout"
+      tabindex="-1"
+    >
+      <header class="market-checkout-header">
+        <div>
+          <a class="market-about-link" href="cart.html"
+            ><i class="ri-arrow-left-line" aria-hidden="true"></i> Back to
+            cart</a
+          >
+          <h1>Checkout</h1>
+          <p>Choose how to receive your groceries and review your basket.</p>
+        </div>
+        <nav aria-label="Checkout progress">
+          <ol class="market-checkout-steps">
+            <li>
+              <a href="cart.html"
+                ><i class="ri-shopping-basket-2-line" aria-hidden="true"></i>
+                Cart</a
+              >
+            </li>
+            <li>
+              <span id="market-checkout-step" aria-current="step"
+                ><i class="ri-truck-line" aria-hidden="true"></i> Details</span
+              >
+            </li>
+            <li>
+              <span id="market-preview-step"
+                ><i class="ri-file-list-3-line" aria-hidden="true"></i>
+                Preview</span
+              >
+            </li>
+          </ol>
+        </nav>
+      </header>
+      <form
+        id="market-checkout-form"
+        class="market-checkout-layout"
+        data-market-reveal
+        hidden
+      >
+        <div class="market-checkout-options">
+          <fieldset class="market-fulfilment">
+            <legend>How would you like your groceries?</legend>
+            <div class="market-fulfilment-choices">
+              <label>
+                <input
+                  type="radio"
+                  name="fulfilment"
+                  value="Delivery"
+                  checked
+                />
+                <i class="ri-truck-line" aria-hidden="true"></i>
+                <span
+                  ><strong>Home delivery</strong
+                  ><small>Groceries brought to your door.</small></span
+                >
+              </label>
+              <label>
+                <input type="radio" name="fulfilment" value="Pickup" />
+                <i class="ri-store-2-line" aria-hidden="true"></i>
+                <span
+                  ><strong>Store pickup</strong
+                  ><small>Collect your groceries in store.</small></span
+                >
+              </label>
+            </div>
+          </fieldset>
+          <fieldset class="market-checkout-fields">
+            <legend>Contact details</legend>
+            <div class="market-checkout-field-grid">
+              <div>
+                <label for="checkout-name">Full name</label>
+                <input
+                  class="form-control"
+                  id="checkout-name"
+                  name="fullName"
+                  autocomplete="name"
+                  placeholder="Jane Smith"
+                  maxlength="100"
+                  required
+                />
+              </div>
+              <div>
+                <label for="checkout-email">Email address</label>
+                <input
+                  class="form-control"
+                  id="checkout-email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="jane@example.com"
+                  maxlength="254"
+                  required
+                />
+              </div>
+              <div>
+                <label for="checkout-phone"
+                  >Phone number <span>Optional</span></label
+                >
+                <input
+                  class="form-control"
+                  id="checkout-phone"
+                  name="phone"
+                  type="tel"
+                  autocomplete="tel"
+                  maxlength="40"
+                />
+              </div>
+            </div>
+          </fieldset>
+          <fieldset class="market-checkout-fields" id="market-delivery-fields">
+            <legend>Delivery address</legend>
+            <div class="market-checkout-field-grid">
+              <div class="market-checkout-field-wide">
+                <label for="checkout-address">Street address</label>
+                <input
+                  class="form-control"
+                  id="checkout-address"
+                  name="address"
+                  autocomplete="shipping address-line1"
+                  placeholder="Street number and name"
+                  maxlength="160"
+                  required
+                />
+              </div>
+              <div>
+                <label for="checkout-unit"
+                  >Apartment or suite <span>Optional</span></label
+                >
+                <input
+                  class="form-control"
+                  id="checkout-unit"
+                  name="unit"
+                  autocomplete="shipping address-line2"
+                  maxlength="80"
+                />
+              </div>
+              <div>
+                <label for="checkout-city">City</label>
+                <input
+                  class="form-control"
+                  id="checkout-city"
+                  name="city"
+                  autocomplete="shipping address-level2"
+                  maxlength="100"
+                  required
+                />
+              </div>
+              <div>
+                <label for="checkout-region">State or region</label>
+                <input
+                  class="form-control"
+                  id="checkout-region"
+                  name="region"
+                  autocomplete="shipping address-level1"
+                  maxlength="100"
+                  required
+                />
+              </div>
+              <div>
+                <label for="checkout-postal">Postal code</label>
+                <input
+                  class="form-control"
+                  id="checkout-postal"
+                  name="postal"
+                  autocomplete="shipping postal-code"
+                  maxlength="20"
+                  required
+                />
+              </div>
+              <div class="market-checkout-field-wide">
+                <label for="checkout-notes"
+                  >Delivery instructions <span>Optional</span></label
+                >
+                <textarea
+                  class="form-control"
+                  id="checkout-notes"
+                  name="instructions"
+                  rows="2"
+                  maxlength="300"
+                  placeholder="For example, use the side entrance"
+                ></textarea>
+              </div>
+            </div>
+          </fieldset>
+          <div class="market-checkout-note">
+            <i class="ri-information-line" aria-hidden="true"></i>
+            <div>
+              <strong>Demo checkout</strong>
+              <p>
+                Use sample details for your preview. The form stays in this page
+                and sends no order or payment.
+              </p>
+            </div>
+          </div>
+        </div>
+        <section
+          class="market-checkout-summary"
+          aria-labelledby="market-basket-title"
+        >
+          <div class="market-checkout-summary-head market-basket-heading">
+            <h2 id="market-basket-title">Order summary</h2>
+            <span data-basket-count>0 items</span>
+          </div>
+          <div class="market-basket-items" data-basket-items></div>
+          <div class="market-checkout-summary-foot">
+            <dl>
+              <div>
+                <dt>Fulfilment</dt>
+                <dd data-checkout-method>Home delivery</dd>
+              </div>
+              <div>
+                <dt>Subtotal</dt>
+                <dd data-basket-total>$0.00</dd>
+              </div>
+            </dl>
+            <button type="submit" class="market-button">
+              Preview order
+              <span
+                ><i class="ri-arrow-right-line" aria-hidden="true"></i
+              ></span>
+            </button>
+            <p
+              id="market-checkout-result"
+              class="market-order-result"
+              role="status"
+            ></p>
+          </div>
+        </section>
+      </form>
+      <section
+        class="market-basket-empty market-checkout-empty"
+        aria-labelledby="checkout-empty-title"
+        data-basket-empty
+      >
+        <i class="ri-shopping-bag-3-line" aria-hidden="true"></i>
+        <h2 id="checkout-empty-title">Your basket is empty</h2>
+        <p>Add groceries to your cart to preview checkout.</p>
+        <a class="market-button" href="shop.html#shop"
+          >Browse groceries
+          <span><i class="ri-arrow-right-line" aria-hidden="true"></i></span
+        ></a>
+      </section>
+    </main>
+    <!-- include footer.html"-->
+    <!-- include market-dialogs.html"-->
+    <template id="market-catalogue-data">
+      <!-- include market-catalogue.html"-->
+    </template>
+  </body>
+</html>

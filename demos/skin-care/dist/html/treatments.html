@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" /><meta
+  name="viewport"
+  content="width=device-width,initial-scale=1"
+/><meta name="theme-color" content="#303631" /><link
+  rel="icon"
+  type="image/svg+xml"
+  href="../assets/images/brand/mentron-favicon.svg"
+/><link rel="preconnect" href="https://fonts.googleapis.com" /><link
+  href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Marcellus&display=swap"
+  rel="stylesheet"
+/><link
+  rel="stylesheet"
+  href="../assets/libs/bootstrap/css/bootstrap.min.css"
+/><link
+  rel="stylesheet"
+  href="../assets/libs/swiper/swiper-bundle.min.css"
+/><link rel="stylesheet" href="../assets/css/icons.css" /><link
+  rel="stylesheet"
+  href="../assets/css/styles.css"
+/>
+<script
+  src="../assets/libs/bootstrap/js/bootstrap.bundle.min.js"
+  defer
+></script>
+<script src="../assets/libs/gsap/gsap.min.js" defer></script>
+<script src="../assets/libs/gsap/ScrollTrigger.min.js" defer></script>
+<script src="../assets/libs/swiper/swiper-bundle.min.js" defer></script>
+<script src="../assets/js/skin-care.js" defer></script>
+
+    
+    
+  <title>Treatments | Mentron Skin</title>
+    <meta name="description" content="Explore six personal care pathways at Mentron Skin, from your first skin consultation to hydration rituals and ongoing routine support." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Treatments | Mentron Skin" />
+    <meta property="og:description" content="Explore six personal care pathways at Mentron Skin, from your first skin consultation to hydration rituals and ongoing routine support." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mentron Skin" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Treatments | Mentron Skin" />
+    <meta name="twitter:description" content="Explore six personal care pathways at Mentron Skin, from your first skin consultation to hydration rituals and ongoing routine support." />
+  </head>
+  <body class="sk-story-page sk-treatments-page">
+    <a class="sk-skip" href="#main">Skip to content</a>
+    <section class="sk-hero sk-story-hero" id="home">
+      <img
+        class="sk-hero-image"
+        src="../assets/images/hero.png"
+        alt="Woman enjoying a quiet skincare moment"
+        fetchpriority="high"
+      />
+      <header class="sk-header">
+  <a class="sk-brand" href="index.html" aria-label="Mentron Skin home"
+    ><img src="../assets/images/logo-light.png" alt="Mentron" /><span
+      >SKIN &amp; WELLNESS</span
+    ></a
+  >
+  <nav id="skNav" aria-label="Main navigation">
+    <a href="index.html#home">Home</a><a href="our-story.html">Our story</a
+    ><a href="treatments.html">Treatments</a
+    ><a href="our-specialist.html">Our specialist</a
+    ><a href="contact.html">Contact</a>
+  </nav>
+  <a class="sk-btn sk-btn--yellow" href="contact.html#enquiry"
+    >Book a consultation
+    <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a
+  ><button
+    class="sk-menu d-sm-none"
+    aria-label="Open menu"
+    aria-controls="skNav"
+    aria-expanded="false"
+  >
+    <i class="ri-menu-4-line" aria-hidden="true"></i>
+  </button>
+</header>
+
+      <div class="sk-container sk-hero-inner">
+        <span class="sk-tag">Our treatments</span>
+        <h1>Your skin.<br />Your own rhythm.<br /><em>Care that fits.</em></h1>
+        <p>
+          From a first conversation to a familiar ritual. Explore a thoughtful
+          approach to the way you care for your skin.
+        </p>
+        <a class="sk-btn sk-btn--yellow" href="#care-menu"
+          >Explore the treatments</a
+        >
+      </div>
+      <div class="sk-story-caption">
+        <span>MENTRON SKIN</span
+        ><span>Considered choices. Personal attention.</span>
+      </div>
+    </section>
+    <main id="main">
+      <section class="sk-section sk-care-intro">
+        <div class="sk-container">
+          <div class="row g-4 align-items-end">
+            <div class="col-lg-7" data-reveal>
+              <span class="sk-tag">Find your starting point</span>
+              <h2>
+                A little less guesswork.<br />A little more understanding.
+              </h2>
+            </div>
+            <div class="col-lg-4 offset-lg-1" data-reveal>
+              <p>
+                You do not need to know exactly what you want. Begin with what
+                matters to you, and explore the possibilities at your pace.
+              </p>
+              <a class="sk-care-text-link" href="contact.html#enquiry"
+                >Start with a conversation
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        id="care-menu"
+        class="sk-care-menu"
+        aria-labelledby="care-heading"
+      >
+        <div class="sk-container">
+          <div class="sk-care-menu-heading">
+            <h2 id="care-heading">The care collection</h2>
+            <span>Six pathways. One personal approach.</span>
+          </div>
+          <div class="row g-4 g-xl-5">
+            <div class="col-lg-3">
+              <div
+                class="sk-care-tabs nav"
+                id="careTabs"
+                role="tablist"
+                aria-orientation="vertical"
+                aria-label="Treatment pathways"
+              >
+                <button
+                  class="nav-link active"
+                  id="consultation-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#skin-consultation"
+                  type="button"
+                  role="tab"
+                  aria-controls="skin-consultation"
+                  aria-selected="true"
+                >
+                  <i class="ri-chat-smile-2-line" aria-hidden="true"></i
+                  ><span
+                    >Skin consultation<small
+                      >A clearer place to begin</small
+                    ></span
+                  ><i class="ri-arrow-right-line" aria-hidden="true"></i>
+                </button>
+                <button
+                  class="nav-link"
+                  id="hydration-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#hydration-facial"
+                  type="button"
+                  role="tab"
+                  aria-controls="hydration-facial"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  <i class="ri-drop-line" aria-hidden="true"></i
+                  ><span
+                    >Hydration facial<small>Make time for a ritual</small></span
+                  ><i class="ri-arrow-right-line" aria-hidden="true"></i>
+                </button>
+                <button
+                  class="nav-link"
+                  id="texture-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#texture-tone"
+                  type="button"
+                  role="tab"
+                  aria-controls="texture-tone"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  <i class="ri-contrast-drop-line" aria-hidden="true"></i
+                  ><span
+                    >Texture &amp; tone<small
+                      >A closer conversation</small
+                    ></span
+                  ><i class="ri-arrow-right-line" aria-hidden="true"></i>
+                </button>
+                <button
+                  class="nav-link"
+                  id="renewal-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#skin-renewal"
+                  type="button"
+                  role="tab"
+                  aria-controls="skin-renewal"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  <i class="ri-leaf-line" aria-hidden="true"></i
+                  ><span>Skin renewal<small>Rethink your routine</small></span
+                  ><i class="ri-arrow-right-line" aria-hidden="true"></i>
+                </button>
+                <button
+                  class="nav-link"
+                  id="targeted-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#targeted-care"
+                  type="button"
+                  role="tab"
+                  aria-controls="targeted-care"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  <i class="ri-focus-3-line" aria-hidden="true"></i
+                  ><span
+                    >Targeted care<small>Focus on your priorities</small></span
+                  ><i class="ri-arrow-right-line" aria-hidden="true"></i>
+                </button>
+                <button
+                  class="nav-link"
+                  id="ongoing-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#ongoing-support"
+                  type="button"
+                  role="tab"
+                  aria-controls="ongoing-support"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  <i class="ri-heart-pulse-line" aria-hidden="true"></i
+                  ><span
+                    >Ongoing support<small
+                      >Keep the conversation open</small
+                    ></span
+                  ><i class="ri-arrow-right-line" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="col-lg-9">
+              <div class="tab-content sk-care-panels" id="carePanels">
+                <article
+                  class="tab-pane active show"
+                  id="skin-consultation"
+                  role="tabpanel"
+                  aria-labelledby="consultation-tab"
+                  tabindex="0"
+                >
+                  <div class="sk-care-feature">
+                    <div class="sk-care-photo">
+                      <img
+                        src="../assets/images/director.png"
+                        alt="Illustrative skincare practitioner portrait"
+                        loading="lazy"
+                      /><span>Start with understanding</span>
+                    </div>
+                    <div class="sk-care-copy">
+                      <span class="sk-tag">A personal starting point</span>
+                      <h3>Skin consultation</h3>
+                      <p>
+                        Bring your questions, your current routine and the
+                        things you would like to understand. This is time to
+                        talk, with no need to arrive knowing the answer.
+                      </p>
+                      <ul>
+                        <li>Your priorities and everyday routine</li>
+                        <li>A conversation about available pathways</li>
+                        <li>Space to decide what feels right</li>
+                      </ul>
+                      <div class="sk-care-detail">
+                        <i class="ri-discuss-line" aria-hidden="true"></i
+                        ><span
+                          >A useful first step when you are unsure where to
+                          begin.</span
+                        >
+                      </div>
+                      <a
+                        class="sk-btn"
+                        href="contact.html?interest=skin-consultation#enquiry"
+                        >Ask about a consultation</a
+                      >
+                    </div>
+                  </div>
+                </article>
+                <article
+                  class="tab-pane"
+                  id="hydration-facial"
+                  role="tabpanel"
+                  aria-labelledby="hydration-tab"
+                  tabindex="0"
+                >
+                  <div class="sk-care-feature">
+                    <div class="sk-care-photo">
+                      <img
+                        src="../assets/images/facial.jpg"
+                        alt="A facial care session in the studio"
+                        loading="lazy"
+                      /><span>A little time to unwind</span>
+                    </div>
+                    <div class="sk-care-copy">
+                      <span class="sk-tag">The studio ritual</span>
+                      <h3>Hydration facial</h3>
+                      <p>
+                        Step away from the everyday and explore a facial ritual
+                        shaped around your preferences. We start by talking
+                        about your skin and what you would like from your visit.
+                      </p>
+                      <ul>
+                        <li>A conversation before your session</li>
+                        <li>An introduction to the ritual and products</li>
+                        <li>Time to ask about your home routine</li>
+                      </ul>
+                      <div class="sk-care-detail">
+                        <i class="ri-drop-line" aria-hidden="true"></i
+                        ><span
+                          >The details of your visit are discussed before you
+                          choose.</span
+                        >
+                      </div>
+                      <a
+                        class="sk-btn"
+                        href="contact.html?interest=hydration-facial#enquiry"
+                        >Ask about hydration care</a
+                      >
+                    </div>
+                  </div>
+                </article>
+                <article
+                  class="tab-pane"
+                  id="texture-tone"
+                  role="tabpanel"
+                  aria-labelledby="texture-tab"
+                  tabindex="0"
+                >
+                  <div class="sk-care-feature">
+                    <div class="sk-care-photo">
+                      <img
+                        src="../assets/images/hero.png"
+                        alt="Close-up portrait with under-eye skincare patches"
+                        loading="lazy"
+                      /><span>Look a little closer</span>
+                    </div>
+                    <div class="sk-care-copy">
+                      <span class="sk-tag">Explore your concerns</span>
+                      <h3>Texture &amp; tone</h3>
+                      <p>
+                        A focused conversation about the look and feel of your
+                        skin. Tell us what you have noticed and what you would
+                        like to explore, without pressure to choose a treatment.
+                      </p>
+                      <ul>
+                        <li>Time to describe your individual concerns</li>
+                        <li>A review of what you already use</li>
+                        <li>Clear questions and options to consider</li>
+                      </ul>
+                      <div class="sk-care-detail">
+                        <i class="ri-contrast-drop-line" aria-hidden="true"></i
+                        ><span
+                          >Understanding comes before choosing a care
+                          pathway.</span
+                        >
+                      </div>
+                      <a
+                        class="sk-btn"
+                        href="contact.html?interest=texture-tone#enquiry"
+                        >Discuss texture &amp; tone</a
+                      >
+                    </div>
+                  </div>
+                </article>
+                <article
+                  class="tab-pane"
+                  id="skin-renewal"
+                  role="tabpanel"
+                  aria-labelledby="renewal-tab"
+                  tabindex="0"
+                >
+                  <div class="sk-care-feature">
+                    <div class="sk-care-photo">
+                      <img
+                        src="../assets/images/ritual.png"
+                        alt="Woman holding a skincare jar during her routine"
+                        loading="lazy"
+                      /><span>Make room for a fresh perspective</span>
+                    </div>
+                    <div class="sk-care-copy">
+                      <span class="sk-tag">A routine, reconsidered</span>
+                      <h3>Skin renewal</h3>
+                      <p>
+                        Sometimes the most useful change is to take a step back.
+                        Explore your existing routine, what you enjoy and the
+                        parts that no longer feel like a good fit.
+                      </p>
+                      <ul>
+                        <li>A review of your daily care habits</li>
+                        <li>A discussion of your current priorities</li>
+                        <li>A simpler direction to take away</li>
+                      </ul>
+                      <div class="sk-care-detail">
+                        <i class="ri-leaf-line" aria-hidden="true"></i
+                        ><span
+                          >A thoughtful review, rather than a longer shopping
+                          list.</span
+                        >
+                      </div>
+                      <a
+                        class="sk-btn"
+                        href="contact.html?interest=skin-renewal#enquiry"
+                        >Talk about your routine</a
+                      >
+                    </div>
+                  </div>
+                </article>
+                <article
+                  class="tab-pane"
+                  id="targeted-care"
+                  role="tabpanel"
+                  aria-labelledby="targeted-tab"
+                  tabindex="0"
+                >
+                  <div class="sk-care-feature">
+                    <div class="sk-care-photo">
+                      <img
+                        src="../assets/images/care.jpg"
+                        alt="Personal attention during a skincare appointment"
+                        loading="lazy"
+                      /><span>Your priorities set the direction</span>
+                    </div>
+                    <div class="sk-care-copy">
+                      <span class="sk-tag">One concern at a time</span>
+                      <h3>Targeted care</h3>
+                      <p>
+                        Have something specific on your mind? Use this
+                        conversation to explain it in your own words and
+                        understand which questions to ask before making a
+                        decision.
+                      </p>
+                      <ul>
+                        <li>A focused discussion of your priorities</li>
+                        <li>Practical details explained in plain language</li>
+                        <li>Time to consider your next step</li>
+                      </ul>
+                      <div class="sk-care-detail">
+                        <i class="ri-focus-3-line" aria-hidden="true"></i
+                        ><span
+                          >Personal attention, with realistic expectations
+                          discussed together.</span
+                        >
+                      </div>
+                      <a
+                        class="sk-btn"
+                        href="contact.html?interest=targeted-care#enquiry"
+                        >Share your priorities</a
+                      >
+                    </div>
+                  </div>
+                </article>
+                <article
+                  class="tab-pane"
+                  id="ongoing-support"
+                  role="tabpanel"
+                  aria-labelledby="ongoing-tab"
+                  tabindex="0"
+                >
+                  <div class="sk-care-feature">
+                    <div class="sk-care-photo">
+                      <img
+                        src="../assets/images/ritual.png"
+                        alt="A peaceful skincare routine at home"
+                        loading="lazy"
+                      /><span>Care that continues with you</span>
+                    </div>
+                    <div class="sk-care-copy">
+                      <span class="sk-tag">Beyond a single visit</span>
+                      <h3>Ongoing skin support</h3>
+                      <p>
+                        Make space to review how your routine fits into daily
+                        life. Bring new questions, revisit your preferences and
+                        keep the conversation moving at a pace that works for
+                        you.
+                      </p>
+                      <ul>
+                        <li>A check-in on your experience</li>
+                        <li>Room for changing preferences</li>
+                        <li>A conversation about what comes next</li>
+                      </ul>
+                      <div class="sk-care-detail">
+                        <i class="ri-heart-pulse-line" aria-hidden="true"></i
+                        ><span
+                          >A familiar point of contact as your routine
+                          evolves.</span
+                        >
+                      </div>
+                      <a
+                        class="sk-btn"
+                        href="contact.html?interest=ongoing-support#enquiry"
+                        >Ask about ongoing support</a
+                      >
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+          <p class="sk-care-caption">
+            Illustrative treatment pathways for the Mentron Skin demonstration.
+            Visit details are discussed during a consultation.
+          </p>
+        </div>
+      </section>
+      <section class="sk-section">
+        <div class="sk-container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-5" data-reveal>
+              <figure class="sk-care-editorial">
+                <img
+                  src="../assets/images/care.jpg"
+                  alt="A practitioner taking care during a studio session"
+                  loading="lazy"
+                />
+                <figcaption>Small details. Undivided attention.</figcaption>
+              </figure>
+            </div>
+            <div class="col-lg-6 offset-lg-1" data-reveal>
+              <span class="sk-tag">Whatever your pathway</span>
+              <h2>The same care.<br />At every step.</h2>
+              <p>
+                There is more to a good visit than the treatment itself. Feeling
+                informed, comfortable and listened to matters just as much.
+              </p>
+              <div class="sk-care-promises">
+                <div>
+                  <i class="ri-chat-1-line" aria-hidden="true"></i>
+                  <h3>Room for questions</h3>
+                  <p>
+                    Ask about the experience, the products and the practical
+                    details.
+                  </p>
+                </div>
+                <div>
+                  <i class="ri-hand-heart-line" aria-hidden="true"></i>
+                  <h3>Your comfort matters</h3>
+                  <p>
+                    Share your preferences and tell us what helps you feel at
+                    ease.
+                  </p>
+                </div>
+                <div>
+                  <i class="ri-calendar-check-line" aria-hidden="true"></i>
+                  <h3>A clear next step</h3>
+                  <p>
+                    Leave the conversation knowing what you want to consider
+                    next.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="sk-section sk-story-visit">
+        <div class="sk-container">
+          <div class="sk-title-center" data-reveal>
+            <span class="sk-tag">Before your first conversation</span>
+            <h2>Come as you are.<br />Bring what matters.</h2>
+            <p>A few simple things to help make the conversation your own.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4" data-reveal>
+              <article class="sk-story-step">
+                <i class="ri-shopping-bag-line" aria-hidden="true"></i>
+                <h3>Your everyday routine</h3>
+                <p>
+                  A list or photographs of your usual products can be a helpful
+                  starting point for the discussion.
+                </p>
+              </article>
+            </div>
+            <div class="col-md-4" data-reveal>
+              <article class="sk-story-step">
+                <i class="ri-question-answer-line" aria-hidden="true"></i>
+                <h3>Your unanswered questions</h3>
+                <p>
+                  Make a note of the things you would like to understand. Small
+                  questions deserve time, too.
+                </p>
+              </article>
+            </div>
+            <div class="col-md-4" data-reveal>
+              <article class="sk-story-step">
+                <i class="ri-time-line" aria-hidden="true"></i>
+                <h3>Your own expectations</h3>
+                <p>
+                  Tell us what fits your schedule and preferences. Your
+                  priorities help shape the next conversation.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="sk-section" id="treatment-questions">
+        <div class="sk-container">
+          <div class="row g-4 g-lg-5">
+            <div class="col-lg-5" data-reveal>
+              <span class="sk-tag">A little clarity</span>
+              <h2>Before you choose<br />your care.</h2>
+              <p>
+                Still deciding where to begin? A conversation is always a good
+                place to start.
+              </p>
+              <a class="sk-care-text-link" href="contact.html#enquiry"
+                >Ask the studio
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </div>
+            <div class="col-lg-7 sk-faq">
+              <details open>
+                <summary>
+                  How do I choose a treatment?<i
+                    class="ri-add-circle-fill"
+                    aria-hidden="true"
+                  ></i>
+                </summary>
+                <p>
+                  Start with the pathway that interests you, or choose a skin
+                  consultation if you are unsure. You can talk through your
+                  preferences before making a decision.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Where can I find prices and appointment lengths?<i
+                    class="ri-add-circle-fill"
+                    aria-hidden="true"
+                  ></i>
+                </summary>
+                <p>
+                  Ask about the scope, price and duration when discussing your
+                  visit. The pathways on this demonstration page do not
+                  represent a live treatment price list.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Can I discuss more than one concern?<i
+                    class="ri-add-circle-fill"
+                    aria-hidden="true"
+                  ></i>
+                </summary>
+                <p>
+                  Yes. Bring your questions together so the conversation can
+                  consider your routine as a whole, rather than one concern in
+                  isolation.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Does an enquiry book my appointment?<i
+                    class="ri-add-circle-fill"
+                    aria-hidden="true"
+                  ></i>
+                </summary>
+                <p>
+                  No. The enquiry form is a local demonstration. It does not
+                  send your details or reserve an appointment.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="sk-footer">
+  <div class="sk-container">
+    <div class="row g-0">
+      <div class="col-lg-4 sk-footer-col">
+        <a class="sk-brand" href="index.html"
+          ><img src="../assets/images/logo.png" alt="Mentron" /><span
+            >SKIN &amp; WELLNESS</span
+          ></a
+        >
+        <p>
+          A little time for yourself.<br />Thoughtful skincare, made personal.
+        </p>
+        <div class="sk-socials">
+          <a href="contact.html#enquiry" aria-label="Contact our community"
+            ><i class="ri-instagram-line" aria-hidden="true"></i></a
+          ><a href="contact.html#enquiry" aria-label="Ask our team"
+            ><i class="ri-facebook-fill" aria-hidden="true"></i></a
+          ><a href="contact.html#enquiry" aria-label="Message our studio"
+            ><i class="ri-whatsapp-line" aria-hidden="true"></i
+          ></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2 sk-footer-col">
+        <h3>Explore</h3>
+        <a href="index.html#home">Home</a><a href="our-story.html">Our story</a
+        ><a href="our-specialist.html">Our specialist</a
+        ><a href="index.html#reviews">Client stories</a
+        ><a href="index.html#faq">Questions</a>
+      </div>
+      <div class="col-6 col-lg-3 sk-footer-col">
+        <h3>Our treatments</h3>
+        <a href="treatments.html#skin-consultation"
+          >Personal skin consultations</a
+        ><a href="treatments.html#hydration-facial">Hydration facials</a
+        ><a href="treatments.html#skin-renewal">Skin renewal</a
+        ><a href="treatments.html#texture-tone">Texture &amp; tone</a
+        ><a href="treatments.html#ongoing-support">Ongoing skin care</a>
+      </div>
+      <div class="col-lg-3 sk-footer-col">
+        <h3>Visit the studio</h3>
+        <p>
+          <i class="ri-time-line" aria-hidden="true"></i>
+          Monday–Saturday<br />9:00 am–6:00 pm
+        </p>
+        <a href="mailto:hello@mentron.example"
+          ><i class="ri-mail-line" aria-hidden="true"></i>
+          hello@mentron.example</a
+        ><a href="contact.html#enquiry"
+          >Arrange your first visit
+          <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+        ></a>
+      </div>
+    </div>
+    <div class="sk-footer-bottom">
+      <span>© 2026 Mentron Skin. A demonstration website.</span
+      ><span>Profiles, reviews and images are illustrative.</span
+      ><a href="index.html#home"
+        >Back to top <i class="ri-arrow-up-line" aria-hidden="true"></i
+      ></a>
+    </div>
+  </div>
+</footer>
+
+  </body>
+</html>

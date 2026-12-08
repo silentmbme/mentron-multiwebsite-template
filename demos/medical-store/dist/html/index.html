@@ -1,0 +1,1319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    
+    
+    <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#212549" />
+<link
+  rel="icon"
+  type="image/svg+xml"
+  href="../assets/images/brand/mentron-favicon.svg"
+/>
+<link rel="stylesheet" href="../assets/libs/bootstrap/css/bootstrap.min.css" />
+<link rel="stylesheet" href="../assets/css/icons.css" />
+<link rel="stylesheet" href="../assets/css/styles.css" />
+<script defer src="../assets/libs/gsap/gsap.min.js"></script>
+<script defer src="../assets/libs/gsap/ScrollTrigger.min.js"></script>
+<script defer src="../assets/js/store.js"></script>
+
+  <title>Mentron Health | Everyday Care</title>
+    <meta name="description" content="Explore Mentron Health, a medical store demo for personal care, first aid and family essentials." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Mentron Health | Everyday Care" />
+    <meta property="og:description" content="Explore Mentron Health, a medical store demo for personal care, first aid and family essentials." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mentron Health" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Mentron Health | Everyday Care" />
+    <meta name="twitter:description" content="Explore Mentron Health, a medical store demo for personal care, first aid and family essentials." />
+  </head>
+  <body id="top">
+    <a class="health-skip" href="#main">Skip to content</a>
+    <header class="health-header">
+  <div class="health-announcement">
+    <i class="ri-sparkling-2-line" aria-hidden="true"></i> Explore the everyday
+    care edit
+    <a href="index.html#offers"
+      >View offers <i class="ri-arrow-right-line" aria-hidden="true"></i
+    ></a>
+  </div>
+  <div class="health-container health-toolbar">
+    <a class="health-brand" href="index.html" aria-label="Mentron Health home">
+  <span class="health-brand-art" aria-hidden="true"
+    ><img
+      src="../assets/images/mentron-logo.png"
+      width="1847"
+      height="357"
+      alt=""
+  /></span>
+  <span class="health-brand-label" aria-hidden="true">Health</span>
+</a>
+
+    <form class="health-search" role="search" action="index.html#products">
+      <label for="health-query" class="visually-hidden">Search products</label>
+      <input
+        id="health-query"
+        name="q"
+        type="search"
+        placeholder="Search skin care, first aid and more"
+      />
+      <button type="submit" aria-label="Search">
+        <i class="ri-search-line" aria-hidden="true"></i>
+      </button>
+    </form>
+    <div class="health-tools">
+      <a href="wishlist.html" data-wishlist-link
+        ><i class="ri-heart-line" aria-hidden="true"></i><span>Saved</span
+        ><b data-saved-count>0</b></a
+      >
+      <button type="button" data-open-panel="cart" aria-haspopup="dialog">
+        <i class="ri-shopping-bag-3-line" aria-hidden="true"></i><span>Bag</span
+        ><b data-cart-count>0</b>
+      </button>
+    </div>
+  </div>
+  <nav aria-label="Store navigation" class="health-nav">
+    <div class="health-container">
+      <a href="index.html#categories"
+        ><i class="ri-layout-grid-line" aria-hidden="true"></i> Departments</a
+      >
+      <a href="index.html?category=skin#products" data-browse="skin"
+        >Skin care</a
+      ><a href="index.html?category=hair#products" data-browse="hair"
+        >Hair care</a
+      >
+      <a href="index.html?category=first-aid#products" data-browse="first-aid"
+        >First aid</a
+      ><a href="index.html?category=family#products" data-browse="family"
+        >Family care</a
+      >
+      <a href="index.html?category=daily#products" data-browse="daily"
+        >Daily essentials</a
+      ><a href="index.html#kits">Care kits</a>
+      <a href="index.html#offers" class="health-nav-offer"
+        ><i class="ri-price-tag-3-line" aria-hidden="true"></i> Offers</a
+      >
+    </div>
+  </nav>
+</header>
+
+    <main id="main" class="health-container">
+      <section class="health-hero" aria-labelledby="hero-title">
+        <div class="health-hero-copy">
+          <p class="health-eyebrow">
+            <i class="ri-heart-pulse-line" aria-hidden="true"></i> Personal care
+            &amp; first aid
+          </p>
+          <h1 id="hero-title">
+            Everyday care for <em>the whole household.</em>
+          </h1>
+          <p>
+            Restock your bathroom shelf, first-aid drawer and family essentials
+            in one place.
+          </p>
+          <div class="health-hero-actions">
+            <a class="health-button" href="#products" data-browse="all"
+              >Shop essentials
+              <i class="ri-arrow-right-line" aria-hidden="true"></i
+            ></a>
+            <a class="health-button health-button-outline" href="#categories"
+              >Browse departments
+              <i class="ri-arrow-down-line" aria-hidden="true"></i
+            ></a>
+          </div>
+        </div>
+        <div class="health-hero-art">
+          <img
+            src="../assets/images/everyday-care-teal.png"
+            alt=""
+            fetchpriority="high"
+          />
+        </div>
+      </section>
+
+      <ul class="health-perks" aria-label="Store features">
+        <li>
+          <i class="ri-search-line" aria-hidden="true"></i>
+          <div>
+            <strong>Find essentials</strong><small>Search the catalogue</small>
+          </div>
+        </li>
+        <li>
+          <i class="ri-heart-line" aria-hidden="true"></i>
+          <div>
+            <strong>Save favourites</strong><small>Keep a list for later</small>
+          </div>
+        </li>
+        <li>
+          <i class="ri-price-tag-3-line" aria-hidden="true"></i>
+          <div>
+            <strong>Compare prices</strong
+            ><small>See current and previous prices</small>
+          </div>
+        </li>
+        <li>
+          <i class="ri-shopping-bag-3-line" aria-hidden="true"></i>
+          <div>
+            <strong>Review your bag</strong
+            ><small>Adjust quantities as you shop</small>
+          </div>
+        </li>
+      </ul>
+
+      <section
+        class="health-section"
+        id="categories"
+        aria-labelledby="categories-title"
+      >
+        <div class="health-heading">
+          <h2 id="categories-title">Shop by department</h2>
+        </div>
+        <div
+          class="row row-cols-2 row-cols-sm-4 g-3 health-categories"
+          data-reveal
+        >
+          <div class="col">
+            <a
+              class="health-category health-mint"
+              href="#products"
+              data-browse="skin"
+              ><span
+                class="health-product-art"
+                data-art="cleanser"
+                aria-hidden="true"
+              ></span
+              ><span>Skin care</span></a
+            >
+          </div>
+          <div class="col">
+            <a
+              class="health-category health-peach"
+              href="#products"
+              data-browse="sun"
+              ><span
+                class="health-product-art"
+                data-art="sunscreen"
+                aria-hidden="true"
+              ></span
+              ><span>Sun care</span></a
+            >
+          </div>
+          <div class="col">
+            <a
+              class="health-category health-blue"
+              href="#products"
+              data-browse="hair"
+              ><span
+                class="health-product-art"
+                data-art="shampoo"
+                aria-hidden="true"
+              ></span
+              ><span>Hair care</span></a
+            >
+          </div>
+          <div class="col">
+            <a
+              class="health-category health-blue"
+              href="#products"
+              data-browse="devices"
+              ><span
+                class="health-product-art"
+                data-art="thermometer"
+                aria-hidden="true"
+              ></span
+              ><span>Health devices</span></a
+            >
+          </div>
+          <div class="col">
+            <a
+              class="health-category health-rose"
+              href="#products"
+              data-browse="family"
+              ><span
+                class="health-product-art"
+                data-art="baby-wash"
+                aria-hidden="true"
+              ></span
+              ><span>Family care</span></a
+            >
+          </div>
+          <div class="col">
+            <a
+              class="health-category health-mint"
+              href="#products"
+              data-browse="first-aid"
+              ><span
+                class="health-product-art"
+                data-art="first-aid"
+                aria-hidden="true"
+              ></span
+              ><span>First aid</span></a
+            >
+          </div>
+          <div class="col">
+            <a
+              class="health-category health-rose"
+              href="#products"
+              data-browse="oral"
+              ><span
+                class="health-product-art"
+                data-art="oral-care"
+                aria-hidden="true"
+              ></span
+              ><span>Oral care</span></a
+            >
+          </div>
+          <div class="col">
+            <a
+              class="health-category health-peach"
+              href="#products"
+              data-browse="daily"
+              ><span
+                class="health-product-art"
+                data-art="hand-wash"
+                aria-hidden="true"
+              ></span
+              ><span>Daily essentials</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="health-section"
+        id="offers"
+        aria-labelledby="offers-title"
+      >
+        <div class="health-heading health-heading-split">
+          <h2 id="offers-title">Save on everyday care</h2>
+          <a class="health-text-link" href="#products" data-browse="offers"
+            >Shop all offers
+            <i class="ri-arrow-right-line" aria-hidden="true"></i
+          ></a>
+        </div>
+        <div class="health-offers" data-reveal>
+          <a class="health-offer" href="#products" data-browse="skin"
+            ><div>
+              <span class="health-sale">25% off</span>
+              <h3>Gentle cleanser duo</h3>
+              <p class="health-offer-price">
+                <strong>$24.00</strong> <del>$32.00</del>
+              </p>
+              <span class="health-button"
+                >Shop skin care
+                <i class="ri-arrow-right-line" aria-hidden="true"></i
+              ></span>
+            </div>
+            <span
+              class="health-product-art"
+              data-art="cleanser"
+              aria-hidden="true"
+            ></span
+          ></a>
+          <a class="health-offer" href="#products" data-browse="sun"
+            ><div>
+              <span class="health-sale">25% off</span>
+              <h3>Daily sun care kit</h3>
+              <p class="health-offer-price">
+                <strong>$18.00</strong> <del>$24.00</del>
+              </p>
+              <span class="health-button"
+                >Shop sun care
+                <i class="ri-arrow-right-line" aria-hidden="true"></i
+              ></span>
+            </div>
+            <span
+              class="health-product-art"
+              data-art="sunscreen"
+              aria-hidden="true"
+            ></span
+          ></a>
+          <a class="health-offer" href="#products" data-browse="first-aid"
+            ><div>
+              <span class="health-sale">25% off</span>
+              <h3>First-aid refill kit</h3>
+              <p class="health-offer-price">
+                <strong>$15.00</strong> <del>$20.00</del>
+              </p>
+              <span class="health-button"
+                >Shop first aid
+                <i class="ri-arrow-right-line" aria-hidden="true"></i
+              ></span>
+            </div>
+            <span
+              class="health-product-art"
+              data-art="first-aid"
+              aria-hidden="true"
+            ></span
+          ></a>
+        </div>
+      </section>
+
+      <section
+        class="health-section"
+        id="everyday-essentials"
+        aria-labelledby="collections-title"
+      >
+        <div class="health-essentials" data-reveal>
+          <div class="health-essentials-intro">
+            <h2 id="collections-title">Find your everyday essentials</h2>
+            <p>Choose a routine to jump straight to the products you need.</p>
+            <a class="health-button" href="#products" data-browse="all"
+              >Browse all products
+              <i class="ri-arrow-right-line" aria-hidden="true"></i
+            ></a>
+          </div>
+          <ul class="health-collections">
+            <li>
+              <a href="index.html?category=skin#products" data-browse="skin"
+                ><i class="ri-drop-line" aria-hidden="true"></i
+                ><span
+                  ><strong>Daily skin care</strong
+                  ><small>Cleanser and moisturiser</small></span
+                ><i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </li>
+            <li>
+              <a href="index.html?category=sun#products" data-browse="sun"
+                ><i class="ri-sun-line" aria-hidden="true"></i
+                ><span
+                  ><strong>Sun care</strong
+                  ><small>Sunscreen for days out</small></span
+                ><i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </li>
+            <li>
+              <a href="index.html?category=hair#products" data-browse="hair"
+                ><i class="ri-water-flash-line" aria-hidden="true"></i
+                ><span
+                  ><strong>Wash day</strong
+                  ><small>Shampoo and conditioner</small></span
+                ><i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </li>
+            <li>
+              <a href="index.html?category=family#products" data-browse="family"
+                ><i class="ri-group-line" aria-hidden="true"></i
+                ><span
+                  ><strong>Family basics</strong
+                  ><small>Baby wash and cream</small></span
+                ><i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </li>
+            <li>
+              <a
+                href="index.html?category=first-aid#products"
+                data-browse="first-aid"
+                ><i class="ri-first-aid-kit-line" aria-hidden="true"></i
+                ><span
+                  ><strong>First aid</strong
+                  ><small>Bandages and gauze</small></span
+                ><i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </li>
+            <li>
+              <a href="index.html?category=oral#products" data-browse="oral"
+                ><i class="ri-tooth-line" aria-hidden="true"></i
+                ><span
+                  ><strong>Oral care</strong
+                  ><small>Toothpaste and toothbrush</small></span
+                ><i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        class="health-section"
+        id="products"
+        aria-labelledby="products-title"
+      >
+        <div class="health-heading">
+          <h2 id="products-title" tabindex="-1">Featured products</h2>
+          <span class="health-result" role="status" data-result-count
+            >8 products</span
+          >
+        </div>
+        <div class="health-filters" aria-label="Filter products">
+          <button type="button" data-filter="all" aria-pressed="true">
+            All products</button
+          ><button type="button" data-filter="offers" aria-pressed="false">
+            On offer</button
+          ><button type="button" data-filter="skin" aria-pressed="false">
+            Skin care</button
+          ><button type="button" data-filter="sun" aria-pressed="false">
+            Sun care</button
+          ><button type="button" data-filter="hair" aria-pressed="false">
+            Hair care</button
+          ><button type="button" data-filter="devices" aria-pressed="false">
+            Health devices</button
+          ><button type="button" data-filter="family" aria-pressed="false">
+            Family care</button
+          ><button type="button" data-filter="first-aid" aria-pressed="false">
+            First aid</button
+          ><button type="button" data-filter="oral" aria-pressed="false">
+            Oral care</button
+          ><button type="button" data-filter="daily" aria-pressed="false">
+            Daily essentials
+          </button>
+        </div>
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4">
+          <div
+  class="col"
+  data-product="cleanser"
+  data-category="skin"
+  data-price="2400"
+  data-offer
+>
+  <article class="health-product health-mint">
+    <div class="health-product-media">
+      <span class="health-sale">25% off</span>
+      <button
+        class="health-save"
+        type="button"
+        data-save="cleanser"
+        aria-label="Save Gentle cleanser duo"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+      <span
+        class="health-product-art"
+        data-art="cleanser"
+        aria-hidden="true"
+      ></span>
+    </div>
+    <div class="health-product-info">
+      <small>Skin care</small>
+      <h3>Gentle cleanser duo</h3>
+      <p><strong>$24.00</strong> <del>$32.00</del></p>
+      <button
+        class="health-button health-add"
+        type="button"
+        data-add="cleanser"
+      >
+        <i class="ri-shopping-bag-3-line" aria-hidden="true"></i> Add to bag
+      </button>
+    </div>
+  </article>
+</div>
+<div
+  class="col"
+  data-product="sunscreen"
+  data-category="sun"
+  data-price="1800"
+  data-offer
+>
+  <article class="health-product health-peach">
+    <div class="health-product-media">
+      <span class="health-sale">25% off</span>
+      <button
+        class="health-save"
+        type="button"
+        data-save="sunscreen"
+        aria-label="Save Daily sun care kit"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+      <span
+        class="health-product-art"
+        data-art="sunscreen"
+        aria-hidden="true"
+      ></span>
+    </div>
+    <div class="health-product-info">
+      <small>Sun care</small>
+      <h3>Daily sun care kit</h3>
+      <p><strong>$18.00</strong> <del>$24.00</del></p>
+      <button
+        class="health-button health-add"
+        type="button"
+        data-add="sunscreen"
+      >
+        <i class="ri-shopping-bag-3-line" aria-hidden="true"></i> Add to bag
+      </button>
+    </div>
+  </article>
+</div>
+<div class="col" data-product="shampoo" data-category="hair" data-price="2600">
+  <article class="health-product health-blue">
+    <div class="health-product-media">
+      <button
+        class="health-save"
+        type="button"
+        data-save="shampoo"
+        aria-label="Save Wash day pair"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+      <span
+        class="health-product-art"
+        data-art="shampoo"
+        aria-hidden="true"
+      ></span>
+    </div>
+    <div class="health-product-info">
+      <small>Hair care</small>
+      <h3>Wash day pair</h3>
+      <p><strong>$26.00</strong></p>
+      <button class="health-button health-add" type="button" data-add="shampoo">
+        <i class="ri-shopping-bag-3-line" aria-hidden="true"></i> Add to bag
+      </button>
+    </div>
+  </article>
+</div>
+<div
+  class="col"
+  data-product="thermometer"
+  data-category="devices"
+  data-price="1600"
+>
+  <article class="health-product health-blue">
+    <div class="health-product-media">
+      <button
+        class="health-save"
+        type="button"
+        data-save="thermometer"
+        aria-label="Save Digital thermometer"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+      <span
+        class="health-product-art"
+        data-art="thermometer"
+        aria-hidden="true"
+      ></span>
+    </div>
+    <div class="health-product-info">
+      <small>Health devices</small>
+      <h3>Digital thermometer</h3>
+      <p><strong>$16.00</strong></p>
+      <button
+        class="health-button health-add"
+        type="button"
+        data-add="thermometer"
+      >
+        <i class="ri-shopping-bag-3-line" aria-hidden="true"></i> Add to bag
+      </button>
+    </div>
+  </article>
+</div>
+<div
+  class="col"
+  data-product="baby-wash"
+  data-category="family"
+  data-price="2000"
+>
+  <article class="health-product health-rose">
+    <div class="health-product-media">
+      <button
+        class="health-save"
+        type="button"
+        data-save="baby-wash"
+        aria-label="Save Gentle baby wash set"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+      <span
+        class="health-product-art"
+        data-art="baby-wash"
+        aria-hidden="true"
+      ></span>
+    </div>
+    <div class="health-product-info">
+      <small>Family care</small>
+      <h3>Gentle baby wash set</h3>
+      <p><strong>$20.00</strong></p>
+      <button
+        class="health-button health-add"
+        type="button"
+        data-add="baby-wash"
+      >
+        <i class="ri-shopping-bag-3-line" aria-hidden="true"></i> Add to bag
+      </button>
+    </div>
+  </article>
+</div>
+<div
+  class="col"
+  data-product="first-aid"
+  data-category="first-aid"
+  data-price="1500"
+  data-offer
+>
+  <article class="health-product health-mint">
+    <div class="health-product-media">
+      <span class="health-sale">25% off</span>
+      <button
+        class="health-save"
+        type="button"
+        data-save="first-aid"
+        aria-label="Save First-aid refill kit"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+      <span
+        class="health-product-art"
+        data-art="first-aid"
+        aria-hidden="true"
+      ></span>
+    </div>
+    <div class="health-product-info">
+      <small>First aid</small>
+      <h3>First-aid refill kit</h3>
+      <p><strong>$15.00</strong> <del>$20.00</del></p>
+      <button
+        class="health-button health-add"
+        type="button"
+        data-add="first-aid"
+      >
+        <i class="ri-shopping-bag-3-line" aria-hidden="true"></i> Add to bag
+      </button>
+    </div>
+  </article>
+</div>
+<div
+  class="col"
+  data-product="oral-care"
+  data-category="oral"
+  data-price="1200"
+>
+  <article class="health-product health-rose">
+    <div class="health-product-media">
+      <button
+        class="health-save"
+        type="button"
+        data-save="oral-care"
+        aria-label="Save Daily dental set"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+      <span
+        class="health-product-art"
+        data-art="oral-care"
+        aria-hidden="true"
+      ></span>
+    </div>
+    <div class="health-product-info">
+      <small>Oral care</small>
+      <h3>Daily dental set</h3>
+      <p><strong>$12.00</strong></p>
+      <button
+        class="health-button health-add"
+        type="button"
+        data-add="oral-care"
+      >
+        <i class="ri-shopping-bag-3-line" aria-hidden="true"></i> Add to bag
+      </button>
+    </div>
+  </article>
+</div>
+<div
+  class="col"
+  data-product="hand-wash"
+  data-category="daily"
+  data-price="1400"
+>
+  <article class="health-product health-peach">
+    <div class="health-product-media">
+      <button
+        class="health-save"
+        type="button"
+        data-save="hand-wash"
+        aria-label="Save Refillable hand wash"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+      <span
+        class="health-product-art"
+        data-art="hand-wash"
+        aria-hidden="true"
+      ></span>
+    </div>
+    <div class="health-product-info">
+      <small>Daily essentials</small>
+      <h3>Refillable hand wash</h3>
+      <p><strong>$14.00</strong></p>
+      <button
+        class="health-button health-add"
+        type="button"
+        data-add="hand-wash"
+      >
+        <i class="ri-shopping-bag-3-line" aria-hidden="true"></i> Add to bag
+      </button>
+    </div>
+  </article>
+</div>
+
+        </div>
+        <div class="health-empty" data-search-empty hidden>
+          <h3>No products found</h3>
+          <p>Try a different search or browse the whole catalogue.</p>
+          <button class="health-button" type="button" data-filter="all">
+            Clear filters
+          </button>
+        </div>
+      </section>
+
+      <section class="health-section" id="kits" aria-labelledby="kits-title">
+        <div class="health-heading health-heading-split">
+          <div>
+            <h2 id="kits-title">Everyday care kits</h2>
+            <p>
+              Compare what’s included and add both products to your bag at once.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="health-text-link health-link-button"
+            data-open-panel="cart"
+            aria-haspopup="dialog"
+          >
+            View your bag <i class="ri-arrow-right-line" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="row row-cols-1 row-cols-md-3 g-3" data-reveal>
+          <div class="col">
+            <article class="health-kit health-mint">
+              <div class="health-kit-art">
+                <span
+                  class="health-product-art"
+                  data-art="cleanser"
+                  aria-hidden="true"
+                ></span
+                ><span
+                  class="health-product-art"
+                  data-art="sunscreen"
+                  aria-hidden="true"
+                ></span>
+              </div>
+              <div class="health-kit-copy">
+                <h3>Morning skin care</h3>
+                <ul>
+                  <li>Gentle cleanser duo</li>
+                  <li>Daily sun care kit</li>
+                </ul>
+                <div class="health-kit-action">
+                  <strong data-kit-price>$42.00</strong
+                  ><button
+                    class="health-button"
+                    type="button"
+                    data-kit="cleanser sunscreen"
+                    aria-label="Add Morning skin care kit to bag"
+                    disabled
+                  >
+                    Add kit <i class="ri-add-line" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="health-kit health-blue">
+              <div class="health-kit-art">
+                <span
+                  class="health-product-art"
+                  data-art="first-aid"
+                  aria-hidden="true"
+                ></span
+                ><span
+                  class="health-product-art"
+                  data-art="thermometer"
+                  aria-hidden="true"
+                ></span>
+              </div>
+              <div class="health-kit-copy">
+                <h3>Home first aid</h3>
+                <ul>
+                  <li>First-aid refill kit</li>
+                  <li>Digital thermometer</li>
+                </ul>
+                <div class="health-kit-action">
+                  <strong data-kit-price>$31.00</strong
+                  ><button
+                    class="health-button"
+                    type="button"
+                    data-kit="first-aid thermometer"
+                    aria-label="Add Home first aid kit to bag"
+                    disabled
+                  >
+                    Add kit <i class="ri-add-line" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="health-kit health-peach">
+              <div class="health-kit-art">
+                <span
+                  class="health-product-art"
+                  data-art="oral-care"
+                  aria-hidden="true"
+                ></span
+                ><span
+                  class="health-product-art"
+                  data-art="hand-wash"
+                  aria-hidden="true"
+                ></span>
+              </div>
+              <div class="health-kit-copy">
+                <h3>Bathroom top-up</h3>
+                <ul>
+                  <li>Daily dental set</li>
+                  <li>Refillable hand wash</li>
+                </ul>
+                <div class="health-kit-action">
+                  <strong data-kit-price>$26.00</strong
+                  ><button
+                    class="health-button"
+                    type="button"
+                    data-kit="oral-care hand-wash"
+                    aria-label="Add Bathroom top-up kit to bag"
+                    disabled
+                  >
+                    Add kit <i class="ri-add-line" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="health-section" aria-labelledby="range-title">
+        <div class="health-heading">
+          <h2 id="range-title">Explore the care collections</h2>
+        </div>
+        <div class="row row-cols-2 row-cols-lg-4 g-3" data-reveal>
+          <div class="col">
+            <a
+              class="health-collection-card health-mint"
+              href="#products"
+              data-browse="skin"
+              ><span
+                class="health-product-art"
+                data-art="cleanser"
+                aria-hidden="true"
+              ></span
+              ><span
+                >Skin care
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i></span
+            ></a>
+          </div>
+          <div class="col">
+            <a
+              class="health-collection-card health-blue"
+              href="#products"
+              data-browse="hair"
+              ><span
+                class="health-product-art"
+                data-art="shampoo"
+                aria-hidden="true"
+              ></span
+              ><span
+                >Hair care
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i></span
+            ></a>
+          </div>
+          <div class="col">
+            <a
+              class="health-collection-card health-peach"
+              href="#products"
+              data-browse="daily"
+              ><span
+                class="health-product-art"
+                data-art="hand-wash"
+                aria-hidden="true"
+              ></span
+              ><span
+                >Personal care
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i></span
+            ></a>
+          </div>
+          <div class="col">
+            <a
+              class="health-collection-card health-rose"
+              href="#products"
+              data-browse="family"
+              ><span
+                class="health-product-art"
+                data-art="baby-wash"
+                aria-hidden="true"
+              ></span
+              ><span
+                >Family care
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i></span
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="health-section"
+        id="restock"
+        aria-labelledby="needs-title"
+      >
+        <div class="health-needs">
+          <div class="health-needs-guide">
+            <h2 id="needs-title">What are you restocking?</h2>
+            <p>Pick a spot at home to see what’s inside each set.</p>
+            <fieldset class="health-need-choices">
+              <legend class="visually-hidden">Choose a restock area</legend>
+              <label for="health-need-bath">
+                <input
+                  type="radio"
+                  name="health-restock"
+                  id="health-need-bath"
+                  class="visually-hidden"
+                  checked
+                />
+                <i class="ri-drop-line" aria-hidden="true"></i
+                ><span>Bathroom shelf</span>
+              </label>
+              <label for="health-need-aid">
+                <input
+                  type="radio"
+                  name="health-restock"
+                  id="health-need-aid"
+                  class="visually-hidden"
+                />
+                <i class="ri-first-aid-kit-line" aria-hidden="true"></i
+                ><span>First-aid drawer</span>
+              </label>
+              <label for="health-need-family">
+                <input
+                  type="radio"
+                  name="health-restock"
+                  id="health-need-family"
+                  class="visually-hidden"
+                />
+                <i class="ri-group-line" aria-hidden="true"></i
+                ><span>Family cupboard</span>
+              </label>
+            </fieldset>
+          </div>
+          <div class="health-need-previews">
+            <article
+              class="health-need-preview health-mint"
+              data-restock-preview="bath"
+            >
+              <div class="health-need-visual">
+                <span
+                  class="health-product-art"
+                  data-art="cleanser"
+                  aria-hidden="true"
+                ></span>
+              </div>
+              <div class="health-need-copy">
+                <p class="health-need-category">Skin care</p>
+                <h3>Gentle cleanser duo</h3>
+                <ul>
+                  <li>Daily foam cleanser</li>
+                  <li>Moisturiser</li>
+                </ul>
+                <a href="#products" data-browse="skin" class="health-text-link"
+                  >Shop skin care
+                  <i class="ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+            <article
+              class="health-need-preview health-blue"
+              data-restock-preview="aid"
+            >
+              <div class="health-need-visual">
+                <span
+                  class="health-product-art"
+                  data-art="first-aid"
+                  aria-hidden="true"
+                ></span>
+              </div>
+              <div class="health-need-copy">
+                <p class="health-need-category">First aid</p>
+                <h3>First-aid refill kit</h3>
+                <ul>
+                  <li>Assorted bandages</li>
+                  <li>Rolled gauze</li>
+                </ul>
+                <a
+                  href="#products"
+                  data-browse="first-aid"
+                  class="health-text-link"
+                  >Shop first aid
+                  <i class="ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+            <article
+              class="health-need-preview health-rose"
+              data-restock-preview="family"
+            >
+              <div class="health-need-visual">
+                <span
+                  class="health-product-art"
+                  data-art="baby-wash"
+                  aria-hidden="true"
+                ></span>
+              </div>
+              <div class="health-need-copy">
+                <p class="health-need-category">Family care</p>
+                <h3>Gentle baby wash set</h3>
+                <ul>
+                  <li>Baby wash</li>
+                  <li>Baby cream</li>
+                </ul>
+                <a
+                  href="#products"
+                  data-browse="family"
+                  class="health-text-link"
+                  >Shop family care
+                  <i class="ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="health-section" aria-labelledby="routine-title">
+        <div class="health-routine-feature" data-reveal>
+          <div class="health-routine-art" aria-hidden="true">
+            <img
+              src="../assets/images/everyday-care-hero.png"
+              alt=""
+              width="1536"
+              height="1024"
+              loading="lazy"
+            />
+          </div>
+          <div class="health-routine-copy">
+            <h2 id="routine-title">Care for days out</h2>
+            <p>Pack a few everyday essentials for a day away from home.</p>
+            <a href="#products" data-browse="sun" class="health-text-link"
+              >Shop sun care
+              <i class="ri-arrow-right-line" aria-hidden="true"></i
+            ></a>
+            <a href="#products" data-browse="first-aid" class="health-text-link"
+              >Shop first aid
+              <i class="ri-arrow-right-line" aria-hidden="true"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="health-section health-help"
+        id="shopping-help"
+        aria-labelledby="help-title"
+        data-reveal
+      >
+        <div class="health-help-intro">
+          <span class="health-help-icon"
+            ><i class="ri-customer-service-2-line" aria-hidden="true"></i
+          ></span>
+          <h2 id="help-title">A little help with your shop</h2>
+          <p>Find saved products, review your bag, or see how offers work.</p>
+          <div class="health-help-actions">
+            <button
+              type="button"
+              data-open-panel="saved"
+              aria-haspopup="dialog"
+            >
+              <i class="ri-heart-line" aria-hidden="true"></i
+              ><span>Saved products</span
+              ><i class="ri-arrow-right-line" aria-hidden="true"></i>
+            </button>
+            <button type="button" data-open-panel="cart" aria-haspopup="dialog">
+              <i class="ri-shopping-bag-3-line" aria-hidden="true"></i
+              ><span>Shopping bag</span
+              ><i class="ri-arrow-right-line" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+        <div class="health-faq" aria-label="Common shopping questions">
+          <details name="health-shopping-faq" open>
+            <summary>
+              <span>Where can I find saved items?</span
+              ><i class="ri-add-line" aria-hidden="true"></i>
+            </summary>
+            <p>
+              Use the heart on a product to save it, then open Saved products.
+              Your list stays in this browser when storage is available.
+            </p>
+          </details>
+          <details name="health-shopping-faq">
+            <summary>
+              <span>How do I change an item quantity?</span
+              ><i class="ri-add-line" aria-hidden="true"></i>
+            </summary>
+            <p>
+              Open your bag and use the quantity buttons. The subtotal updates
+              as you make changes.
+            </p>
+          </details>
+          <details name="health-shopping-faq">
+            <summary>
+              <span>How do I find discounted products?</span
+              ><i class="ri-add-line" aria-hidden="true"></i>
+            </summary>
+            <p>
+              Choose <a href="#products" data-browse="offers">On offer</a> in
+              the catalogue to see the current price beside the previous price.
+            </p>
+          </details>
+          <details name="health-shopping-faq">
+            <summary>
+              <span>Can I place an order?</span
+              ><i class="ri-add-line" aria-hidden="true"></i>
+            </summary>
+            <p>
+              This storefront demo lets you browse and build a bag. It does not
+              process orders or payments.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="health-footer">
+  <div class="health-container">
+    <div class="health-footer-quick" data-reveal>
+      <div class="health-footer-quick-copy">
+        <span class="health-footer-quick-icon"
+          ><i class="ri-shopping-bag-3-line" aria-hidden="true"></i
+        ></span>
+        <div>
+          <h2>Ready to restock?</h2>
+          <p>Pick up where you left off or explore the catalogue.</p>
+        </div>
+      </div>
+      <div class="health-footer-actions">
+        <button type="button" data-open-panel="saved" aria-haspopup="dialog">
+          <i class="ri-heart-line" aria-hidden="true"></i> Saved
+          <span data-saved-count>0</span>
+        </button>
+        <button type="button" data-open-panel="cart" aria-haspopup="dialog">
+          <i class="ri-shopping-bag-3-line" aria-hidden="true"></i> Bag
+          <span data-cart-count>0</span>
+        </button>
+        <a class="health-button" href="index.html#products" data-browse="all"
+          >Shop all products
+          <i class="ri-arrow-right-line" aria-hidden="true"></i
+        ></a>
+      </div>
+    </div>
+    <div class="row gy-4 gx-lg-5 health-footer-grid">
+      <div class="col-12 col-lg-4 health-footer-brand">
+        <a class="health-brand" href="index.html" aria-label="Mentron Health home">
+  <span class="health-brand-art" aria-hidden="true"
+    ><img
+      src="../assets/images/mentron-logo.png"
+      width="1847"
+      height="357"
+      alt=""
+  /></span>
+  <span class="health-brand-label" aria-hidden="true">Health</span>
+</a>
+
+        <p>
+          Personal care, family essentials and first aid for the routines you
+          already have.
+        </p>
+      </div>
+      <nav class="col-6 col-lg" aria-label="Footer shop">
+        <h2>Shop</h2>
+        <a href="index.html#categories">All departments</a>
+        <a href="index.html#offers">Current offers</a>
+        <a href="index.html#kits">Care kits</a>
+      </nav>
+      <nav class="col-6 col-lg" aria-label="Footer departments">
+        <h2>Departments</h2>
+        <a href="index.html?category=skin#products" data-browse="skin"
+          >Skin care</a
+        >
+        <a href="index.html?category=family#products" data-browse="family"
+          >Family care</a
+        >
+        <a href="index.html?category=first-aid#products" data-browse="first-aid"
+          >First aid</a
+        >
+      </nav>
+      <nav class="col-12 col-lg" aria-label="Footer shopping help">
+        <h2>Shopping help</h2>
+        <a href="index.html#shopping-help">Common questions</a>
+        <a href="index.html#restock">Restock guide</a>
+      </nav>
+    </div>
+    <div class="health-footer-end">
+      <span>© Mentron Health · Storefront demo</span>
+      <a href="#top"
+        >Back to top <i class="ri-arrow-up-line" aria-hidden="true"></i
+      ></a>
+    </div>
+  </div>
+</footer>
+<dialog
+  class="health-panel"
+  aria-labelledby="health-panel-title"
+  closedby="any"
+>
+  <header class="health-panel-header">
+    <div>
+      <h2 id="health-panel-title">Shopping bag</h2>
+      <p data-panel-count hidden>0 items</p>
+    </div>
+    <form method="dialog">
+      <button type="submit" aria-label="Close">
+        <i class="ri-close-line" aria-hidden="true"></i>
+      </button>
+    </form>
+  </header>
+  <div class="health-panel-content">
+    <div data-panel-items></div>
+    <div class="health-panel-empty" data-panel-empty hidden>
+      <i class="ri-shopping-bag-3-line" aria-hidden="true"></i>
+      <h3>Your bag is empty</h3>
+      <p>Find your everyday essentials in the catalogue.</p>
+      <a
+        href="index.html#products"
+        class="health-button"
+        data-panel-shop
+        data-browse="all"
+        >Browse products <i class="ri-arrow-right-line" aria-hidden="true"></i
+      ></a>
+    </div>
+  </div>
+  <div class="health-panel-summary" data-panel-summary hidden>
+    <p class="health-panel-total">
+      <span>Subtotal</span><strong data-panel-total>$0.00</strong>
+    </p>
+    <p class="health-panel-note">Demo shopping bag</p>
+    <a href="checkout.html" class="health-button" data-panel-checkout
+      >Continue to checkout
+      <i class="ri-arrow-right-line" aria-hidden="true"></i
+    ></a>
+  </div>
+  <a
+    class="health-text-link health-panel-wishlist"
+    href="wishlist.html"
+    data-panel-wishlist
+    hidden
+    >Open wishlist <i class="ri-arrow-right-line" aria-hidden="true"></i
+  ></a>
+  <p class="visually-hidden" data-panel-status role="status"></p>
+</dialog>
+<p class="health-toast" role="status" aria-atomic="true"></p>
+
+  </body>
+</html>

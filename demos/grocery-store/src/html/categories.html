@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Grocery Categories | Mentron Market</title>
+    <meta
+      name="description"
+      content="Explore grocery departments at Mentron Market, from fresh produce and bakery to drinks and pantry essentials."
+    />
+    <!-- include mainhead.html"-->
+  </head>
+  <body id="top" class="market-categories-page">
+    <a class="market-skip" href="#main">Skip to content</a>
+    <!-- include header.html"-->
+    <main id="main" tabindex="-1">
+      <div class="market-container">
+        <nav class="market-shop-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a
+          ><i class="ri-arrow-right-line" aria-hidden="true"></i
+          ><span aria-current="page">Categories</span>
+        </nav>
+        <section
+          class="market-shop-banner market-department-banner"
+          aria-labelledby="departments-title"
+        >
+          <div>
+            <h1 id="departments-title">Shop by category.</h1>
+            <p>
+              Pick a department to see what’s on the shelf, from fresh greens to
+              the staples you keep in the cupboard.
+            </p>
+            <a class="market-button" href="#departments"
+              >Explore departments
+              <span><i class="ri-arrow-down-line" aria-hidden="true"></i></span
+            ></a>
+          </div>
+          <img
+            src="../assets/images/vegetable-box.png"
+            alt=""
+            width="362"
+            height="362"
+            fetchpriority="high"
+          />
+        </section>
+      </div>
+
+      <section
+        class="market-container market-section"
+        id="departments"
+        aria-labelledby="browse-title"
+      >
+        <div class="market-heading">
+          <h2 id="browse-title">Browse departments</h2>
+          <a href="shop.html#shop"
+            >View all groceries
+            <i class="ri-arrow-right-line" aria-hidden="true"></i
+          ></a>
+        </div>
+        <div class="market-department-grid" data-market-reveal>
+          <a
+            class="market-department-card"
+            href="shop.html?category=vegetables#shop"
+            style="--category-tint: #e8f3df"
+          >
+            <div class="market-department-image">
+              <img
+                src="../assets/images/vegetable-box.png"
+                alt=""
+                width="362"
+                height="362"
+                loading="lazy"
+              />
+            </div>
+            <div class="market-department-copy">
+              <div>
+                <h3>Vegetables</h3>
+                <p>Leafy greens, tomatoes and produce boxes.</p>
+                <span data-category-total="vegetables">4 products</span>
+              </div>
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+            </div>
+          </a>
+          <a
+            class="market-department-card"
+            href="shop.html?category=fruit#shop"
+            style="--category-tint: #fff0d6"
+          >
+            <div class="market-department-image">
+              <img
+                src="../assets/images/mangoes.png"
+                alt=""
+                width="362"
+                height="362"
+                loading="lazy"
+              />
+            </div>
+            <div class="market-department-copy">
+              <div>
+                <h3>Fruit</h3>
+                <p>Mangoes, pineapple and berries.</p>
+                <span data-category-total="fruit">3 products</span>
+              </div>
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+            </div>
+          </a>
+          <a
+            class="market-department-card"
+            href="shop.html?category=dairy#shop"
+            style="--category-tint: #eee9fa"
+          >
+            <div class="market-department-image">
+              <img
+                src="../assets/images/milk-eggs.png"
+                alt=""
+                width="362"
+                height="362"
+                loading="lazy"
+              />
+            </div>
+            <div class="market-department-copy">
+              <div>
+                <h3>Dairy &amp; eggs</h3>
+                <p>Milk and eggs for the fridge.</p>
+                <span data-category-total="dairy">1 product</span>
+              </div>
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+            </div>
+          </a>
+          <a
+            class="market-department-card"
+            href="shop.html?category=bakery#shop"
+            style="--category-tint: #faecdc"
+          >
+            <div class="market-department-image">
+              <img
+                src="../assets/images/bakery-basket.png"
+                alt=""
+                width="362"
+                height="362"
+                loading="lazy"
+              />
+            </div>
+            <div class="market-department-copy">
+              <div>
+                <h3>Bakery</h3>
+                <p>Crusty bread and flaky pastries.</p>
+                <span data-category-total="bakery">1 product</span>
+              </div>
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+            </div>
+          </a>
+          <a
+            class="market-department-card"
+            href="shop.html?category=fish#shop"
+            style="--category-tint: #f6e5e2"
+          >
+            <div class="market-department-image">
+              <img
+                src="../assets/images/salmon.png"
+                alt=""
+                width="362"
+                height="362"
+                loading="lazy"
+              />
+            </div>
+            <div class="market-department-copy">
+              <div>
+                <h3>Meat &amp; fish</h3>
+                <p>Salmon fillets for tonight’s dinner.</p>
+                <span data-category-total="fish">1 product</span>
+              </div>
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+            </div>
+          </a>
+          <a
+            class="market-department-card"
+            href="shop.html?category=drinks#shop"
+            style="--category-tint: #e4f1f7"
+          >
+            <div class="market-department-image">
+              <img
+                src="../assets/images/orange-juice.png"
+                alt=""
+                width="362"
+                height="362"
+                loading="lazy"
+              />
+            </div>
+            <div class="market-department-copy">
+              <div>
+                <h3>Drinks</h3>
+                <p>Orange juice to pour with breakfast.</p>
+                <span data-category-total="drinks">1 product</span>
+              </div>
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+            </div>
+          </a>
+          <a
+            class="market-department-card"
+            href="shop.html?category=pantry#shop"
+            style="--category-tint: #fff3d5"
+          >
+            <div class="market-department-image">
+              <img
+                src="../assets/images/sunflower-oil.png"
+                alt=""
+                width="362"
+                height="362"
+                loading="lazy"
+              />
+            </div>
+            <div class="market-department-copy">
+              <div>
+                <h3>Pantry</h3>
+                <p>Cooking staples to keep on hand.</p>
+                <span data-category-total="pantry">1 product</span>
+              </div>
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+            </div>
+          </a>
+          <a
+            class="market-department-card market-department-offer"
+            href="shop.html?category=deals#shop"
+          >
+            <div class="market-department-image">
+              <img
+                src="../assets/images/strawberries.png"
+                alt=""
+                width="362"
+                height="362"
+                loading="lazy"
+              />
+            </div>
+            <div class="market-department-copy">
+              <div>
+                <h3>On sale</h3>
+                <p>Browse discounts across departments.</p>
+                <span data-category-total="deals">5 products</span>
+              </div>
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section
+        class="market-container market-section market-category-meals"
+        aria-labelledby="category-meals-title"
+      >
+        <a
+          class="market-meal-link"
+          href="index.html#meal-ideas"
+          aria-labelledby="category-meals-title category-meals-action"
+          aria-describedby="category-meals-copy"
+        >
+          <div class="market-meal-link-photo" aria-hidden="true">
+            <img
+              src="../assets/images/salmon.png"
+              alt=""
+              width="362"
+              height="362"
+              loading="lazy"
+            />
+            <img
+              src="../assets/images/spinach.png"
+              alt=""
+              width="362"
+              height="362"
+              loading="lazy"
+            />
+          </div>
+          <div class="market-meal-link-copy">
+            <h2 id="category-meals-title">Start with dinner.</h2>
+            <p id="category-meals-copy">
+              Pick a meal and add its ingredients to your cart together.
+            </p>
+          </div>
+          <span class="market-meal-link-action" id="category-meals-action"
+            >Browse meal ideas
+            <i class="ri-arrow-right-line" aria-hidden="true"></i
+          ></span>
+        </a>
+      </section>
+    </main>
+    <!-- include footer.html"-->
+    <!-- include market-dialogs.html"-->
+    <template id="market-catalogue-data">
+      <!-- include market-catalogue.html"-->
+    </template>
+  </body>
+</html>

@@ -1,0 +1,286 @@
+<!-- include head.html"-->
+<title>AI Customer Support Agent | Mentron</title>
+<meta name="description" content="Meet Mentron’s AI support agent: answer customer questions across channels, resolve routine requests, and give your service team room to focus." />
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sheet" id="home">
+<!-- include header.html"-->
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="hero-eyebrow"><span aria-hidden="true"></span> AI support, on every shift</p>
+      <h1 id="hero-title">Your smartest support agent,<br><em>available 24/7.</em></h1>
+      <p>Give customers an answer about their order, plan or next purchase, even when your team is offline.</p>
+      <div class="hero-actions">
+        <button type="button" class="gradient-btn" data-entry="Free trial">Try free for 14 days <i class="ri-arrow-right-up-line" aria-hidden="true"></i></button>
+        <a href="#chatMessage">Try the demo <i class="ri-arrow-down-line" aria-hidden="true"></i></a>
+      </div>
+      <div class="hero-assurance" aria-label="Support platform highlights">
+        <span><i class="ri-time-line" aria-hidden="true"></i> Always on</span>
+        <span><i class="ri-global-line" aria-hidden="true"></i> 45+ languages</span>
+        <span><i class="ri-user-voice-line" aria-hidden="true"></i> Human handoff</span>
+      </div>
+    </div>
+    <div class="workspace" id="platform">
+      <aside class="rail" aria-label="Preview shortcuts"><span class="orb" aria-hidden="true"></span><button id="newChat" aria-label="Start a new conversation"><i class="ri-add-line" aria-hidden="true"></i></button><a href="#chatMessage" aria-label="Write a message"><i class="ri-chat-3-line" aria-hidden="true"></i></a><a href="#service" aria-label="Explore services"><i class="ri-book-open-line" aria-hidden="true"></i></a><a href="#pricing" aria-label="See plans"><i class="ri-apps-line" aria-hidden="true"></i></a><img src="../assets/images/avatar-1.png" alt="Demo profile"></aside>
+      <div class="desk">
+        <div class="welcome"><span class="orb" aria-hidden="true"></span><h2>Hi there, <em>Jamie</em></h2><p>How can I help you today?</p></div>
+        <div class="prompts"><button data-chat-prompt="Where is my latest order?"><i class="ri-box-3-line" aria-hidden="true"></i><b>Track an order</b><small>Check the latest delivery update.</small></button>
+<button data-chat-prompt="Can I change my subscription?"><i class="ri-refresh-line" aria-hidden="true"></i><b>Manage a plan</b><small>Explore your subscription options.</small></button>
+<button data-chat-prompt="Help me choose a product."><i class="ri-chat-smile-3-line" aria-hidden="true"></i><b>Ask the assistant</b><small>Get help choosing a product.</small></button></div>
+        <div id="chatThread" role="log" aria-label="Demo conversation" aria-live="polite"></div>
+        <form id="chatForm"><input id="chatMessage" autocomplete="off" maxlength="600" required aria-label="Message the demo agent" placeholder="Ask anything"><div><small><i class="ri-sparkling-line" aria-hidden="true"></i> Demo assistant</small><button aria-label="Send message"><i class="ri-arrow-up-line" aria-hidden="true"></i></button></div></form>
+      </div>
+    </div>
+  </section>
+  <section class="section benefits" id="about" aria-labelledby="benefits-title">
+    <header class="benefits-heading">
+      <div><p class="overline section-kicker">BUILT FOR BETTER SUPPORT</p><h2 class="section-title" id="benefits-title">Quick answers.<br><span>Human when it matters.</span></h2></div>
+      <p>Give customers useful help in the moment, and give your team the context to step in whenever a conversation needs care.</p>
+    </header>
+    <div class="benefit-grid" id="service">
+      <article class="benefit-card benefit-card--primary">
+        <div class="benefit-copy"><span class="benefit-index">01 <i class="ri-sparkling-2-line" aria-hidden="true"></i> ALWAYS READY</span><h3>Answers from the knowledge you trust.</h3><p>Ground every reply in your help center, product details and policies, so customers get a clear next step at any hour.</p><a href="#how-it-works">See how it works <i class="ri-arrow-right-line" aria-hidden="true"></i></a></div>
+        <div class="benefit-demo" aria-label="Example of an AI support conversation">
+          <div class="benefit-demo__top"><span><i class="ri-sparkling-fill" aria-hidden="true"></i> Support assistant</span><span class="benefit-live"><i></i> Online</span></div>
+          <div class="benefit-question"><small>CUSTOMER</small><p>Can I change the delivery address?</p></div>
+          <div class="benefit-answer"><span class="orb" aria-hidden="true"></span><div><small>ANSWER · SHIPPING GUIDE</small><p>Yes. You can update it before your order ships. Open <b>Orders</b> and choose <b>Edit delivery details</b>.</p></div></div>
+          <div class="benefit-source"><i class="ri-book-open-line" aria-hidden="true"></i> Source linked <span>Shipping policy · 2.1</span></div>
+        </div>
+      </article>
+      <div class="benefit-stack">
+        <article class="benefit-card benefit-card--language">
+          <div class="benefit-card__heading"><span class="benefit-icon"><i class="ri-translate-2" aria-hidden="true"></i></span><span class="benefit-index">02 / GLOBAL</span></div>
+          <h3>Meet customers in their language.</h3><p>Keep the conversation natural across the languages your customers use.</p>
+          <div class="language-list" aria-label="Supported conversation languages"><span><b>EN</b> English <i class="ri-check-line" aria-hidden="true"></i></span><span><b>ES</b> Español <i class="ri-check-line" aria-hidden="true"></i></span><span><b>FR</b> Français <i class="ri-check-line" aria-hidden="true"></i></span></div>
+        </article>
+        <article class="benefit-card benefit-card--handoff">
+          <div class="benefit-card__heading"><span class="benefit-icon"><i class="ri-user-voice-line" aria-hidden="true"></i></span><span class="benefit-index">03 / TEAMWORK</span></div>
+          <h3>A thoughtful handoff to your team.</h3><p>When a person should take over, pass along the conversation and what the assistant already learned.</p>
+          <div class="handoff-note"><span class="handoff-avatar">JL</span><span><b>Jamie is joining</b><small>Order context included</small></span><i class="ri-arrow-right-up-line" aria-hidden="true"></i></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section setup" id="how-it-works" aria-labelledby="setup-title">
+    <header class="setup-heading split">
+      <div>
+        <p class="overline section-kicker">A simple path to better support</p>
+        <h2 class="section-title" id="setup-title">From first answer<br><span>to a smarter inbox.</span></h2>
+      </div>
+      <p>Bring the knowledge you already trust, shape the moments that need a human, then launch with your team in control.</p>
+    </header>
+    <ol class="setup-track">
+      <li class="setup-step">
+        <div class="setup-step__top"><span class="setup-node"><i class="ri-book-open-line" aria-hidden="true"></i></span><span class="setup-step__number">01 / KNOWLEDGE</span></div>
+        <h3>Start with what you know.</h3>
+        <p>Connect your help center and select trusted articles, policies and product guides as the agent’s source.</p>
+        <div class="setup-mini setup-mini--sources" aria-label="Example connected knowledge sources">
+          <span><i class="ri-file-text-line" aria-hidden="true"></i> Help articles <b>24</b></span>
+          <span><i class="ri-shield-check-line" aria-hidden="true"></i> Policies <b>08</b></span>
+          <span class="setup-mini__status"><i aria-hidden="true"></i> Sources ready</span>
+        </div>
+      </li>
+      <li class="setup-step">
+        <div class="setup-step__top"><span class="setup-node"><i class="ri-chat-3-line" aria-hidden="true"></i></span><span class="setup-step__number">02 / PREVIEW</span></div>
+        <h3>Practice before going live.</h3>
+        <p>Try real customer questions, review the cited answer and set a clear handoff for anything nuanced.</p>
+        <div class="setup-mini setup-mini--preview">
+          <span class="setup-mini__question"><i class="ri-user-3-line" aria-hidden="true"></i> “Can I change my delivery?”</span>
+          <span class="setup-mini__answer"><i class="ri-sparkling-2-line" aria-hidden="true"></i> Answer found in Shipping policy <b>↗</b></span>
+        </div>
+      </li>
+      <li class="setup-step">
+        <div class="setup-step__top"><span class="setup-node"><i class="ri-customer-service-2-line" aria-hidden="true"></i></span><span class="setup-step__number">03 / LAUNCH</span></div>
+        <h3>Let your team take over.</h3>
+        <p>Launch in your support inbox with the conversation context attached whenever a person needs to step in.</p>
+        <div class="setup-mini setup-mini--handoff">
+          <span class="setup-mini__avatar">JL</span>
+          <span><b>Jamie joined the conversation</b><small>Question, answer and order context included</small></span>
+          <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+        </div>
+      </li>
+    </ol>
+    <div class="setup-footer"><span><i class="ri-lock-line" aria-hidden="true"></i> Your team stays in control at every step.</span><a class="setup-preview" href="#chatMessage">Try a sample conversation <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+  </section>
+  <section class="section trust-strip-section" id="trusted" aria-labelledby="trusted-title">
+    <div class="trust-strip mb-5">
+      <div class="trust-strip__intro">
+      <p class="overline section-kicker">TRUSTED BY SUPPORT TEAMS</p>
+      <h2 class="section-title" id="trusted-title">Made for teams<br><span>who take care of people.</span></h2>
+    </div>
+    <div class="trust-strip__proof" aria-label="Illustrative customer support teams">
+      <div class="trust-strip__meta"><span class="trust-strip__avatars" aria-hidden="true"><img src="../assets/images/avatar-1.png" alt=""><img src="../assets/images/avatar-2.png" alt=""><img src="../assets/images/avatar-3.png" alt=""></span><span><b>Support, together</b><small>For teams serving customers every day</small></span><i class="ri-arrow-right-up-line" aria-hidden="true"></i></div>
+          <p>Keep every answer thoughtful, every handoff clear and every customer moving forward.</p>
+    </div>
+    </div>
+     <div>
+       <div class="trust-marquee" aria-label="Example teams">
+        <div class="trust-marquee__track">
+          <span class="trust-logo"><i class="ri-shining-2-line" aria-hidden="true"></i> Northgate</span><span class="trust-logo"><i class="ri-circle-line" aria-hidden="true"></i> Halden</span><span class="trust-logo"><i class="ri-sound-module-line" aria-hidden="true"></i> Quillo</span><span class="trust-logo"><i class="ri-leaf-line" aria-hidden="true"></i> Brightwork</span><span class="trust-logo"><i class="ri-compass-3-line" aria-hidden="true"></i> Tallow</span>
+          <span class="trust-logo" aria-hidden="true"><i class="ri-shining-2-line"></i> Northgate</span><span class="trust-logo" aria-hidden="true"><i class="ri-circle-line"></i> Halden</span><span class="trust-logo" aria-hidden="true"><i class="ri-sound-module-line"></i> Quillo</span><span class="trust-logo" aria-hidden="true"><i class="ri-leaf-line"></i> Brightwork</span><span class="trust-logo" aria-hidden="true"><i class="ri-compass-3-line"></i> Tallow</span>
+        </div>
+      </div>
+      <p class="trust-strip__note"><i class="ri-information-line" aria-hidden="true"></i> Example brand names for this demo.</p>
+     </div>
+  </section>
+  <section class="section channels" id="channels" aria-labelledby="channels-title">
+    <header class="channels-heading split">
+      <div><p class="overline section-kicker">ONE CONNECTED EXPERIENCE</p><h2 class="section-title" id="channels-title">One agent.<br><span>Every channel.</span></h2></div>
+      <p>The same knowledge, policies and voice follow every conversation—wherever customers choose to reach you.</p>
+    </header>
+    <div class="channel-tabs" role="tablist" aria-label="Choose a customer support channel">
+      <button type="button" role="tab" id="channel-tab-chat" aria-controls="channel-panel" aria-selected="true" class="is-active" data-channel="chat" data-label="WEBSITE CHAT" data-title="Chat on your site and app" data-question="Can I swap my order for a size L?" data-answer="Yes — size L is available. I updated order #50391 and sent the return label to your inbox." data-proof="Resolved in 28 seconds"><i class="ri-chat-3-line" aria-hidden="true"></i> Chat</button>
+      <button type="button" role="tab" id="channel-tab-email" aria-controls="channel-panel" aria-selected="false" data-channel="email" data-label="EMAIL SUPPORT" data-title="Email that moves things forward" data-question="Could you update the delivery address?" data-answer="Done. The new address is on your order, and your delivery window is unchanged." data-proof="Updated without a follow-up"><i class="ri-mail-line" aria-hidden="true"></i> Email</button>
+      <button type="button" role="tab" id="channel-tab-voice" aria-controls="channel-panel" aria-selected="false" data-channel="voice" data-label="VOICE ASSISTANT" data-title="A helpful voice, day or night" data-question="I need help with my last payment." data-answer="I found your latest invoice. I can explain the charge or connect you with billing." data-proof="Context ready for the team"><i class="ri-phone-line" aria-hidden="true"></i> Voice</button>
+      <button type="button" role="tab" id="channel-tab-whatsapp" aria-controls="channel-panel" aria-selected="false" data-channel="whatsapp" data-label="MESSAGING" data-title="Quick help in the conversation" data-question="Is my replacement on its way?" data-answer="Your replacement has shipped. Here is the live tracking link and expected arrival." data-proof="Tracking shared instantly"><i class="ri-message-3-line" aria-hidden="true"></i> Messaging</button>
+    </div>
+    <div class="channel-panel" id="channel-panel" role="tabpanel" aria-labelledby="channel-tab-chat" aria-live="polite">
+      <div class="channel-copy">
+        <span class="channel-label"><i aria-hidden="true"></i><span data-channel-label>WEBSITE CHAT</span></span>
+        <h3 data-channel-title>Chat on your site and app</h3>
+        <ul class="channel-benefits">
+          <li><i class="ri-check-line" aria-hidden="true"></i> Answers in seconds, day or night</li>
+          <li><i class="ri-check-line" aria-hidden="true"></i> Shares order links and useful actions</li>
+          <li><i class="ri-check-line" aria-hidden="true"></i> Hands over without starting again</li>
+        </ul>
+        <a class="channel-link" href="#pricing">Explore the platform <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+      </div>
+      <div class="channel-visual" aria-label="Example customer support conversation">
+        <div class="channel-visual__glow" aria-hidden="true"></div>
+        <div class="channel-float channel-float--context"><i class="ri-file-list-3-line" aria-hidden="true"></i><span><b>Order #50391</b><small>Customer context connected</small></span><i class="ri-check-line" aria-hidden="true"></i></div>
+        <article class="channel-chat-card">
+          <header><span class="channel-avatar"><i class="ri-sparkling-2-line" aria-hidden="true"></i></span><span><b>Mentron Assist</b><small><i aria-hidden="true"></i> Available now</small></span><i class="ri-more-2-fill channel-more" aria-hidden="true"></i></header>
+          <div class="channel-chat-body"><small class="channel-chat-date">TODAY · 10:42 AM</small><p class="channel-question" data-channel-question>Can I swap my order for a size L?</p><div class="channel-answer"><span class="channel-avatar channel-avatar--small"><i class="ri-sparkling-2-line" aria-hidden="true"></i></span><p data-channel-answer>Yes — size L is available. I updated order #50391 and sent the return label to your inbox.</p></div><span class="channel-resolution"><i class="ri-check-line" aria-hidden="true"></i><span data-channel-proof>Resolved in 28 seconds</span></span></div>
+          <div class="channel-chat-compose"><span>Reply to customer…</span><i class="ri-arrow-up-line" aria-hidden="true"></i></div>
+        </article>
+        <div class="channel-float channel-float--handoff"><span class="handoff-avatar">JL</span><span><b>Human handoff ready</b><small>Full conversation included</small></span></div>
+      </div>
+    </div>
+  </section>
+  <section class="section metrics-band" aria-labelledby="metrics-title">
+    <div class="metrics-inner">
+      <p class="overline section-kicker">SUPPORT, WITH RECEIPTS</p>
+      <h2 class="section-title" id="metrics-title">Support that<br><span>keeps its promises.</span></h2>
+      <div class="metrics-grid">
+        <article class="metric-item"><div class="metric-value">68<span>%</span></div><p>of conversations resolved end to end</p></article>
+        <article class="metric-item"><div class="metric-value">6<span class="metric-unit">s</span></div><p>median first reply</p></article>
+        <article class="metric-item"><div class="metric-value">45</div><p>languages, spoken and written</p></article>
+        <article class="metric-item"><div class="metric-value">4.7<span class="metric-fraction">/ 5</span></div><p>customer satisfaction (CSAT)</p></article>
+      </div>
+      <p class="metrics-note">Illustrative support metrics, January–September 2026.</p>
+    </div>
+  </section>
+  <section class="section walkthrough" id="workflow" aria-labelledby="flow-title">
+    <div class="flow-intro">
+      <p class="overline section-kicker">Inside the workflow</p>
+      <h2 class="section-title" id="flow-title">Follow a question<br><span>through support.</span></h2>
+      <p>See how a delivery question moves from your knowledge library to a reply, and when a teammate takes over.</p>
+      <div class="flow-steps" role="group" aria-label="Choose a workflow step">
+        <button type="button" data-step="0" aria-controls="scene-0" aria-pressed="true"><i class="ri-book-open-line" aria-hidden="true"></i>Find the source<span aria-hidden="true">↗</span></button>
+        <button type="button" data-step="1" aria-controls="scene-1" aria-pressed="false"><i class="ri-chat-smile-3-line" aria-hidden="true"></i>Draft the reply<span aria-hidden="true">↗</span></button>
+        <button type="button" data-step="2" aria-controls="scene-2" aria-pressed="false"><i class="ri-customer-service-2-line" aria-hidden="true"></i>Hand off with context<span aria-hidden="true">↗</span></button>
+      </div>
+    </div>
+    <div class="flow-stage" aria-live="polite">
+      <article id="scene-0" class="flow-scene">
+        <div class="scene-bar"><span>Knowledge library</span><span>Order #1042</span></div>
+        <i class="scene-icon ri-book-open-line" aria-hidden="true"></i>
+        <p class="overline">Delivery handbook</p>
+        <h3>Where is my order?</h3><p>Match the question to a delivery policy and the latest order event.</p>
+        <div class="source-tags"><span>Shipping policy · § 2.1</span><span>Carrier update · 09:18</span></div>
+      </article>
+      <article id="scene-1" class="flow-scene" hidden>
+        <div class="scene-bar"><span>Agent response</span><span>Order #1042</span></div>
+        <i class="scene-icon ri-chat-smile-3-line" aria-hidden="true"></i>
+        <p class="overline">Reply preview</p>
+        <h3>Your package is on its way.</h3><p>The latest carrier scan puts your delivery between 10 am and 2 pm tomorrow.</p>
+        <div class="source-tags"><span>Source attached</span><span>English · Web chat</span></div>
+      </article>
+      <article id="scene-2" class="flow-scene" hidden>
+        <div class="scene-bar"><span>Team inbox</span><span>Order #1042</span></div>
+        <i class="scene-icon ri-customer-service-2-line" aria-hidden="true"></i>
+        <p class="overline">Assigned to delivery support</p>
+        <h3>The address needs a correction.</h3><p>The agent passes the order, carrier scan and conversation to a teammate who can review the change.</p>
+        <div class="source-tags"><span>Order #1042</span><span>Conversation attached</span></div>
+      </article>
+    </div>
+  </section>
+  <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+    <header class="pricing-heading">
+      <p class="overline section-kicker">Straightforward plans</p>
+      <h2 class="section-title" id="pricing-title">Support that scales<br><span>with your team.</span></h2>
+      <p>Start with the essentials, then add capacity as more conversations come your way.</p>
+    </header>
+    <div class="billing-wrap">
+      <div class="billing" role="group" aria-label="Choose billing period"><button class="is-active" data-billing="monthly" aria-pressed="true">Monthly</button><button data-billing="yearly" aria-pressed="false">Yearly</button></div>
+      <span class="billing-save" id="billingSave"><i class="ri-price-tag-3-line" aria-hidden="true"></i> Save 20% yearly</span>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <div class="plan-top"><span class="plan-icon"><i class="ri-flashlight-line" aria-hidden="true"></i></span><span class="plan-tag">A good place to begin</span></div>
+        <h3>Starter</h3><p class="plan-description">Try a helpful AI agent with your existing support content.</p>
+        <div class="as-price"><strong>$0</strong><span>/ month</span></div><p class="plan-billing-note">Free to explore</p>
+        <ul aria-label="Starter plan features"><li><i class="ri-check-line" aria-hidden="true"></i>1 AI agent</li><li><i class="ri-check-line" aria-hidden="true"></i>100 conversations / month</li><li><i class="ri-check-line" aria-hidden="true"></i>Help center training</li><li><i class="ri-check-line" aria-hidden="true"></i>Email support</li><li><i class="ri-check-line" aria-hidden="true"></i>1 integration</li></ul>
+        <button class="quiet-btn" type="button" data-entry="Starter Plan">Start for free <i class="ri-arrow-right-line" aria-hidden="true"></i></button>
+      </article>
+      <article class="plan featured">
+        <span class="plan-ribbon"><i class="ri-sparkling-fill" aria-hidden="true"></i> Most popular</span>
+        <div class="plan-top"><span class="plan-icon"><i class="ri-rocket-line" aria-hidden="true"></i></span><span class="plan-tag">For growing teams</span></div>
+        <h3>Growth</h3><p class="plan-description">More room for conversations, teammates and connected tools.</p>
+        <div class="as-price"><strong data-monthly="$49" data-yearly="$39">$49</strong><span id="period">/ month</span></div><p class="plan-billing-note" id="planBillingNote">Billed monthly · cancel anytime</p>
+        <ul aria-label="Growth plan features"><li><i class="ri-check-line" aria-hidden="true"></i>3 AI agents</li><li><i class="ri-check-line" aria-hidden="true"></i>2,000 conversations / month</li><li><i class="ri-check-line" aria-hidden="true"></i>Custom knowledge sources</li><li><i class="ri-check-line" aria-hidden="true"></i>Priority support</li><li><i class="ri-check-line" aria-hidden="true"></i>5 integrations</li></ul>
+        <button class="gradient-btn" type="button" data-entry="Growth Plan">Choose Growth <i class="ri-arrow-right-line" aria-hidden="true"></i></button>
+      </article>
+      <article class="plan">
+        <div class="plan-top"><span class="plan-icon"><i class="ri-sparkling-line" aria-hidden="true"></i></span><span class="plan-tag">Built around your needs</span></div>
+        <h3>Custom</h3><p class="plan-description">A tailored setup for complex workflows and larger support teams.</p>
+        <div class="as-price"><strong>Let’s talk</strong></div><p class="plan-billing-note">Flexible volume and support</p>
+        <ul aria-label="Custom plan features"><li><i class="ri-check-line" aria-hidden="true"></i>Flexible agent count</li><li><i class="ri-check-line" aria-hidden="true"></i>Custom conversation volume</li><li><i class="ri-check-line" aria-hidden="true"></i>Advanced permissions</li><li><i class="ri-check-line" aria-hidden="true"></i>Dedicated account contact</li><li><i class="ri-check-line" aria-hidden="true"></i>Custom integrations</li></ul>
+        <button class="quiet-btn" type="button" data-entry="Custom Pricing">Explore custom plans <i class="ri-arrow-right-line" aria-hidden="true"></i></button>
+      </article>
+    </div>
+    <div class="pricing-footnote"><span><i class="ri-shield-check-line" aria-hidden="true"></i> No setup fee</span><span><i class="ri-lock-2-line" aria-hidden="true"></i> Secure by design</span><span><i class="ri-chat-smile-2-line" aria-hidden="true"></i> Human support when you need it</span></div>
+  </section>
+  <section class="section stories" id="stories"><header class="stories-heading"><p class="overline section-kicker">Customer stories</p><h2 class="section-title">What our<br><span>customers are saying.</span></h2><p>Perspectives from our example support teams.</p></header>
+    <div class="swiper as-review-swiper"><div class="swiper-wrapper">
+<article class="swiper-slide review">
+  <header><span aria-label="Five stars">★★★★★</span><b>NovaCRM</b></header>
+  <blockquote>“Customers can ask us questions in their own language. Our agents pick up the conversation with all the context they need.”</blockquote>
+  <footer><img src="../assets/images/avatar-1.png" alt="" loading="lazy"><div><b>James Rodriguez</b><small>Head of Operations</small></div><em aria-hidden="true">”</em></footer>
+</article>
+<article class="swiper-slide review">
+  <header><span aria-label="Five stars">★★★★★</span><b>GlowTech</b></header>
+  <blockquote>“The everyday questions get an answer right away. That leaves our small team time for the trickier ones.”</blockquote>
+  <footer><img src="../assets/images/avatar-2.png" alt="" loading="lazy"><div><b>Sarah Liu</b><small>Customer Experience Manager</small></div><em aria-hidden="true">”</em></footer>
+</article>
+<article class="swiper-slide review">
+  <header><span aria-label="Five stars">★★★★★</span><b>Learnly</b></header>
+  <blockquote>“We gave the agent our onboarding guide. New learners can now find their next lesson even after our team signs off.”</blockquote>
+  <footer><img src="../assets/images/avatar-3.png" alt="" loading="lazy"><div><b>Priya Mehta</b><small>Co-founder</small></div><em aria-hidden="true">”</em></footer>
+</article>
+<article class="swiper-slide review">
+  <header><span aria-label="Five stars">★★★★★</span><b>Fable</b></header>
+  <blockquote>“A customer used to have to tell their story twice. Now our team gets the details alongside the handoff.”</blockquote>
+  <footer><img src="../assets/images/avatar-4.png" alt="" loading="lazy"><div><b>Sam Ellis</b><small>Support Lead</small></div><em aria-hidden="true">”</em></footer>
+</article>
+    </div></div>
+    <div class="controls"><button data-review-prev aria-label="Previous testimonial">←</button><button data-review-next aria-label="Next testimonial">→</button></div>
+  </section>
+  <section class="section help" id="questions" aria-labelledby="questions-title">
+    <div class="questions-heading"><p class="overline section-kicker">Before you start</p><h2 class="section-title" id="questions-title">Common <span>questions.</span></h2></div>
+    <div class="help-list">
+      <details open><summary>What can I try in the workspace?</summary><p>Try a sample question about a delivery, a subscription or a product. Choose the plus sign to start a fresh conversation.</p></details>
+      <details><summary>Where do the sample answers come from?</summary><p>The preview uses prepared examples. Type a question or select a prompt to see how the support conversation works.</p></details>
+      <details><summary>Can I explore the plans without creating an account?</summary><p>Yes. Switch between monthly and yearly pricing to compare plans. Each plan opens the same demo workspace.</p></details>
+    </div>
+  </section>
+</main>
+<!-- include footer.html"-->
+</div>
+<script src="../assets/libs/gsap/gsap.min.js"></script>
+<script src="../assets/libs/gsap/ScrollTrigger.min.js"></script>
+<script src="../assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="../assets/js/agently.js"></script>
+</body>
+</html>

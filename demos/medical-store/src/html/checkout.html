@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Checkout | Mentron Health</title>
+    <meta
+      name="description"
+      content="Review your Mentron Health shopping bag and preview a pickup or delivery order."
+    />
+    <!-- include mainhead.html"-->
+  </head>
+  <body id="top">
+    <a class="health-skip" href="#main">Skip to content</a>
+    <!-- include header.html"-->
+    <main id="main" class="health-container health-wishlist health-checkout">
+      <nav class="health-wishlist-trail" aria-label="Breadcrumb">
+        <a href="index.html">Home</a
+        ><i class="ri-arrow-right-s-line" aria-hidden="true"></i
+        ><span aria-current="page">Checkout</span>
+      </nav>
+      <header class="health-wishlist-heading">
+        <div>
+          <h1>Checkout</h1>
+          <p>Choose pickup or delivery and preview your order.</p>
+        </div>
+        <button
+          class="health-button"
+          type="button"
+          data-open-panel="cart"
+          aria-haspopup="dialog"
+        >
+          Edit shopping bag
+          <i class="ri-shopping-bag-3-line" aria-hidden="true"></i>
+        </button>
+      </header>
+      <form class="health-checkout-layout" id="health-checkout-form" hidden>
+        <div class="health-checkout-details">
+          <fieldset class="health-checkout-card">
+            <legend>How would you like to receive it?</legend>
+            <div class="health-checkout-options">
+              <label
+                ><input type="radio" name="method" value="delivery" checked /><i
+                  class="ri-truck-line"
+                  aria-hidden="true"
+                ></i
+                ><span>Home delivery</span></label
+              >
+              <label
+                ><input type="radio" name="method" value="pickup" /><i
+                  class="ri-store-2-line"
+                  aria-hidden="true"
+                ></i
+                ><span>Store pickup</span></label
+              >
+            </div>
+          </fieldset>
+          <fieldset class="health-checkout-card">
+            <legend>Contact details</legend>
+            <div class="health-checkout-fields">
+              <label
+                >Full name<input
+                  class="form-control"
+                  name="name"
+                  autocomplete="name"
+                  maxlength="120"
+                  required
+              /></label>
+              <label
+                >Email address<input
+                  class="form-control"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  maxlength="254"
+                  required
+              /></label>
+              <label
+                >Phone number <small>Optional</small
+                ><input
+                  class="form-control"
+                  name="phone"
+                  type="tel"
+                  autocomplete="tel"
+                  maxlength="40"
+              /></label>
+            </div>
+          </fieldset>
+          <fieldset class="health-checkout-card" data-delivery-fields>
+            <legend>Delivery address</legend>
+            <div class="health-checkout-fields">
+              <label class="health-checkout-wide"
+                >Street address<input
+                  class="form-control"
+                  name="street"
+                  autocomplete="shipping address-line1"
+                  maxlength="160"
+                  required
+              /></label>
+              <label class="health-checkout-wide"
+                >Apartment or suite <small>Optional</small
+                ><input
+                  class="form-control"
+                  name="apartment"
+                  autocomplete="shipping address-line2"
+                  maxlength="100"
+              /></label>
+              <label
+                >City<input
+                  class="form-control"
+                  name="city"
+                  autocomplete="shipping address-level2"
+                  maxlength="100"
+                  required
+              /></label>
+              <label
+                >State or region<input
+                  class="form-control"
+                  name="region"
+                  autocomplete="shipping address-level1"
+                  maxlength="100"
+                  required
+              /></label>
+              <label
+                >Postal code<input
+                  class="form-control"
+                  name="postal"
+                  autocomplete="shipping postal-code"
+                  maxlength="20"
+                  required
+              /></label>
+              <label class="health-checkout-wide"
+                >Delivery instructions <small>Optional</small
+                ><textarea
+                  class="form-control"
+                  name="instructions"
+                  rows="2"
+                  maxlength="240"
+                ></textarea>
+              </label>
+            </div>
+          </fieldset>
+        </div>
+        <section
+          class="health-checkout-card health-checkout-summary"
+          aria-labelledby="health-checkout-summary-title"
+        >
+          <h2 id="health-checkout-summary-title">Order summary</h2>
+          <div data-checkout-items></div>
+          <dl>
+            <div>
+              <dt>Fulfilment</dt>
+              <dd data-checkout-method>Home delivery</dd>
+            </div>
+            <div>
+              <dt>Subtotal</dt>
+              <dd data-checkout-subtotal>$0.00</dd>
+            </div>
+          </dl>
+          <p class="health-checkout-note">
+            <i class="ri-information-line" aria-hidden="true"></i> Use sample
+            details. This demo keeps your contact and address fields on this
+            page.
+          </p>
+          <button type="submit" class="health-button">
+            Preview order <i class="ri-arrow-right-line" aria-hidden="true"></i>
+          </button>
+          <p
+            class="health-checkout-result"
+            role="status"
+            data-checkout-result
+          ></p>
+        </section>
+      </form>
+      <section
+        class="health-wishlist-empty health-checkout-empty"
+        aria-labelledby="health-checkout-empty-title"
+        data-checkout-empty
+      >
+        <i class="ri-shopping-bag-3-line" aria-hidden="true"></i>
+        <h2 id="health-checkout-empty-title">Your shopping bag is empty</h2>
+        <p>Add a product to preview checkout.</p>
+        <a class="health-button" href="index.html#products"
+          >Browse products <i class="ri-arrow-right-line" aria-hidden="true"></i
+        ></a>
+      </section>
+    </main>
+    <!-- include footer.html"-->
+    <template id="health-checkout-catalogue">
+      <!-- include products.html"-->
+    </template>
+  </body>
+</html>

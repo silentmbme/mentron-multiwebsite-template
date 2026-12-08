@@ -1,0 +1,269 @@
+@use "../variables";
+/* ######## NAVIGATION ######## */
+.tab-content .tab-pane {
+  outline: none;
+}
+.nav-link {
+  color: #{variables.$color-dark};
+
+  &:hover,
+  &:focus,
+  &.active {
+    color: #{variables.$primary};
+  }
+}
+
+.tab-style-1 {
+  background-color: variables.$custom-white;
+  .nav-link {
+    padding: 0.75rem 2.5rem;
+    font-weight: 600;
+  }
+}
+
+.tab-style-2 {
+  .tab-style-2-link {
+    &::after {
+      z-index: 2;
+    }
+
+    &.active,
+    &:hover {
+      + .feature-card-3 {
+        background-color: #{variables.$primary};
+        color: variables.$white !important;
+        border: 1px solid transparent;
+
+        .tab-heading {
+          color: variables.$white !important;
+        }
+
+        &::before,
+        &::after {
+          visibility: visible;
+        }
+
+        p {
+          color: #{variables.$white};
+        }
+      }
+    }
+
+    &:not(.active) {
+      + .feature-card-3 {
+        border: 1px solid #{variables.$border};
+      }
+
+      &:hover {
+        + .feature-card-3 {
+          color: #{variables.$primary};
+        }
+      }
+    }
+  }
+}
+.tab-style-3 {
+  .nav .nav-item {
+    border-inline-end: 1px solid rgba(var(--primary-rgb), 0.2);
+    &:first-child {
+      .card {
+        border-radius: 0.3rem 0 0 0.3rem;
+      }
+    }
+    &:last-child {
+      border-inline-end: 0;
+      .card {
+        border-radius: 0 0.3rem 0.3rem 0;
+      }
+    }
+  }
+  .tab-style-3-link {
+    &::after {
+      z-index: 2;
+    }
+
+    &.active,
+    &:hover {
+      + .feature-card-3 {
+        background-color: variables.$primary;
+        color: variables.$white !important;
+        border-radius: 0.3rem;
+        border: 1px solid transparent;
+
+        &::before,
+        &::after {
+          visibility: visible;
+        }
+
+        .icon {
+          background: variables.$primary-gradient;
+          color: variables.$white;
+        }
+
+        .card-body {
+          color: variables.$white;
+        }
+      }
+    }
+
+    &:not(.active) {
+      + .feature-card-3 {
+        border: 1px solid transparent;
+        background-color: variables.$primary-01;
+        color: variables.$primary;
+        .card-body {
+          color: variables.$primary;
+        }
+      }
+
+      &:hover {
+        + .feature-card-3 {
+          color: variables.$white;
+          border-radius: 0.3rem;
+          border: 1px solid transparent;
+        }
+      }
+    }
+  }
+
+  .icon {
+    background-color: variables.$primary-01;
+    color: variables.$primary;
+    border-radius: 50px;
+    height: 2.3rem;
+    width: 2.3rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-inline-end: 5px;
+    line-height: 0;
+  }
+
+  .feature-card-3 {
+    .card-body {
+      padding: 0.75rem 1.3rem;
+    }
+  }
+}
+
+.tab-style-4 {
+  .tab-style-4-link {
+    &::after {
+      z-index: 2;
+    }
+
+    &.active,
+    &:hover {
+      + .feature-card-3 {
+        .tab-heading {
+          color: variables.$white !important;
+        }
+
+        &::before,
+        &::after {
+          visibility: visible;
+        }
+
+        .tab-border {
+          position: relative;
+          width: 50px;
+          max-width: 100%;
+          margin: 0 auto;
+          height: 2px;
+          background: #{variables.$primary};
+          border-radius: 1px;
+          inset-block-start: 8px;
+        }
+
+        .card-body {
+          color: #{variables.$primary};
+        }
+      }
+    }
+
+    &:not(.active) {
+      &:hover {
+        + .feature-card-3 {
+          color: #{variables.$primary};
+        }
+
+        .card-body {
+          color: #{variables.$primary};
+        }
+      }
+    }
+  }
+}
+
+.tab-style-5 {
+  border: 1px solid variables.$border;
+  box-shadow:
+    0 0 1px 0 rgba(0, 0, 0, 0.05),
+    0 6px 12px 0 rgba(0, 0, 0, 0.05);
+
+  .nav-link {
+    padding: 0.75rem 2.5rem;
+    font-weight: 600;
+  }
+
+  .nav-pills {
+    .nav-link {
+      color: #{variables.$color-dark};
+      transition: 0.2s ease-out;
+
+      &.active {
+        color: #{variables.$primary};
+        background-color: rgba(var(--primary-rgb), 0.13);
+      }
+    }
+  }
+
+  .tab-pane {
+    transition: all 0.8s ease-out;
+  }
+}
+
+.product-des {
+  @media (max-width: 1300px) {
+    .tab-style-5 {
+      border: 0;
+      box-shadow: none;
+    }
+  }
+}
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+  background-color: variables.$primary;
+  color: variables.$white;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+  color: variables.$color;
+}
+
+.navbar-toggler {
+  padding: 0.4rem;
+  font-size: 1rem;
+  line-height: 1;
+  color: variables.$custom-black;
+  border: 1px solid variables.$border;
+  border-radius: 0.5rem;
+}
+
+.navbar-toggler-icon {
+  width: 1rem;
+  height: 1rem;
+  position: relative;
+  background-image: none;
+}
+
+.navbar-toggler-icon:before {
+  content: "\f479";
+  font-family: bootstrap-icons !important;
+  position: absolute;
+  font-size: 1rem;
+  color: variables.$color;
+  inset-inline-start: 0;
+}
+/* ######## NAVIGATION END ######## */

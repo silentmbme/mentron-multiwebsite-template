@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": ["$tr-ink: #10243c;\n$tr-muted: #64748b;\n$tr-blue: #3578f6;\n$tr-blue-dark: #1454c8;\n$tr-sky: #eef6ff;\n$tr-paper: #ffffff;\n$tr-line: #dce7f3;\n$tr-mint: #dff5ed;\n$tr-display: \"Inter Local\", \"Arial Narrow\", Arial, sans-serif;\n$tr-body: \"Inter Local\", Inter, Arial, sans-serif;\n\n:root {\n  --tr-ink: #{$tr-ink};\n  --tr-muted: #{$tr-muted};\n  --tr-blue: #{$tr-blue};\n  --tr-blue-dark: #{$tr-blue-dark};\n  --tr-sky: #{$tr-sky};\n  --tr-paper: #{$tr-paper};\n  --tr-line: #{$tr-line};\n  --tr-mint: #{$tr-mint};\n  --tr-display: #{$tr-display};\n  --tr-body: #{$tr-body};\n}\n"],
+  "mappings": "AAWA;AACE,YAAA;AACA,cAAA;AACA,aAAA;AACA,kBAAA;AACA,YAAA;AACA,cAAA;AACA,aAAA;AACA,aAAA;AACA;IAAA,MAAA,KAAA;IAAA,MAAA,MAAA;IAAA,KAAA;IAAA;AACA;IAAA,MAAA,KAAA;IAAA,KAAA;IAAA,KAAA;IAAA;;",
+  "names": []
+}

@@ -1,0 +1,390 @@
+@use "../variables";
+/* ######## TYPOGRAPHY ######## */
+/* Start::font sizes */
+.tx-11 {
+  font-size: 0.6875rem; //11px
+}
+
+.tx-12 {
+  font-size: 0.7875rem; //11px
+}
+
+.tx-13 {
+  font-size: 0.8125rem; //13px
+}
+
+.tx-14 {
+  font-size: 0.875rem; //14px
+}
+
+.tx-15 {
+  font-size: 0.9375rem; //15px
+}
+
+.tx-16 {
+  font-size: 1rem; //16px
+}
+
+.tx-17 {
+  font-size: 1.15rem; //16px
+}
+
+.tx-18 {
+  font-size: 1.125rem; //18px
+}
+
+.tx-20 {
+  font-size: 1.25rem; //20px
+}
+
+.tx-22 {
+  font-size: 1.319rem !important; //22px
+}
+
+.tx-24 {
+  font-size: 1.44rem; //24px
+}
+
+.tx-26 {
+  font-size: 1.56rem; //26px
+}
+
+.tx-28 {
+  font-size: 1.68rem; //28px
+}
+
+.tx-30 {
+  font-size: 1.85rem; //28px
+}
+
+.tx-50 {
+  font-size: 3rem; //50px
+}
+
+/* End::font sizes */
+
+/* Start::text colors */
+.tx-muted {
+  color: #{variables.$muted};
+}
+
+.tx-primary-gradient1 {
+  background: #{variables.$primary-gradient1};
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+}
+
+.tx-primary {
+  color: #{variables.$primary};
+}
+
+.tx-primary-dark {
+  color: #{variables.$primary-dark};
+}
+
+.tx-primary-light2 {
+  color: #{variables.$primary-light2};
+}
+
+.tx-secondary {
+  color: variables.$secondary;
+}
+
+.tx-success {
+  color: variables.$success;
+}
+
+.tx-danger {
+  color: variables.$danger;
+}
+
+.tx-info {
+  color: variables.$info;
+}
+
+.tx-purple {
+  color: variables.$purple;
+}
+
+.tx-gray-600 {
+  color: #{variables.$gray-600};
+}
+
+.tx-gray1 {
+  color: #{variables.$gray1};
+}
+
+.tx-default {
+  color: #{variables.$color};
+}
+
+.tx-color-default {
+  color: #{variables.$color-dark};
+}
+
+.tx-pink {
+  color: variables.$pink;
+}
+
+.tx-teal {
+  color: variables.$teal;
+}
+
+.tx-warning {
+  color: variables.$warning;
+}
+
+.tx-warning-light {
+  color: #f4d714;
+}
+
+.tx-success-light {
+  color: #78f7b2;
+}
+
+/* End::text colors */
+
+.text-bg-primary {
+  background-color: #{variables.$primary} !important;
+}
+
+.text-bg-secondary {
+  background-color: variables.$secondary !important;
+}
+
+.text-bg-success {
+  background-color: variables.$success !important;
+}
+
+.text-bg-warning {
+  color: #fff !important;
+  background-color: variables.$warning !important;
+}
+
+.text-bg-info {
+  color: #fff !important;
+  background-color: variables.$info !important;
+}
+
+.tx-info-dark {
+  color: #85caff;
+}
+
+.font-variant-caps {
+  font-variant: small-caps;
+}
+
+/* Start::links */
+a {
+  text-decoration: none;
+  color: #{variables.$primary};
+
+  &:hover {
+    --bs-text-opacity: 1;
+    opacity: 1;
+    color: #{variables.$primary};
+  }
+}
+
+/* End::links */
+
+/* Start::font-weights */
+.fw-600 {
+  font-weight: 600;
+}
+
+.fw-500 {
+  font-weight: 500 !important;
+}
+
+.fw-700 {
+  font-weight: 700 !important;
+}
+
+/* End::font-weights */
+
+.content-1 {
+  font-size: 74px;
+  font-weight: 500;
+  line-height: 1.135;
+  span {
+    font-weight: 500;
+  }
+}
+
+@media (max-width: 991px) {
+  .content-1 {
+    font-size: 40px;
+  }
+}
+
+.content-2 {
+  font-size: 1.235rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+  // font-family: "Public Sans", sans-serif;
+  color: variables.$color-dark;
+  font-weight: 600;
+}
+
+.text-shadow {
+  text-shadow: 0px 5px #0b2459;
+}
+
+.tx-green-light {
+  color: white;
+  opacity: 0.7;
+}
+
+.lh-0 {
+  line-height: 0 !important;
+}
+
+.lh-005 {
+  line-height: 0.5 !important;
+}
+
+.lh-02 {
+  line-height: 1.25 !important;
+}
+
+.tx-white-08 {
+  color: rgba(variables.$white, 0.8);
+}
+
+.tx-15p {
+  font-size: 15px;
+}
+
+.tx-17p {
+  font-size: 17px;
+}
+
+.tx-25p {
+  font-size: 25px;
+}
+
+.tx-28p {
+  font-size: 28px;
+}
+
+.tx-48p {
+  font-size: 48px;
+}
+
+.letter-space {
+  letter-spacing: 2px;
+}
+
+.tx-29 {
+  font-size: 2.63rem;
+}
+
+.sub-text {
+  color: variables.$sub-text;
+}
+
+.tx-dark {
+  color: variables.$dark;
+}
+
+.fill-primary {
+  fill: variables.$primary;
+}
+.fill-primary-08 {
+  fill: variables.$primary-08;
+}
+.fill-secondary {
+  fill: variables.$secondary;
+}
+
+a.tx-secondary:hover {
+  color: variables.$secondary;
+}
+a.tx-warning:hover {
+  color: variables.$warning;
+}
+a.tx-success:hover {
+  color: variables.$success;
+}
+a.tx-danger:hover {
+  color: variables.$danger;
+}
+a.tx-info:hover {
+  color: variables.$info;
+}
+/* svg colors */
+.svg-primary {
+  svg {
+    fill: variables.$primary;
+  }
+}
+.svg-secondary {
+  svg {
+    fill: variables.$secondary;
+  }
+}
+.svg-warning {
+  svg {
+    fill: variables.$warning;
+  }
+}
+.svg-info {
+  svg {
+    fill: variables.$info;
+  }
+}
+.svg-success {
+  svg {
+    fill: variables.$success;
+  }
+}
+.svg-danger {
+  svg {
+    fill: variables.$danger;
+  }
+}
+/* svg colors */
+/* ######## TYPOGRAPHY END ######## */
+
+.text-fixed-white {
+  color: #fff !important;
+}
+
+[data-theme-mode="dark"] {
+  .text-dark {
+    color: #fff !important;
+  }
+}
+
+.border-end {
+  border-color: variables.$border !important;
+}
+
+.bg-white {
+  background-color: variables.$custom-white !important;
+}
+
+.bg-dark {
+  background-color: variables.$dark !important;
+}
+
+.text-muted {
+  color: variables.$muted !important;
+}
+
+.order-6 {
+  order: 6 !important;
+}

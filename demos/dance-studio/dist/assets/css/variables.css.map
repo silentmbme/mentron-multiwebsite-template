@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": [":root {\n  --dance-ink: #091c1b;\n  --dance-red: #bd1537;\n  --dance-hot: #ff607c;\n  --dance-paper: #fff;\n  --dance-muted: #485653;\n  --dance-display: \"Barlow Condensed\", \"Arial Narrow\", Impact, sans-serif;\n  --dance-body: \"DM Sans\", Arial, sans-serif;\n}\n"],
+  "mappings": "AAAA;AACE,eAAA;AACA,eAAA;AACA,eAAA;AACA,iBAAA;AACA,iBAAA;AACA;IAAA,kBAAA;IAAA,cAAA;IAAA,MAAA;IAAA;AACA;IAAA,SAAA;IAAA,KAAA;IAAA;;",
+  "names": []
+}

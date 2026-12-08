@@ -1,0 +1,1454 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    
+    
+    <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#07523d" />
+<link
+  rel="icon"
+  type="image/svg+xml"
+  href="../assets/images/brand/mentron-favicon.svg"
+/>
+<link
+  href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap"
+  rel="stylesheet"
+/>
+<link rel="stylesheet" href="../assets/libs/bootstrap/css/bootstrap.min.css" />
+<link rel="stylesheet" href="../assets/css/icons.css" />
+<link rel="stylesheet" href="../assets/css/styles.css" />
+<script
+  defer
+  src="../assets/libs/bootstrap/js/bootstrap.bundle.min.js"
+></script>
+<script defer src="../assets/libs/gsap/gsap.min.js"></script>
+<script defer src="../assets/libs/gsap/ScrollTrigger.min.js"></script>
+<script defer src="../assets/js/grocery.js"></script>
+
+  <title>Mentron Market | Fresh groceries and everyday essentials</title>
+    <meta name="description" content="Browse fresh produce, bakery, dairy and pantry essentials at Mentron Market." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Mentron Market | Fresh groceries and everyday essentials" />
+    <meta property="og:description" content="Browse fresh produce, bakery, dairy and pantry essentials at Mentron Market." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mentron Market" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Mentron Market | Fresh groceries and everyday essentials" />
+    <meta name="twitter:description" content="Browse fresh produce, bakery, dairy and pantry essentials at Mentron Market." />
+  </head>
+  <body id="top">
+    <a class="market-skip" href="#main">Skip to content</a>
+    <header class="market-header">
+  <div class="market-container market-header-top">
+    <a href="index.html" class="market-brand" aria-label="Mentron Market home">
+  <span class="market-brand-art" aria-hidden="true">
+    <img
+      src="../assets/images/mentron-logo.png"
+      alt=""
+      width="1847"
+      height="357"
+    />
+    <img
+      class="market-brand-mark"
+      src="../assets/images/mentron-logo.png"
+      alt=""
+      width="1847"
+      height="357"
+    />
+  </span>
+  <span class="market-brand-label" aria-hidden="true">Market</span>
+</a>
+
+    <form id="market-search" role="search" action="shop.html#shop">
+      <label for="grocery-search" class="visually-hidden"
+        >Search groceries</label
+      ><input
+        id="grocery-search"
+        name="q"
+        type="search"
+        placeholder="Search groceries"
+      /><button type="submit" aria-label="Search">
+        <i class="ri-search-line" aria-hidden="true"></i>
+      </button>
+    </form>
+    <div class="market-header-actions">
+      <a href="wishlist.html" aria-label="Wishlist"
+        ><i class="ri-heart-line" aria-hidden="true"></i>
+        <span class="market-action-label">Wishlist</span>
+        <span id="wish-count">0</span></a
+      >
+      <a href="cart.html" aria-label="Cart"
+        ><i class="ri-shopping-basket-2-line" aria-hidden="true"></i>
+        <span class="market-action-label">Cart</span>
+        <span id="cart-count">0</span></a
+      >
+    </div>
+  </div>
+  <nav class="market-nav" aria-label="Store navigation">
+    <div class="market-container">
+      <div class="market-nav-group">
+        <a href="shop.html">Shop</a><a href="categories.html">Categories</a
+        ><a href="shop.html?category=deals">Sale</a
+        ><a href="about.html">About</a>
+      </div>
+      <a class="market-nav-support" href="index.html#help"
+        ><i class="ri-customer-service-2-line" aria-hidden="true"></i>
+        <span>Help &amp; FAQs</span></a
+      >
+    </div>
+  </nav>
+</header>
+
+    <main id="main" tabindex="-1">
+      <section class="market-container" aria-labelledby="market-title">
+        <div class="market-hero">
+          <h1 id="market-title">Mentron Market</h1>
+          <img
+            class="market-courier"
+            src="../assets/images/grocery-courier.png"
+            alt="Grocery courier holding a bag of fresh produce"
+            width="1145"
+            height="1374"
+            fetchpriority="high"
+          />
+          <div class="market-hero-copy">
+            <p>
+              Fresh produce, good bread and everyday groceries, all in one
+              basket.
+            </p>
+            <a class="market-button" href="shop.html"
+              >Shop groceries
+              <span><i class="ri-arrow-right-line" aria-hidden="true"></i></span
+            ></a>
+          </div>
+          <a
+            class="market-hero-feature"
+            href="product-details.html"
+            ><img
+              src="../assets/images/vegetable-box.png"
+              alt=""
+              fetchpriority="high"
+              width="362"
+              height="362"
+            /><strong>Seasonal vegetable box</strong
+            ><span><b>$18.00</b><s>$24.00</s></span></a
+          >
+        </div>
+      </section>
+      <div class="market-container market-perks" aria-label="Ways to shop">
+        <a href="#shop" data-market-filter="vegetables"
+          ><i class="ri-leaf-line" aria-hidden="true"></i
+          ><span>Fresh produce</span
+          ><i class="ri-arrow-right-up-line" aria-hidden="true"></i></a
+        ><a href="#shop" data-market-filter="bakery"
+          ><i class="ri-bread-line" aria-hidden="true"></i
+          ><span>Bakery picks</span
+          ><i class="ri-arrow-right-up-line" aria-hidden="true"></i></a
+        ><a href="#shop" data-market-filter="deals"
+          ><i class="ri-price-tag-3-line" aria-hidden="true"></i
+          ><span>Basket savings</span
+          ><i class="ri-arrow-right-up-line" aria-hidden="true"></i></a
+        ><a href="#shop" data-market-filter="drinks"
+          ><i class="ri-cup-line" aria-hidden="true"></i><span>Drinks</span
+          ><i class="ri-arrow-right-up-line" aria-hidden="true"></i
+        ></a>
+        <a href="#help"
+          ><i class="ri-customer-service-2-line" aria-hidden="true"></i
+          ><span>Shopping help</span
+          ><i class="ri-arrow-right-up-line" aria-hidden="true"></i
+        ></a>
+      </div>
+      <section
+        id="categories"
+        class="market-container market-section"
+        aria-labelledby="categories-title"
+      >
+        <div class="market-heading">
+          <h2 id="categories-title">Shop by category</h2>
+          <a href="categories.html"
+            >Browse all categories
+            <i class="ri-arrow-right-line" aria-hidden="true"></i
+          ></a>
+        </div>
+        <div class="market-categories" data-market-reveal>
+          <a
+            href="#shop"
+            class="market-category"
+            data-market-filter="vegetables"
+            style="--category-tint: #e0ebff"
+            ><img
+              src="../assets/images/vegetable-box.png"
+              alt=""
+              loading="lazy"
+              width="362"
+              height="362"
+            /><strong>Vegetables</strong><span>4 items</span></a
+          >
+          <a
+            href="#shop"
+            class="market-category"
+            data-market-filter="fruit"
+            style="--category-tint: #dbf3ff"
+            ><img
+              src="../assets/images/mangoes.png"
+              alt=""
+              loading="lazy"
+              width="362"
+              height="362"
+            /><strong>Fruit</strong><span>3 items</span></a
+          >
+          <a
+            href="#shop"
+            class="market-category"
+            data-market-filter="dairy"
+            style="--category-tint: #eee5fd"
+            ><img
+              src="../assets/images/milk-eggs.png"
+              alt=""
+              loading="lazy"
+              width="362"
+              height="362"
+            /><strong>Dairy &amp; eggs</strong><span>1 item</span></a
+          >
+          <a
+            href="#shop"
+            class="market-category"
+            data-market-filter="bakery"
+            style="--category-tint: #ffe5e4"
+            ><img
+              src="../assets/images/bakery-basket.png"
+              alt=""
+              loading="lazy"
+              width="362"
+              height="362"
+            /><strong>Bakery</strong><span>1 item</span></a
+          >
+          <a
+            href="#shop"
+            class="market-category"
+            data-market-filter="fish"
+            style="--category-tint: #def6e9"
+            ><img
+              src="../assets/images/salmon.png"
+              alt=""
+              loading="lazy"
+              width="362"
+              height="362"
+            /><strong>Meat &amp; fish</strong><span>1 item</span></a
+          >
+          <a
+            href="#shop"
+            class="market-category"
+            data-market-filter="drinks"
+            style="--category-tint: #fff2ce"
+            ><img
+              src="../assets/images/orange-juice.png"
+              alt=""
+              loading="lazy"
+              width="362"
+              height="362"
+            /><strong>Drinks</strong><span>1 item</span></a
+          >
+        </div>
+      </section>
+      <section
+        id="shop"
+        class="market-container market-section market-shop"
+        aria-labelledby="shop-title"
+      >
+        <div class="market-heading">
+          <h2 id="shop-title" tabindex="-1">Today’s fresh picks</h2>
+          <div class="market-home-shop-links">
+            <p id="product-count" role="status">12 products</p>
+            <a href="shop.html"
+              >Explore the shop
+              <i class="ri-arrow-right-line" aria-hidden="true"></i
+            ></a>
+          </div>
+        </div>
+        <div class="market-filters" role="group" aria-label="Filter products">
+  <button type="button" data-market-filter="all" aria-pressed="true">
+    All groceries
+  </button>
+  <button type="button" data-market-filter="vegetables" aria-pressed="false">
+    Vegetables</button
+  ><button type="button" data-market-filter="fruit" aria-pressed="false">
+    Fruit</button
+  ><button type="button" data-market-filter="dairy" aria-pressed="false">
+    Dairy &amp; eggs</button
+  ><button type="button" data-market-filter="bakery" aria-pressed="false">
+    Bakery</button
+  ><button type="button" data-market-filter="fish" aria-pressed="false">
+    Meat &amp; fish</button
+  ><button type="button" data-market-filter="drinks" aria-pressed="false">
+    Drinks
+  </button>
+  <button type="button" data-market-filter="pantry" aria-pressed="false">
+    Pantry</button
+  ><button type="button" data-market-filter="deals" aria-pressed="false">
+    On sale
+  </button>
+</div>
+
+        <div class="market-products">
+  <article
+    class="market-product"
+    data-product="vegetable-box"
+    data-category="vegetables"
+    data-cents="1800"
+    data-unit="box"
+    data-sale
+  >
+    <div class="market-product-media">
+      <span class="market-sale-label">Sale</span
+      ><img
+        src="../assets/images/vegetable-box.png"
+        alt=""
+        loading="lazy"
+        width="362"
+        height="362"
+      /><button
+        class="market-wish"
+        type="button"
+        data-wish="vegetable-box"
+        aria-label="Save Seasonal vegetable box to wishlist"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="market-product-copy">
+      <h3>Seasonal vegetable box</h3>
+      <span class="market-unit">box</span>
+      <p><b>$18.00</b> <s>$24.00</s></p>
+      <button
+        type="button"
+        class="market-add"
+        data-add="vegetable-box"
+        aria-label="Add Seasonal vegetable box to cart"
+      >
+        <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+      </button>
+    </div>
+  </article>
+  <article
+    class="market-product"
+    data-product="mangoes"
+    data-category="fruit"
+    data-cents="449"
+    data-unit="2 pack"
+    data-sale
+  >
+    <div class="market-product-media">
+      <span class="market-sale-label">Sale</span
+      ><img
+        src="../assets/images/mangoes.png"
+        alt=""
+        loading="lazy"
+        width="362"
+        height="362"
+      /><button
+        class="market-wish"
+        type="button"
+        data-wish="mangoes"
+        aria-label="Save Ripe mangoes to wishlist"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="market-product-copy">
+      <h3>Ripe mangoes</h3>
+      <span class="market-unit">2 pack</span>
+      <p><b>$4.49</b> <s>$5.49</s></p>
+      <button
+        type="button"
+        class="market-add"
+        data-add="mangoes"
+        aria-label="Add Ripe mangoes to cart"
+      >
+        <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+      </button>
+    </div>
+  </article>
+  <article
+    class="market-product"
+    data-product="spinach"
+    data-category="vegetables"
+    data-cents="249"
+    data-unit="150 g"
+  >
+    <div class="market-product-media">
+      <img
+        src="../assets/images/spinach.png"
+        alt=""
+        loading="lazy"
+        width="362"
+        height="362"
+      /><button
+        class="market-wish"
+        type="button"
+        data-wish="spinach"
+        aria-label="Save Baby spinach to wishlist"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="market-product-copy">
+      <h3>Baby spinach</h3>
+      <span class="market-unit">150 g</span>
+      <p><b>$2.49</b></p>
+      <button
+        type="button"
+        class="market-add"
+        data-add="spinach"
+        aria-label="Add Baby spinach to cart"
+      >
+        <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+      </button>
+    </div>
+  </article>
+  <article
+    class="market-product"
+    data-product="pineapple"
+    data-category="fruit"
+    data-cents="399"
+    data-unit="each"
+  >
+    <div class="market-product-media">
+      <img
+        src="../assets/images/pineapple.png"
+        alt=""
+        loading="lazy"
+        width="362"
+        height="362"
+      /><button
+        class="market-wish"
+        type="button"
+        data-wish="pineapple"
+        aria-label="Save Golden pineapple to wishlist"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="market-product-copy">
+      <h3>Golden pineapple</h3>
+      <span class="market-unit">each</span>
+      <p><b>$3.99</b></p>
+      <button
+        type="button"
+        class="market-add"
+        data-add="pineapple"
+        aria-label="Add Golden pineapple to cart"
+      >
+        <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+      </button>
+    </div>
+  </article>
+  <article
+    class="market-product"
+    data-product="salmon"
+    data-category="fish"
+    data-cents="1249"
+    data-unit="2 pack"
+  >
+    <div class="market-product-media">
+      <img
+        src="../assets/images/salmon.png"
+        alt=""
+        loading="lazy"
+        width="362"
+        height="362"
+      /><button
+        class="market-wish"
+        type="button"
+        data-wish="salmon"
+        aria-label="Save Salmon fillets to wishlist"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="market-product-copy">
+      <h3>Salmon fillets</h3>
+      <span class="market-unit">2 pack</span>
+      <p><b>$12.49</b></p>
+      <button
+        type="button"
+        class="market-add"
+        data-add="salmon"
+        aria-label="Add Salmon fillets to cart"
+      >
+        <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+      </button>
+    </div>
+  </article>
+  <article
+    class="market-product"
+    data-product="sunflower-oil"
+    data-category="pantry"
+    data-cents="549"
+    data-unit="1 L"
+  >
+    <div class="market-product-media">
+      <img
+        src="../assets/images/sunflower-oil.png"
+        alt=""
+        loading="lazy"
+        width="362"
+        height="362"
+      /><button
+        class="market-wish"
+        type="button"
+        data-wish="sunflower-oil"
+        aria-label="Save Sunflower oil to wishlist"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="market-product-copy">
+      <h3>Sunflower oil</h3>
+      <span class="market-unit">1 L</span>
+      <p><b>$5.49</b></p>
+      <button
+        type="button"
+        class="market-add"
+        data-add="sunflower-oil"
+        aria-label="Add Sunflower oil to cart"
+      >
+        <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+      </button>
+    </div>
+  </article>
+  <article
+    class="market-product"
+    data-product="strawberries"
+    data-category="fruit"
+    data-cents="499"
+    data-unit="250 g"
+    data-sale
+  >
+    <div class="market-product-media">
+      <span class="market-sale-label">Sale</span
+      ><img
+        src="../assets/images/strawberries.png"
+        alt=""
+        loading="lazy"
+        width="362"
+        height="362"
+      /><button
+        class="market-wish"
+        type="button"
+        data-wish="strawberries"
+        aria-label="Save Sweet strawberries to wishlist"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="market-product-copy">
+      <h3>Sweet strawberries</h3>
+      <span class="market-unit">250 g</span>
+      <p><b>$4.99</b> <s>$5.99</s></p>
+      <button
+        type="button"
+        class="market-add"
+        data-add="strawberries"
+        aria-label="Add Sweet strawberries to cart"
+      >
+        <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+      </button>
+    </div>
+  </article>
+  <article
+    class="market-product"
+    data-product="avocados"
+    data-category="vegetables"
+    data-cents="349"
+    data-unit="2 pack"
+  >
+    <div class="market-product-media">
+      <img
+        src="../assets/images/avocados.png"
+        alt=""
+        loading="lazy"
+        width="362"
+        height="362"
+      /><button
+        class="market-wish"
+        type="button"
+        data-wish="avocados"
+        aria-label="Save Hass avocados to wishlist"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="market-product-copy">
+      <h3>Hass avocados</h3>
+      <span class="market-unit">2 pack</span>
+      <p><b>$3.49</b></p>
+      <button
+        type="button"
+        class="market-add"
+        data-add="avocados"
+        aria-label="Add Hass avocados to cart"
+      >
+        <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+      </button>
+    </div>
+  </article>
+  <article
+    class="market-product"
+    data-product="tomatoes"
+    data-category="vegetables"
+    data-cents="329"
+    data-unit="400 g"
+  >
+    <div class="market-product-media">
+      <img
+        src="../assets/images/tomatoes.png"
+        alt=""
+        loading="lazy"
+        width="362"
+        height="362"
+      /><button
+        class="market-wish"
+        type="button"
+        data-wish="tomatoes"
+        aria-label="Save Vine tomatoes to wishlist"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="market-product-copy">
+      <h3>Vine tomatoes</h3>
+      <span class="market-unit">400 g</span>
+      <p><b>$3.29</b></p>
+      <button
+        type="button"
+        class="market-add"
+        data-add="tomatoes"
+        aria-label="Add Vine tomatoes to cart"
+      >
+        <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+      </button>
+    </div>
+  </article>
+  <article
+    class="market-product"
+    data-product="milk-eggs"
+    data-category="dairy"
+    data-cents="729"
+    data-unit="bundle"
+  >
+    <div class="market-product-media">
+      <img
+        src="../assets/images/milk-eggs.png"
+        alt=""
+        loading="lazy"
+        width="362"
+        height="362"
+      /><button
+        class="market-wish"
+        type="button"
+        data-wish="milk-eggs"
+        aria-label="Save Milk &amp; eggs bundle to wishlist"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="market-product-copy">
+      <h3>Milk &amp; eggs bundle</h3>
+      <span class="market-unit">bundle</span>
+      <p><b>$7.29</b></p>
+      <button
+        type="button"
+        class="market-add"
+        data-add="milk-eggs"
+        aria-label="Add Milk &amp; eggs bundle to cart"
+      >
+        <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+      </button>
+    </div>
+  </article>
+  <article
+    class="market-product"
+    data-product="bakery-basket"
+    data-category="bakery"
+    data-cents="899"
+    data-unit="basket"
+    data-sale
+  >
+    <div class="market-product-media">
+      <span class="market-sale-label">Sale</span
+      ><img
+        src="../assets/images/bakery-basket.png"
+        alt=""
+        loading="lazy"
+        width="362"
+        height="362"
+      /><button
+        class="market-wish"
+        type="button"
+        data-wish="bakery-basket"
+        aria-label="Save Morning bakery basket to wishlist"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="market-product-copy">
+      <h3>Morning bakery basket</h3>
+      <span class="market-unit">basket</span>
+      <p><b>$8.99</b> <s>$10.99</s></p>
+      <button
+        type="button"
+        class="market-add"
+        data-add="bakery-basket"
+        aria-label="Add Morning bakery basket to cart"
+      >
+        <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+      </button>
+    </div>
+  </article>
+  <article
+    class="market-product"
+    data-product="orange-juice"
+    data-category="drinks"
+    data-cents="429"
+    data-unit="750 ml"
+    data-sale
+  >
+    <div class="market-product-media">
+      <span class="market-sale-label">Sale</span
+      ><img
+        src="../assets/images/orange-juice.png"
+        alt=""
+        loading="lazy"
+        width="362"
+        height="362"
+      /><button
+        class="market-wish"
+        type="button"
+        data-wish="orange-juice"
+        aria-label="Save Orange juice to wishlist"
+        aria-pressed="false"
+      >
+        <i class="ri-heart-line" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="market-product-copy">
+      <h3>Orange juice</h3>
+      <span class="market-unit">750 ml</span>
+      <p><b>$4.29</b> <s>$4.99</s></p>
+      <button
+        type="button"
+        class="market-add"
+        data-add="orange-juice"
+        aria-label="Add Orange juice to cart"
+      >
+        <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+      </button>
+    </div>
+  </article>
+</div>
+<div id="market-empty" class="market-empty" hidden>
+  <h3>No groceries found</h3>
+  <p>Try a different search or browse all products.</p>
+  <button class="market-add" type="button" id="reset-groceries">
+    Clear filters
+  </button>
+</div>
+
+      </section>
+      <section
+        class="market-container market-section"
+        aria-labelledby="produce-title"
+      >
+        <div class="market-produce" data-market-reveal>
+          <img
+            src="../assets/images/vegetable-box.png"
+            alt=""
+            loading="lazy"
+            width="362"
+            height="362"
+          />
+          <div>
+            <h2 id="produce-title">Fresh from<br />the produce aisle.</h2>
+            <p>
+              Fill your basket with greens, sweet fruit and whatever’s for
+              dinner.
+            </p>
+            <a
+              class="market-button"
+              href="#shop"
+              data-market-filter="vegetables"
+              >Shop vegetables
+              <span><i class="ri-arrow-right-line" aria-hidden="true"></i></span
+            ></a>
+          </div>
+          <img
+            src="../assets/images/avocados.png"
+            alt=""
+            loading="lazy"
+            width="362"
+            height="362"
+          />
+        </div>
+        <div class="market-promos" data-market-reveal>
+          <a href="#shop" data-market-filter="deals"
+            ><h3>Seasonal savings</h3>
+            <img
+              src="../assets/images/vegetable-box.png"
+              alt=""
+              loading="lazy"
+              width="362"
+              height="362" /><span
+              >Browse discounted favourites.
+              <i class="ri-arrow-right-line" aria-hidden="true"></i></span></a
+          ><a href="#shop" data-market-filter="bakery"
+            ><h3>Breakfast starts here</h3>
+            <img
+              src="../assets/images/bakery-basket.png"
+              alt=""
+              loading="lazy"
+              width="362"
+              height="362" /><span
+              >Set the table with bakery picks.
+              <i class="ri-arrow-right-line" aria-hidden="true"></i></span></a
+          ><a href="#shop" data-market-filter="fruit"
+            ><h3>Something sweet</h3>
+            <img
+              src="../assets/images/strawberries.png"
+              alt=""
+              loading="lazy"
+              width="362"
+              height="362" /><span
+              >Shop fruit for snacks and desserts.
+              <i class="ri-arrow-right-line" aria-hidden="true"></i></span
+          ></a>
+        </div>
+      </section>
+      <section
+        id="meal-ideas"
+        class="market-menu market-section"
+        aria-labelledby="meal-title"
+      >
+        <div class="market-container">
+          <div class="market-menu-head">
+            <h2 id="meal-title">What’s on the menu?</h2>
+            <p>
+              Start with a meal you want to make and add its base ingredients to
+              your cart in one step.
+            </p>
+          </div>
+          <div class="market-menu-grid" data-market-reveal>
+            <article class="market-meal">
+              <div class="market-meal-visual">
+                <img
+                  src="../assets/images/salmon.png"
+                  alt=""
+                  width="362"
+                  height="362"
+                  loading="lazy"
+                />
+                <img
+                  src="../assets/images/spinach.png"
+                  alt=""
+                  width="362"
+                  height="362"
+                  loading="lazy"
+                />
+              </div>
+              <div class="market-meal-copy">
+                <h3>Salmon &amp; greens</h3>
+                <p>
+                  Roast salmon and tomatoes together, then serve with wilted
+                  spinach.
+                </p>
+                <ul>
+                  <li>Salmon fillets</li>
+                  <li>Baby spinach</li>
+                  <li>Vine tomatoes</li>
+                </ul>
+                <div class="market-meal-actions">
+                  <span data-bundle-total></span
+                  ><button
+                    type="button"
+                    class="market-add"
+                    data-bundle="salmon spinach tomatoes"
+                    disabled
+                  >
+                    <i class="ri-add-line" aria-hidden="true"></i> Add
+                    ingredients
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="market-meal">
+              <div class="market-meal-visual">
+                <img
+                  src="../assets/images/bakery-basket.png"
+                  alt=""
+                  width="362"
+                  height="362"
+                  loading="lazy"
+                />
+                <img
+                  src="../assets/images/strawberries.png"
+                  alt=""
+                  width="362"
+                  height="362"
+                  loading="lazy"
+                />
+              </div>
+              <div class="market-meal-copy">
+                <h3>Weekend breakfast</h3>
+                <p>
+                  Warm the pastries, slice the strawberries and pour a glass of
+                  orange juice.
+                </p>
+                <ul>
+                  <li>Bakery basket</li>
+                  <li>Strawberries</li>
+                  <li>Orange juice</li>
+                </ul>
+                <div class="market-meal-actions">
+                  <span data-bundle-total></span
+                  ><button
+                    type="button"
+                    class="market-add"
+                    data-bundle="bakery-basket strawberries orange-juice"
+                    disabled
+                  >
+                    <i class="ri-add-line" aria-hidden="true"></i> Add
+                    ingredients
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="market-meal">
+              <div class="market-meal-visual">
+                <img
+                  src="../assets/images/avocados.png"
+                  alt=""
+                  width="362"
+                  height="362"
+                  loading="lazy"
+                />
+                <img
+                  src="../assets/images/mangoes.png"
+                  alt=""
+                  width="362"
+                  height="362"
+                  loading="lazy"
+                />
+              </div>
+              <div class="market-meal-copy">
+                <h3>Mango &amp; avocado salad</h3>
+                <p>
+                  Toss diced mango and avocado with spinach. Dress with what you
+                  have on hand.
+                </p>
+                <ul>
+                  <li>Mangoes</li>
+                  <li>Hass avocados</li>
+                  <li>Baby spinach</li>
+                </ul>
+                <div class="market-meal-actions">
+                  <span data-bundle-total></span
+                  ><button
+                    type="button"
+                    class="market-add"
+                    data-bundle="mangoes avocados spinach"
+                    disabled
+                  >
+                    <i class="ri-add-line" aria-hidden="true"></i> Add
+                    ingredients
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section
+        class="market-container market-section"
+        id="shopping-list"
+        aria-labelledby="list-title"
+      >
+        <div class="market-week-board">
+          <div class="market-week-banner">
+            <div>
+              <h2 id="list-title">Build your weekly basket.</h2>
+              <p>
+                Pick a few meals, top up your staples and keep favourites handy
+                for next time.
+              </p>
+              <button
+                type="button"
+                class="market-button"
+                data-market-panel="cart"
+                aria-haspopup="dialog"
+              >
+                Review cart
+                <span
+                  ><i class="ri-arrow-right-line" aria-hidden="true"></i
+                ></span>
+              </button>
+            </div>
+            <img
+              src="../assets/images/vegetable-box.png"
+              alt=""
+              width="362"
+              height="362"
+              loading="lazy"
+            />
+            <div class="market-week-tallies">
+              <span
+                ><i class="ri-shopping-basket-2-line" aria-hidden="true"></i
+                ><strong id="week-cart-count">0 items</strong> in cart</span
+              >
+              <span
+                ><i class="ri-heart-line" aria-hidden="true"></i
+                ><strong id="week-wish-count">0 saved</strong> to wishlist</span
+              >
+            </div>
+          </div>
+          <div class="market-week-actions" data-market-reveal>
+            <a href="#meal-ideas">
+              <span class="market-week-icon"
+                ><i class="ri-restaurant-line" aria-hidden="true"></i
+              ></span>
+              <span
+                ><strong>Choose a meal</strong
+                ><small
+                  >Add the ingredients for a dish in one step.</small
+                ></span
+              >
+              <i
+                class="ri-arrow-right-line market-week-arrow"
+                aria-hidden="true"
+              ></i>
+            </a>
+            <a href="#shop" data-market-filter="pantry">
+              <span class="market-week-icon"
+                ><i class="ri-shopping-basket-2-line" aria-hidden="true"></i
+              ></span>
+              <span
+                ><strong>Top up the pantry</strong
+                ><small>Check what’s running low before you shop.</small></span
+              >
+              <i
+                class="ri-arrow-right-line market-week-arrow"
+                aria-hidden="true"
+              ></i>
+            </a>
+            <button
+              type="button"
+              data-market-panel="wishlist"
+              aria-haspopup="dialog"
+            >
+              <span class="market-week-icon"
+                ><i class="ri-heart-line" aria-hidden="true"></i
+              ></span>
+              <span
+                ><strong>Shop your favourites</strong
+                ><small>Find your saved groceries in one place.</small></span
+              >
+              <i
+                class="ri-arrow-right-line market-week-arrow"
+                aria-hidden="true"
+              ></i>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section
+        id="discounts"
+        class="market-container market-section market-discounts"
+        aria-labelledby="discount-title"
+      >
+        <div class="market-discount-board">
+          <div class="market-discount-heading">
+            <div>
+              <span class="market-discount-kicker"
+                ><i class="ri-price-tag-3-line" aria-hidden="true"></i> On
+                sale</span
+              >
+              <h2 id="discount-title">Save on your weekly shop.</h2>
+            </div>
+            <a href="#shop" data-market-filter="deals"
+              >Browse all offers
+              <i class="ri-arrow-right-line" aria-hidden="true"></i
+            ></a>
+          </div>
+          <div class="market-discount-grid" data-market-reveal>
+            <article class="market-discount-card">
+              <div class="market-discount-image">
+                <span>Save $6.00</span
+                ><img
+                  src="../assets/images/vegetable-box.png"
+                  alt=""
+                  width="362"
+                  height="362"
+                  loading="lazy"
+                />
+              </div>
+              <div class="market-discount-copy">
+                <h3>Seasonal vegetable box</h3>
+                <p>
+                  <strong>$18.00</strong>
+                  <s aria-label="Previously $24.00">$24.00</s>
+                </p>
+                <button
+                  type="button"
+                  class="market-add"
+                  data-add="vegetable-box"
+                  aria-label="Add seasonal vegetable box to cart"
+                >
+                  <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+                </button>
+              </div>
+            </article>
+            <article class="market-discount-card">
+              <div class="market-discount-image">
+                <span>Save $1.00</span
+                ><img
+                  src="../assets/images/strawberries.png"
+                  alt=""
+                  width="362"
+                  height="362"
+                  loading="lazy"
+                />
+              </div>
+              <div class="market-discount-copy">
+                <h3>Sweet strawberries</h3>
+                <p>
+                  <strong>$4.99</strong>
+                  <s aria-label="Previously $5.99">$5.99</s>
+                </p>
+                <button
+                  type="button"
+                  class="market-add"
+                  data-add="strawberries"
+                  aria-label="Add sweet strawberries to cart"
+                >
+                  <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+                </button>
+              </div>
+            </article>
+            <article class="market-discount-card">
+              <div class="market-discount-image">
+                <span>Save $2.00</span
+                ><img
+                  src="../assets/images/bakery-basket.png"
+                  alt=""
+                  width="362"
+                  height="362"
+                  loading="lazy"
+                />
+              </div>
+              <div class="market-discount-copy">
+                <h3>Morning bakery basket</h3>
+                <p>
+                  <strong>$8.99</strong>
+                  <s aria-label="Previously $10.99">$10.99</s>
+                </p>
+                <button
+                  type="button"
+                  class="market-add"
+                  data-add="bakery-basket"
+                  aria-label="Add morning bakery basket to cart"
+                >
+                  <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+                </button>
+              </div>
+            </article>
+            <article class="market-discount-card">
+              <div class="market-discount-image">
+                <span>Save $1.00</span
+                ><img
+                  src="../assets/images/mangoes.png"
+                  alt=""
+                  width="362"
+                  height="362"
+                  loading="lazy"
+                />
+              </div>
+              <div class="market-discount-copy">
+                <h3>Ripe mangoes</h3>
+                <p>
+                  <strong>$4.49</strong>
+                  <s aria-label="Previously $5.49">$5.49</s>
+                </p>
+                <button
+                  type="button"
+                  class="market-add"
+                  data-add="mangoes"
+                  aria-label="Add ripe mangoes to cart"
+                >
+                  <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+                </button>
+              </div>
+            </article>
+            <article class="market-discount-card">
+              <div class="market-discount-image">
+                <span>Save $0.70</span
+                ><img
+                  src="../assets/images/orange-juice.png"
+                  alt=""
+                  width="362"
+                  height="362"
+                  loading="lazy"
+                />
+              </div>
+              <div class="market-discount-copy">
+                <h3>Orange juice</h3>
+                <p>
+                  <strong>$4.29</strong>
+                  <s aria-label="Previously $4.99">$4.99</s>
+                </p>
+                <button
+                  type="button"
+                  class="market-add"
+                  data-add="orange-juice"
+                  aria-label="Add orange juice to cart"
+                >
+                  <i class="ri-add-line" aria-hidden="true"></i> Add to cart
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section
+        id="help"
+        class="market-container market-section market-help"
+        aria-labelledby="help-title"
+      >
+        <div class="market-help-intro">
+          <span class="market-help-icon"
+            ><i class="ri-customer-service-2-line" aria-hidden="true"></i
+          ></span>
+          <h2 id="help-title">Shopping help</h2>
+          <p>Find answers and pick up where you left off.</p>
+          <div class="market-help-actions">
+            <button
+              type="button"
+              data-market-panel="cart"
+              aria-haspopup="dialog"
+            >
+              <i class="ri-shopping-basket-2-line" aria-hidden="true"></i
+              ><span
+                >Review your cart<small id="help-cart-count"
+                  >0 items</small
+                ></span
+              ><i class="ri-arrow-right-line" aria-hidden="true"></i>
+            </button>
+            <button
+              type="button"
+              data-market-panel="wishlist"
+              aria-haspopup="dialog"
+            >
+              <i class="ri-heart-line" aria-hidden="true"></i
+              ><span
+                >Open your wishlist<small id="help-wish-count"
+                  >0 saved</small
+                ></span
+              ><i class="ri-arrow-right-line" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+        <div class="market-help-questions" data-market-reveal>
+          <details name="market-help-topics" open>
+            <summary>
+              <i class="ri-heart-line" aria-hidden="true"></i
+              ><span>How do I save something for later?</span
+              ><i class="ri-add-line market-help-toggle" aria-hidden="true"></i>
+            </summary>
+            <div class="market-help-answer">
+              <p>
+                Select the heart on a product to save it. Open your wishlist to
+                add saved groceries to your cart or remove them from the list.
+                Your saved items stay in this browser when local storage is
+                available.
+              </p>
+            </div>
+          </details>
+          <details name="market-help-topics">
+            <summary>
+              <i class="ri-shopping-basket-2-line" aria-hidden="true"></i
+              ><span>How do I change quantities?</span
+              ><i class="ri-add-line market-help-toggle" aria-hidden="true"></i>
+            </summary>
+            <div class="market-help-answer">
+              <p>
+                Use the plus and minus buttons in your cart. Reducing an item’s
+                quantity to zero removes it. The subtotal updates automatically.
+              </p>
+            </div>
+          </details>
+          <details name="market-help-topics">
+            <summary>
+              <i class="ri-search-line" aria-hidden="true"></i
+              ><span>How do I find products or offers?</span
+              ><i class="ri-add-line market-help-toggle" aria-hidden="true"></i>
+            </summary>
+            <div class="market-help-answer">
+              <p>
+                Search for a grocery by name, or use the category buttons to
+                browse a department. Select
+                <a href="#shop" data-market-filter="deals">On sale</a> to see
+                discounted products.
+              </p>
+            </div>
+          </details>
+          <details name="market-help-topics">
+            <summary>
+              <i class="ri-cup-line" aria-hidden="true"></i
+              ><span>Can I add ingredients for a whole meal?</span
+              ><i class="ri-add-line market-help-toggle" aria-hidden="true"></i>
+            </summary>
+            <div class="market-help-answer">
+              <p>
+                Go to <a href="#meal-ideas">Meal Ideas</a> and select Add
+                ingredients. This adds one of each listed product. You can
+                adjust the quantities in your cart.
+              </p>
+            </div>
+          </details>
+          <details name="market-help-topics">
+            <summary>
+              <i class="ri-information-line" aria-hidden="true"></i
+              ><span>Can I place a delivery order?</span
+              ><i class="ri-add-line market-help-toggle" aria-hidden="true"></i>
+            </summary>
+            <div class="market-help-answer">
+              <p>
+                This storefront demo lets you build a basket and review its
+                subtotal. Live checkout and delivery are unavailable.
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="market-footer" id="about">
+  <div class="market-container">
+    <div class="market-footer-cta" data-market-reveal>
+      <div>
+        <h2>What’s in your basket?</h2>
+        <p>Check your cart or make a list for your next shop.</p>
+        <div class="market-footer-buttons">
+          <a class="market-button" href="cart.html"
+            >Review your cart
+            <span
+              ><i
+                class="ri-shopping-basket-2-line"
+                aria-hidden="true"
+              ></i></span
+          ></a>
+          <a href="index.html#meal-ideas"
+            >See meal ideas
+            <i class="ri-arrow-right-line" aria-hidden="true"></i
+          ></a>
+        </div>
+      </div>
+      <img
+        src="../assets/images/vegetable-box.png"
+        alt=""
+        width="362"
+        height="362"
+        loading="lazy"
+      />
+    </div>
+    <div class="market-footer-main">
+      <div class="market-footer-brand">
+        <a href="index.html" class="market-brand" aria-label="Mentron Market home">
+  <span class="market-brand-art" aria-hidden="true">
+    <img
+      src="../assets/images/mentron-logo.png"
+      alt=""
+      width="1847"
+      height="357"
+    />
+    <img
+      class="market-brand-mark"
+      src="../assets/images/mentron-logo.png"
+      alt=""
+      width="1847"
+      height="357"
+    />
+  </span>
+  <span class="market-brand-label" aria-hidden="true">Market</span>
+</a>
+
+        <p>
+          Fresh produce, pantry staples and bakery favourites for your everyday
+          shop.
+        </p>
+      </div>
+      <nav aria-label="Grocery departments">
+        <h2>Departments</h2>
+        <a href="shop.html">All groceries</a>
+        <a href="shop.html?category=vegetables">Vegetables</a>
+        <a href="shop.html?category=fruit">Fruit</a>
+        <a href="shop.html?category=dairy">Dairy &amp; eggs</a>
+        <a href="shop.html?category=bakery">Bakery</a>
+        <a href="categories.html"
+          >All categories <i class="ri-arrow-right-line" aria-hidden="true"></i
+        ></a>
+      </nav>
+      <nav aria-label="Plan your groceries">
+        <h2>Plan your shop</h2>
+        <a href="index.html#discounts">Current offers</a>
+        <a href="index.html#meal-ideas">Meal ideas</a>
+        <a href="index.html#shopping-list">Weekly grocery list</a>
+      </nav>
+      <nav aria-label="Store help">
+        <h2>Shopping help</h2>
+        <a href="about.html">About Mentron Market</a>
+        <a href="index.html#help">Shopping FAQs</a>
+        <a href="wishlist.html">Your wishlist</a>
+        <a href="cart.html">Your cart</a>
+      </nav>
+    </div>
+    <div class="market-footer-bottom">
+      <span>Mentron Market · Storefront demo</span
+      ><a href="#top"
+        >Back to top <i class="ri-arrow-up-line" aria-hidden="true"></i
+      ></a>
+    </div>
+  </div>
+</footer>
+
+    <p class="market-toast" id="market-toast" role="status"></p>
+<dialog
+  class="market-dialog"
+  id="market-dialog"
+  aria-labelledby="market-dialog-title"
+>
+  <div class="market-dialog-head">
+    <h2 id="market-dialog-title">Your cart</h2>
+    <form method="dialog">
+      <button type="submit" aria-label="Close">
+        <i class="ri-close-line" aria-hidden="true"></i>
+      </button>
+    </form>
+  </div>
+  <div id="market-dialog-items"></div>
+  <div id="market-dialog-summary"></div>
+  <p class="visually-hidden" id="market-dialog-status" role="status"></p>
+</dialog>
+
+  </body>
+</html>

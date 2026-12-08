@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": ["﻿:root {\n  --it-forest: #10234a;\n  --it-forest-deep: #09172f;\n  --it-forest-soft: #1e4c98;\n  --it-ink: #18243b;\n  --it-muted: #66758c;\n  --it-lime: #78dce8;\n  --it-lime-deep: #2864e8;\n  --it-paper: #fffefa;\n  --it-mist: #f3f6fc;\n  --it-line: #e2e8f2;\n  --it-display: \"Inter\", \"Inter Local\", sans-serif;\n  --it-body: \"Inter\", \"Inter Local\", sans-serif;\n}\n"],
+  "mappings": "AAAC;AACC,eAAA;AACA,oBAAA;AACA,oBAAA;AACA,YAAA;AACA,cAAA;AACA,aAAA;AACA,kBAAA;AACA,cAAA;AACA,aAAA;AACA,aAAA;AACA;IAAA,OAAA;IAAA,aAAA;IAAA;AACA;IAAA,OAAA;IAAA,aAAA;IAAA;;",
+  "names": []
+}

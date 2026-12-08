@@ -1,0 +1,171 @@
+@use "../variables";
+/* ######## TABS ######## */
+.spec-tabs {
+  .nav-link {
+    text-align: start;
+    padding: 10px 12px;
+    font-size: 15px;
+    align-items: center;
+    display: flex;
+    border: 1px solid variables.$border;
+    margin-block-end: 1rem;
+    font-weight: 600;
+    color: variables.$color;
+
+    span {
+      background-color: variables.$primary-01;
+      border-radius: 50px;
+      color: variables.$primary;
+      font-size: 18px;
+      width: 35px;
+      height: 35px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-inline-end: 10px;
+    }
+
+    &.active span {
+      background-color: variables.$white-2;
+      color: variables.$white;
+    }
+
+    &:hover {
+      box-shadow: variables.$shadow;
+
+      span {
+        background-color: variables.$primary;
+        color: variables.$white;
+      }
+    }
+
+    &:last-child {
+      margin-block-end: 0;
+    }
+  }
+
+  .nav-link.active:hover span {
+    background-color: variables.$white-2;
+  }
+
+  .tab-content {
+    padding: 50px;
+    border: 1px solid variables.$border;
+    border-radius: 5px;
+  }
+
+  @media (min-width: 992px) {
+    .nav-pills.nav {
+      margin-inline-end: 4rem;
+    }
+  }
+  &.spec-tabs-2 {
+    .tab-content {
+      padding: 1.65rem;
+    }
+  }
+}
+
+.custom-nav-tabs .nav-link {
+  position: relative;
+  border: transparent;
+  &.active {
+    color: variables.$primary;
+    background-color: transparent;
+  }
+  &:hover {
+    border: 0;
+  }
+}
+
+.custom-nav-tabs .nav-link.active::before {
+  transform: scaleX(1);
+}
+
+.custom-nav-tabs .nav-link::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: variables.$primary;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform ease 0.25s;
+}
+.custom-nav-tabs .nav-link.active::before {
+  transform: scaleX(1);
+}
+
+.custom-nav-tabs {
+  border-bottom: 0;
+
+  .nav-tabs .nav-item.show .nav-link,
+  .nav-tabs .nav-link.active {
+    color: variables.$color;
+    background-color: variables.$light;
+    border-color: variables.$border;
+  }
+}
+
+.tab-style-6 {
+  border-block-end: 0;
+
+  .nav-item .nav-link {
+    &:hover,
+    &:focus {
+      border: 0;
+    }
+  }
+
+  .nav-item .nav-link.active:before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 45%;
+    inset-inline-end: 0;
+    inset-block-end: 0;
+    width: 20%;
+    height: 0.175rem;
+    background-color: variables.$primary;
+    border-radius: 50px;
+  }
+  .nav-item {
+    margin-inline-end: 0.5rem;
+  }
+
+  .nav-item .nav-link.active {
+    background-color: transparent;
+    position: relative;
+    border: 0;
+    color: variables.$primary;
+  }
+
+  .nav-item .nav-link.active i {
+    background-color: variables.$primary-01;
+    color: variables.$primary;
+  }
+
+  .nav-item .nav-link i {
+    width: 1.875rem;
+    height: 1.875rem;
+    padding: 0.4rem;
+    border-radius: 50px;
+    background-color: variables.$light;
+    color: variables.$color;
+    display: inline-block;
+  }
+
+  .nav-item .nav-link i {
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0.4rem;
+    border-radius: 50px;
+    background-color: variables.$light;
+    color: variables.$color;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+/* ######## TABS END ######## */

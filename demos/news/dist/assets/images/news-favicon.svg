@@ -1,0 +1,16 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 64 64"
+  role="img"
+  aria-labelledby="title"
+>
+  <title>Mentron News</title>
+  <rect width="64" height="64" rx="16" fill="#202327" />
+  <path
+    d="M17 18h30v28H17zM23 25h18M23 32h18M23 39h11"
+    fill="none"
+    stroke="#f1f4f6"
+    stroke-linecap="round"
+    stroke-width="5"
+  />
+</svg>

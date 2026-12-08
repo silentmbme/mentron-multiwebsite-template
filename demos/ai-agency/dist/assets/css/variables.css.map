@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": [":root {\n  --ai-ink: #0c0b12;\n  --ai-ink-soft: #3e3848;\n  --ai-muted: #736d79;\n  --ai-line: #e2dce7;\n  --ai-paper: #ffffff;\n  --ai-paper-soft: #f4f4f7;\n  --ai-lilac: #f0e5fa;\n  --ai-night: #07040f;\n  --ai-night-2: #12081e;\n  --ai-night-3: #22102e;\n  --ai-white: #f8f8ff;\n  --ai-accent: #8e21e7;\n  --ai-accent-rgb: 142, 33, 231;\n  --ai-accent-2: #e51dff;\n  --ai-accent-text: #7420bf;\n  --ai-accent-gradient: linear-gradient(\n    110deg,\n    var(--ai-accent),\n    var(--ai-accent-2)\n  );\n  --ai-accent-soft: color-mix(in srgb, var(--ai-accent) 10%, white);\n  --ai-accent-light: #e8b5ff;\n  --ai-accent-border: color-mix(in srgb, var(--ai-accent) 28%, white);\n  --ai-cyan: #54e8ff;\n  --ai-heading: \"Manrope\", sans-serif;\n  --ai-body: \"Inter\", sans-serif;\n  --ai-radius: 18px;\n  --ai-radius-sm: 11px;\n  --ai-section: clamp(6.5rem, 9vw, 9.5rem);\n  --ai-shadow: 0 30px 90px rgba(8, 10, 23, 0.12);\n}\n"],
+  "mappings": "AAAA;AACE,YAAA;AACA,iBAAA;AACA,cAAA;AACA,aAAA;AACA,cAAA;AACA,mBAAA;AACA,cAAA;AACA,cAAA;AACA,gBAAA;AACA,gBAAA;AACA,cAAA;AACA,eAAA;AACA;IAAA,GAAA;IAAA,EAAA;IAAA;AACA,iBAAA;AACA,oBAAA;AACA;IAAA;;MAAA,MAAA;MAAA,IAAA,YAAA;MAAA,IAAA;AAKA,oBAAA,UAAA,GAAA,IAAA,EAAA,IAAA,aAAA,GAAA,EAAA;AACA,qBAAA;AACA,sBAAA,UAAA,GAAA,IAAA,EAAA,IAAA,aAAA,GAAA,EAAA;AACA,aAAA;AACA,gBAAA,SAAA,EAAA;AACA,aAAA,OAAA,EAAA;AACA,eAAA;AACA,kBAAA;AACA,gBAAA,MAAA,MAAA,EAAA,GAAA,EAAA;AACA,eAAA,EAAA,KAAA,KAAA,KAAA,CAAA,EAAA,EAAA,EAAA,EAAA,EAAA;;",
+  "names": []
+}

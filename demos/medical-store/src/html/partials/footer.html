@@ -1,0 +1,118 @@
+<footer class="health-footer">
+  <div class="health-container">
+    <div class="health-footer-quick" data-reveal>
+      <div class="health-footer-quick-copy">
+        <span class="health-footer-quick-icon"
+          ><i class="ri-shopping-bag-3-line" aria-hidden="true"></i
+        ></span>
+        <div>
+          <h2>Ready to restock?</h2>
+          <p>Pick up where you left off or explore the catalogue.</p>
+        </div>
+      </div>
+      <div class="health-footer-actions">
+        <button type="button" data-open-panel="saved" aria-haspopup="dialog">
+          <i class="ri-heart-line" aria-hidden="true"></i> Saved
+          <span data-saved-count>0</span>
+        </button>
+        <button type="button" data-open-panel="cart" aria-haspopup="dialog">
+          <i class="ri-shopping-bag-3-line" aria-hidden="true"></i> Bag
+          <span data-cart-count>0</span>
+        </button>
+        <a class="health-button" href="index.html#products" data-browse="all"
+          >Shop all products
+          <i class="ri-arrow-right-line" aria-hidden="true"></i
+        ></a>
+      </div>
+    </div>
+    <div class="row gy-4 gx-lg-5 health-footer-grid">
+      <div class="col-12 col-lg-4 health-footer-brand">
+        <!-- include brand.html"-->
+        <p>
+          Personal care, family essentials and first aid for the routines you
+          already have.
+        </p>
+      </div>
+      <nav class="col-6 col-lg" aria-label="Footer shop">
+        <h2>Shop</h2>
+        <a href="index.html#categories">All departments</a>
+        <a href="index.html#offers">Current offers</a>
+        <a href="index.html#kits">Care kits</a>
+      </nav>
+      <nav class="col-6 col-lg" aria-label="Footer departments">
+        <h2>Departments</h2>
+        <a href="index.html?category=skin#products" data-browse="skin"
+          >Skin care</a
+        >
+        <a href="index.html?category=family#products" data-browse="family"
+          >Family care</a
+        >
+        <a href="index.html?category=first-aid#products" data-browse="first-aid"
+          >First aid</a
+        >
+      </nav>
+      <nav class="col-12 col-lg" aria-label="Footer shopping help">
+        <h2>Shopping help</h2>
+        <a href="index.html#shopping-help">Common questions</a>
+        <a href="index.html#restock">Restock guide</a>
+      </nav>
+    </div>
+    <div class="health-footer-end">
+      <span>© Mentron Health · Storefront demo</span>
+      <a href="#top"
+        >Back to top <i class="ri-arrow-up-line" aria-hidden="true"></i
+      ></a>
+    </div>
+  </div>
+</footer>
+<dialog
+  class="health-panel"
+  aria-labelledby="health-panel-title"
+  closedby="any"
+>
+  <header class="health-panel-header">
+    <div>
+      <h2 id="health-panel-title">Shopping bag</h2>
+      <p data-panel-count hidden>0 items</p>
+    </div>
+    <form method="dialog">
+      <button type="submit" aria-label="Close">
+        <i class="ri-close-line" aria-hidden="true"></i>
+      </button>
+    </form>
+  </header>
+  <div class="health-panel-content">
+    <div data-panel-items></div>
+    <div class="health-panel-empty" data-panel-empty hidden>
+      <i class="ri-shopping-bag-3-line" aria-hidden="true"></i>
+      <h3>Your bag is empty</h3>
+      <p>Find your everyday essentials in the catalogue.</p>
+      <a
+        href="index.html#products"
+        class="health-button"
+        data-panel-shop
+        data-browse="all"
+        >Browse products <i class="ri-arrow-right-line" aria-hidden="true"></i
+      ></a>
+    </div>
+  </div>
+  <div class="health-panel-summary" data-panel-summary hidden>
+    <p class="health-panel-total">
+      <span>Subtotal</span><strong data-panel-total>$0.00</strong>
+    </p>
+    <p class="health-panel-note">Demo shopping bag</p>
+    <a href="checkout.html" class="health-button" data-panel-checkout
+      >Continue to checkout
+      <i class="ri-arrow-right-line" aria-hidden="true"></i
+    ></a>
+  </div>
+  <a
+    class="health-text-link health-panel-wishlist"
+    href="wishlist.html"
+    data-panel-wishlist
+    hidden
+    >Open wishlist <i class="ri-arrow-right-line" aria-hidden="true"></i
+  ></a>
+  <p class="visually-hidden" data-panel-status role="status"></p>
+</dialog>
+<p class="health-toast" role="status" aria-atomic="true"></p>

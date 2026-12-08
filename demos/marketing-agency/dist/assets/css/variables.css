@@ -1,0 +1,25 @@
+:root {
+  --m-bg: #f3f0ff;
+  --m-surface: #fff;
+  --m-ink: #17132d;
+  --m-muted: #6f6a82;
+  --m-line: #ddd8ef;
+  --m-primary: #6b57f5;
+  --m-primary-dark: #4933d3;
+  --m-accent: #ffbc12;
+  --m-coral: #ff745e;
+  --m-display:
+    "Unbounded",
+    system-ui,
+    sans-serif;
+  --m-heading:
+    "Manrope",
+    system-ui,
+    sans-serif;
+  --m-body:
+    "Inter",
+    system-ui,
+    sans-serif;
+  --m-shell: 1780px;
+}
+/*# sourceMappingURL=variables.css.map */

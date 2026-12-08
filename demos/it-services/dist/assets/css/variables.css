@@ -1,0 +1,21 @@
+:root {
+  --it-forest: #10234a;
+  --it-forest-deep: #09172f;
+  --it-forest-soft: #1e4c98;
+  --it-ink: #18243b;
+  --it-muted: #66758c;
+  --it-lime: #78dce8;
+  --it-lime-deep: #2864e8;
+  --it-paper: #fffefa;
+  --it-mist: #f3f6fc;
+  --it-line: #e2e8f2;
+  --it-display:
+    "Inter",
+    "Inter Local",
+    sans-serif;
+  --it-body:
+    "Inter",
+    "Inter Local",
+    sans-serif;
+}
+/*# sourceMappingURL=variables.css.map */

@@ -1,0 +1,415 @@
+:root {
+  --body-bg-rgb: 255, 255, 255;
+  --font-family-body: "DM Sans", sans-serif;
+  --font-family-heading: "Plus Jakarta Sans", sans-serif;
+  --brand-primary: #5b50f1;
+  --brand-primary-rgb: 91, 80, 241;
+  --brand-primary-strong: #4338dc;
+  --brand-ink: #191b38;
+  --brand-muted: #686b7f;
+  --brand-surface-soft: #f2f2ff;
+  --brand-border: #e1e2ef;
+  --primary-rgb: 184, 235, 0;
+  --secondary-rgb: 253, 236, 91;
+  --primary-rgb-dark: 14, 120, 102;
+  --primary-rgb-light2: 31, 178, 153;
+  --warning-rgb: 239, 159, 48;
+  --info-rgb: 41, 160, 241;
+  --success-rgb: 57, 187, 86;
+  --danger-rgb: 251, 76, 76;
+  --pink-rgb: 208, 80, 161;
+  --pink-dark-rgb: 182, 49, 118;
+  --blue-rgb: 38, 143, 230;
+  --light-rgb: 240, 240, 240;
+  --dark-rgb: 1, 1, 4;
+  --orange-rgb: 253, 126, 20;
+  --teal-rgb: 69, 213, 199;
+  --purple-rgb: 116, 94, 205;
+  --default-body-bg-color: rgb(var(--body-bg-rgb));
+  --primary-color: rgb(var(--primary-rgb));
+  --primary-hover: rgba(var(--primary-rgb), 0.8);
+  --primary-border: rgb(var(--primary-rgb));
+  --primary005: rgba(var(--primary-rgb), 0.05);
+  --primary006: rgba(var(--primary-rgb), 0.06);
+  --primary007: rgba(var(--primary-rgb), 0.07);
+  --primary008: rgba(var(--primary-rgb), 0.08);
+  --primary009: rgba(var(--primary-rgb), 0.09);
+  --primary004: rgba(var(--primary-rgb), 0.04);
+  --primary003: rgba(var(--primary-rgb), 0.03);
+  --primary002: rgba(var(--primary-rgb), 0.02);
+  --primary01: rgba(var(--primary-rgb), 0.1);
+  --primary02: rgba(var(--primary-rgb), 0.2);
+  --primary03: rgba(var(--primary-rgb), 0.3);
+  --primary04: rgba(var(--primary-rgb), 0.4);
+  --primary05: rgba(var(--primary-rgb), 0.5);
+  --primary06: rgba(var(--primary-rgb), 0.6);
+  --primary07: rgba(var(--primary-rgb), 0.7);
+  --primary08: rgba(var(--primary-rgb), 0.8);
+  --primary09: rgba(var(--primary-rgb), 0.9);
+  --default-text-color: #010103;
+  --color-dark: #14123a;
+  --border: #ced7e0;
+  --input-border: #e9e8ec;
+  --custom-color: #818987;
+  --shadow: rgba(153, 126, 177, 0.1);
+  --default-background: #ebebeb;
+  --custom-white: #fff;
+  --custom-black: #000;
+  --bg-color: #f5f5f5;
+  --muted: #86897a;
+  --sub-text: #3b4a47;
+  --menu-color: 8, 15, 43;
+  --menu-color1: 182, 188, 186;
+  --gray-light: 251, 251, 251;
+  --border-width: 1px;
+
+  /* Gray set */
+  --gray-100: #f9faf9;
+  --gray-200: #f2f6f5;
+  --gray-300: #e6eaeb;
+  --gray-400: #dbe1e0;
+  --gray-500: #8dada6;
+  --gray-600: #718f89;
+  --gray-700: #456660;
+  --gray-800: #385e57;
+  --gray-900: #314e49;
+
+  /* White set */
+  --white-1: rgba(255, 255, 255, 0.1);
+  --white-2: rgba(255, 255, 255, 0.2);
+  --white-3: rgba(255, 255, 255, 0.3);
+  --white-4: rgba(255, 255, 255, 0.4);
+  --white-5: rgba(255, 255, 255, 0.5);
+  --white-6: rgba(255, 255, 255, 0.6);
+  --white-7: rgba(255, 255, 255, 0.7);
+  --white-8: rgba(255, 255, 255, 0.8);
+  --white-9: rgba(255, 255, 255, 0.9);
+  --white-05: rgba(255, 255, 255, 0.05);
+  --white-07: rgba(255, 255, 255, 0.07);
+  --white-75: rgba(255, 255, 255, 0.075);
+  --white-08: rgba(255, 255, 255, 0.08);
+
+  /* Black set */
+  --black-1: rgba(0, 0, 0, 0.1);
+  --black-2: rgba(0, 0, 0, 0.2);
+  --black-3: rgba(0, 0, 0, 0.3);
+  --black-4: rgba(0, 0, 0, 0.4);
+  --black-5: rgba(0, 0, 0, 0.5);
+  --black-6: rgba(0, 0, 0, 0.6);
+  --black-7: rgba(0, 0, 0, 0.7);
+  --black-8: rgba(0, 0, 0, 0.8);
+  --black-9: rgba(0, 0, 0, 0.9);
+  --black-03: rgba(0, 0, 0, 0.03);
+  --black-05: rgba(0, 0, 0, 0.05);
+
+  /* Float */
+  --float-start: left;
+  --float-end: right;
+}
+
+body.corporate-home {
+  --bs-primary: var(--brand-primary);
+  --bs-primary-rgb: var(--brand-primary-rgb);
+  --bs-body-font-family: var(--font-family-body);
+  --bs-body-color: var(--brand-ink);
+  --bs-body-color-rgb: 25, 27, 56;
+  --bs-border-color: var(--brand-border);
+  --bs-link-color: var(--brand-primary);
+  --bs-link-hover-color: var(--brand-primary-strong);
+  --bs-border-radius: 0.625rem;
+  --bs-border-radius-sm: 0.45rem;
+  --bs-border-radius-lg: 0.875rem;
+  --primary-rgb: var(--brand-primary-rgb);
+  --primary-color: var(--brand-primary);
+  --primary-hover: var(--brand-primary-strong);
+  --primary-border: var(--brand-primary);
+}
+
+/*Body & Text colors*/
+$background: var(--default-body-bg-color);
+$color: var(--default-text-color);
+$color-dark: var(--color-dark);
+
+/*Default Background Color*/
+$default-background: var(--default-background);
+
+/*Border Color*/
+$border: var(--border);
+
+/*Input-Border Color*/
+$input-border: var(--input-border);
+
+$custom-color: var(--custom-color);
+
+/*Shadow*/
+$shadow: var(--shadow);
+
+/*Border-width*/
+$border-width: var(--border-width);
+
+/*menu variables*/
+$menu-color: rgb(var(--menu-color));
+$menu-color1: rgb(var(--menu-color1));
+
+/*Color Variables*/
+$primary: var(--primary-color);
+$primary-border: var(--primary-border);
+$primary-hover: var(--primary-hover);
+$primary-transparent: var(--primary-transparent-color);
+$primary-005: var(--primary005);
+$primary-006: var(--primary006);
+$primary-007: var(--primary007);
+$primary-008: var(--primary008);
+$primary-009: var(--primary009);
+$primary-004: var(--primary004);
+$primary-003: var(--primary003);
+$primary-002: var(--primary002);
+$primary-01: var(--primary01);
+$primary-02: var(--primary02);
+$primary-03: var(--primary03);
+$primary-04: var(--primary04);
+$primary-05: var(--primary05);
+$primary-06: var(--primary06);
+$primary-07: var(--primary07);
+$primary-08: var(--primary08);
+$primary-09: var(--primary09);
+$custom-white: var(--custom-white);
+$custom-black: var(--custom-black);
+$secondary: rgb(var(--secondary-rgb));
+$primary-dark: rgb(var(--primary-rgb-dark));
+$primary-light2: rgb(var(--primary-rgb-light2));
+$warning: rgb(var(--warning-rgb));
+$info: rgb(var(--info-rgb));
+$success: rgb(var(--success-rgb));
+$danger: rgb(var(--danger-rgb));
+$light: rgb(var(--light-rgb));
+$dark: rgb(var(--dark-rgb));
+$orange: rgb(var(--orange-rgb));
+$purple: rgb(var(--purple-rgb));
+$teal: rgb(var(--teal-rgb));
+$pink: rgb(var(--pink-rgb));
+$pink-dark: rgb(var(--pink-dark-rgb));
+$blue: rgb(var(--blue-rgb));
+$muted: var(--muted);
+$sub-text: var(--sub-text);
+$bg-color: var(--bg-color);
+$red: #f14343;
+$green: #2dce89;
+$cyan: #00d1d1;
+$indigo: #5b67c7;
+$white: #fff;
+$gray: #8699a3;
+$gray1: #a5afad;
+$gray-light: rgb(var(--gray-light));
+$black: #000;
+$yellow: #ffc102;
+$light-green: #2bf9d4;
+
+/* social icons colors */
+$facebook: #4267b2;
+$twitter: #00acee;
+$github: #333;
+$google: #cf4e43;
+$youtube: #ff0000;
+$linkedin: #0985c7;
+
+/*gradient variables*/
+$primary-gradient: linear-gradient(to right, $primary 0%, $secondary 100%);
+$primary-gradient1: linear-gradient(to right, $primary 0%, $secondary 100%);
+$primary-gradient-dark: linear-gradient(
+  45deg,
+  rgba(0, 0, 0, 1) -50%,
+  $primary 100%
+);
+$secondary-gradient: linear-gradient(to right, $secondary 0%, #bd4092 100%);
+$success-gradient: linear-gradient(to right, $success 0%, #00a774 100%);
+$warning-gradient: linear-gradient(to right, $warning 0%, #cdb310 100%);
+$pink-gradient: linear-gradient(to right, $pink 0%, #fa608b 100%);
+$teal-gradient: linear-gradient(to right, $teal 0%, #5ce0b9 100%);
+$danger-gradient: linear-gradient(to right, $danger 0%, #dc417b 100%);
+$info-gradient: linear-gradient(to right, $info 0%, #00bdf6 100%);
+$orange-gradient: linear-gradient(to right, $orange 0%, #f75560 100%);
+$purple-gradient: linear-gradient(to right, $purple 0%, #d459b9 100%);
+$blue-gradient: linear-gradient(to right, $blue 0%, #627fd4 100%);
+
+/* shadow variables */
+
+$primary-shadow: 0 0.5rem 1rem $primary-02;
+$secondary-shadow: 0 0.5rem 1rem rgba(var(--secondary-rgb), 0.2);
+$success-shadow: 0 0.5rem 1rem rgba(var(--success-rgb), 0.2);
+$info-shadow: 0 0.5rem 1rem rgba(var(--info-rgb), 0.2);
+$pink-shadow: 0 0.5rem 1rem rgba(var(--pink-rgb), 0.2);
+$danger-shadow: 0 0.5rem 1rem rgba(var(--danger-rgb), 0.2);
+$purple-shadow: 0 0.5rem 1rem rgba(var(--purple-rgb), 0.2);
+$teal-shadow: 0 0.5rem 1rem rgba(var(--teal-rgb), 0.2);
+
+/*gray set*/
+$gray-100: var(--gray-100);
+$gray-200: var(--gray-200);
+$gray-300: var(--gray-300);
+$gray-400: var(--gray-400);
+$gray-500: var(--gray-500);
+$gray-600: var(--gray-600);
+$gray-700: var(--gray-700);
+$gray-800: var(--gray-800);
+$gray-900: var(--gray-900);
+
+/*white set*/
+$white-1: var(--white-1);
+$white-2: var(--white-2);
+$white-3: var(--white-3);
+$white-4: var(--white-4);
+$white-5: var(--white-5);
+$white-6: var(--white-6);
+$white-7: var(--white-7);
+$white-8: var(--white-8);
+$white-9: var(--white-9);
+$white-05: var(--white-05);
+$white-07: var(--white-07);
+$white-75: var(--white-75);
+$white-08: var(--white-08);
+
+/*black set*/
+$black-1: var(--black-1);
+$black-2: var(--black-2);
+$black-3: var(--black-3);
+$black-4: var(--black-4);
+$black-5: var(--black-5);
+$black-6: var(--black-6);
+$black-7: var(--black-7);
+$black-8: var(--black-8);
+$black-9: var(--black-9);
+$black-03: var(--black-03);
+$black-05: var(--black-05);
+
+//float variables
+$float-start: var(--float-start);
+$float-end: var(--float-end);
+
+/* dark mode */
+[data-theme-mode="dark"] {
+  --body-bg-rgb: 18, 17, 18;
+  --custom-white: rgb(12, 11, 12);
+  --custom-black: #fff;
+  --border: rgba(255, 255, 255, 0.1);
+  --input-border: rgba(255, 255, 255, 0.1);
+  --custom-color: rgba(255, 255, 255, 1);
+  --default-text-color: rgba(255, 255, 255, 0.7);
+  --color-dark: #fff;
+  --default-background: rgba(0, 0, 0, 0.4);
+  --default-body-bg-color: rgb(var(--body-bg-rgb), 1);
+  --muted: rgba(255, 255, 255, 0.4);
+  --sub-text: rgba(255, 255, 255, 0.8);
+  --bg-color: rgba(0, 0, 0, 0.2);
+  --light-rgb: 0, 0, 0, 0.5;
+  --dark-rgb: 255, 255, 255;
+  --gray-light: 0, 0, 0, 0.1;
+  --menu-color: 255, 255, 255;
+  --menu-color1: 255, 255, 255;
+
+  /* Gray Set */
+  --gray-100: rgba(255, 255, 255, 0.02);
+  --gray-200: rgba(255, 255, 255, 0.05);
+  --gray-300: rgba(255, 255, 255, 0.1);
+  --gray-400: rgba(255, 255, 255, 0.15);
+  --gray-500: rgba(255, 255, 255, 0.2);
+  --gray-600: rgba(255, 255, 255, 0.25);
+  --gray-700: rgba(255, 255, 255, 0.3);
+  --gray-800: rgba(255, 255, 255, 0.35);
+  --gray-900: rgba(255, 255, 255, 0.4);
+
+  /* white set */
+  --white-1: rgba(0, 0, 0, 0.1);
+  --white-2: rgba(0, 0, 0, 0.2);
+  --white-3: rgba(0, 0, 0, 0.3);
+  --white-4: rgba(0, 0, 0, 0.4);
+  --white-5: rgba(0, 0, 0, 0.5);
+  --white-6: rgba(0, 0, 0, 0.6);
+  --white-7: rgba(0, 0, 0, 0.7);
+  --white-8: rgba(0, 0, 0, 0.8);
+  --white-9: rgba(0, 0, 0, 0.9);
+  --white-05: rgba(0, 0, 0, 0.05);
+  --white-07: rgba(0, 0, 0, 0.07);
+  --white-75: rgba(0, 0, 0, 0.075);
+  --white-08: rgba(0, 0, 0, 0.08);
+
+  /* black set */
+  --black-1: rgba(255, 255, 255, 0.1);
+  --black-2: rgba(255, 255, 255, 0.2);
+  --black-3: rgba(255, 255, 255, 0.3);
+  --black-4: rgba(255, 255, 255, 0.4);
+  --black-5: rgba(255, 255, 255, 0.5);
+  --black-6: rgba(255, 255, 255, 0.6);
+  --black-7: rgba(255, 255, 255, 0.7);
+  --black-8: rgba(255, 255, 255, 0.8);
+  --black-9: rgba(255, 255, 255, 0.9);
+  --black-03: rgba(255, 255, 255, 0.03);
+  --black-05: rgba(255, 255, 255, 0.05);
+}
+
+@media (prefers-color-scheme: dark) {
+  [data-theme-mode="dark"] {
+    --body-bg-rgb: 18, 17, 18;
+    --custom-white: rgb(12, 11, 12);
+    --custom-black: #fff;
+    --border: rgba(255, 255, 255, 0.1);
+    --input-border: rgba(255, 255, 255, 0.1);
+    --custom-color: rgba(255, 255, 255, 1);
+    --default-text-color: rgba(255, 255, 255, 0.7);
+    --color-dark: #fff;
+    --default-background: rgba(0, 0, 0, 0.4);
+    --default-body-bg-color: rgb(var(--body-bg-rgb), 1);
+    --muted: rgba(255, 255, 255, 0.4);
+    --sub-text: rgba(255, 255, 255, 0.8);
+    --bg-color: rgba(0, 0, 0, 0.2);
+    --light-rgb: 0, 0, 0, 0.5;
+    --dark-rgb: 255, 255, 255;
+    --gray-light: 0, 0, 0, 0.1;
+    --menu-color: 255, 255, 255;
+    --menu-color1: 255, 255, 255;
+
+    /* Gray Set */
+    --gray-100: rgba(255, 255, 255, 0.02);
+    --gray-200: rgba(255, 255, 255, 0.05);
+    --gray-300: rgba(255, 255, 255, 0.1);
+    --gray-400: rgba(255, 255, 255, 0.15);
+    --gray-500: rgba(255, 255, 255, 0.2);
+    --gray-600: rgba(255, 255, 255, 0.25);
+    --gray-700: rgba(255, 255, 255, 0.3);
+    --gray-800: rgba(255, 255, 255, 0.35);
+    --gray-900: rgba(255, 255, 255, 0.4);
+
+    /* white set */
+    --white-1: rgba(0, 0, 0, 0.1);
+    --white-2: rgba(0, 0, 0, 0.2);
+    --white-3: rgba(0, 0, 0, 0.3);
+    --white-4: rgba(0, 0, 0, 0.4);
+    --white-5: rgba(0, 0, 0, 0.5);
+    --white-6: rgba(0, 0, 0, 0.6);
+    --white-7: rgba(0, 0, 0, 0.7);
+    --white-8: rgba(0, 0, 0, 0.8);
+    --white-9: rgba(0, 0, 0, 0.9);
+    --white-05: rgba(0, 0, 0, 0.05);
+    --white-07: rgba(0, 0, 0, 0.07);
+    --white-75: rgba(0, 0, 0, 0.075);
+    --white-08: rgba(0, 0, 0, 0.08);
+
+    /* black set */
+    --black-1: rgba(255, 255, 255, 0.1);
+    --black-2: rgba(255, 255, 255, 0.2);
+    --black-3: rgba(255, 255, 255, 0.3);
+    --black-4: rgba(255, 255, 255, 0.4);
+    --black-5: rgba(255, 255, 255, 0.5);
+    --black-6: rgba(255, 255, 255, 0.6);
+    --black-7: rgba(255, 255, 255, 0.7);
+    --black-8: rgba(255, 255, 255, 0.8);
+    --black-9: rgba(255, 255, 255, 0.9);
+    --black-03: rgba(255, 255, 255, 0.03);
+    --black-05: rgba(255, 255, 255, 0.05);
+  }
+}
+
+[dir="rtl"] {
+  --float-start: right;
+  --float-end: left;
+}

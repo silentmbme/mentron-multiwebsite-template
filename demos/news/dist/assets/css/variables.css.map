@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": [":root {\n  --nw-ink: #202327;\n  --nw-ink-soft: #42484f;\n  --nw-muted: #70777e;\n  --nw-paper: #f4f5f6;\n  --nw-white: #fff;\n  --nw-line: #e0e4e8;\n  --nw-blue: #078bd1;\n  --nw-blue-deep: #006eae;\n  --nw-blue-pale: #eaf5fb;\n  --nw-shell: 1360px;\n  --nw-display: \"Roboto Condensed\", Arial, sans-serif;\n  --nw-body: \"Roboto\", Arial, sans-serif;\n}\n"],
+  "mappings": "AAAA;AACE,YAAA;AACA,iBAAA;AACA,cAAA;AACA,cAAA;AACA,cAAA;AACA,aAAA;AACA,aAAA;AACA,kBAAA;AACA,kBAAA;AACA,cAAA;AACA;IAAA,kBAAA;IAAA,KAAA;IAAA;AACA;IAAA,QAAA;IAAA,KAAA;IAAA;;",
+  "names": []
+}

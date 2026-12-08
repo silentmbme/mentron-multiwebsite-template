@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": ["$fs-cream: #eff3ef;\n$fs-paper: #fcfdfb;\n$fs-sand: #e4ebe5;\n$fs-ink: #182520;\n$fs-muted: #65736b;\n$fs-line: #d6e1d9;\n$fs-brass: #3d7258;\n$fs-brass-light: #9cbfa5;\n$fs-night: #12201a;\n$fs-body: \"DM Sans\", \"Inter Local\", Arial, sans-serif;\n$fs-display: \"Playfair Display\", \"Bodoni MT\", Georgia, serif;\n\n:root {\n  --fs-cream: #{$fs-cream};\n  --fs-paper: #{$fs-paper};\n  --fs-sand: #{$fs-sand};\n  --fs-ink: #{$fs-ink};\n  --fs-muted: #{$fs-muted};\n  --fs-line: #{$fs-line};\n  --fs-brass: #{$fs-brass};\n  --fs-brass-light: #{$fs-brass-light};\n  --fs-night: #{$fs-night};\n  --fs-body: #{$fs-body};\n  --fs-display: #{$fs-display};\n}\n"],
+  "mappings": "AAYA;AACE,cAAA;AACA,cAAA;AACA,aAAA;AACA,YAAA;AACA,cAAA;AACA,aAAA;AACA,cAAA;AACA,oBAAA;AACA,cAAA;AACA;IAAA,GAAA,IAAA;IAAA,MAAA,KAAA;IAAA,KAAA;IAAA;AACA;IAAA,SAAA,OAAA;IAAA,OAAA,EAAA;IAAA,OAAA;IAAA;;",
+  "names": []
+}

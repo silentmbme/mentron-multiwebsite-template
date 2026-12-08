@@ -1,0 +1,130 @@
+[
+  {
+    "slug": "security-baseline-growing-business",
+    "category": "Cybersecurity",
+    "categorySlug": "security",
+    "title": "A security baseline for a growing business",
+    "excerpt": "A useful first pass at protecting accounts, devices and the everyday work your team depends on.",
+    "date": "18 November 2026",
+    "readTime": "7 min read",
+    "image": "startup.png",
+    "imageAlt": "Technology team reviewing a practical security plan",
+    "author": "Maya Chen",
+    "authorRole": "Security consultant",
+    "avatar": "review-maya.jpg",
+    "intro": "Security improves when the basics are consistent and easy to follow. A clear baseline gives a growing team a practical way to reduce avoidable risk without turning everyday work into a maze of approvals.",
+    "quote": "Start with the systems and habits your people use every day.",
+    "takeaway": "A useful security baseline is documented, owned and reviewed as the business changes.",
+    "sections": [
+      {
+        "heading": "Know what needs protecting",
+        "paragraphs": ["Start with a simple inventory of staff accounts, company devices, business-critical applications and the data each team handles. The list does not need to be perfect to be useful; it needs an owner and a regular review date.", "This view helps you focus attention on the services whose loss or exposure would interrupt work or affect customers."],
+        "points": ["Assign an owner to every critical system", "Record who can access sensitive information", "Remove accounts and devices that are no longer in use"]
+      },
+      {
+        "heading": "Make identity the first control",
+        "paragraphs": ["Require multi-factor authentication for business accounts, beginning with email, administrator access and finance systems. Use individual accounts instead of shared logins, and give people only the access they need for their role.", "A short, clear joiner and leaver process makes these controls much easier to keep current."]
+      },
+      {
+        "heading": "Keep devices and recovery ready",
+        "paragraphs": ["Set a supported update policy for laptops and phones, and make sure endpoint protection is active. Backups should be protected from routine account access and tested by restoring a small set of files or services.", "Write down who makes decisions during an incident and how staff should report something that looks unusual. A short rehearsal can reveal gaps before a real disruption does."]
+      }
+    ]
+  },
+  {
+    "slug": "planning-a-cloud-migration",
+    "category": "Cloud & workplace",
+    "categorySlug": "cloud",
+    "title": "A calmer way to plan a cloud migration",
+    "excerpt": "Map the work first, move in sensible stages and give people a clear route through the change.",
+    "date": "06 November 2026",
+    "readTime": "6 min read",
+    "image": "finance.png",
+    "imageAlt": "Colleagues reviewing plans for a secure cloud transition",
+    "author": "Daniel Reed",
+    "authorRole": "Cloud services lead",
+    "avatar": "review-james.jpg",
+    "intro": "A successful cloud move is measured by how well people can do their work after it, not by how quickly a list of servers changes. Start with the tasks your teams need to complete, then let those needs shape the migration plan.",
+    "quote": "Plan around a working day, not just a technical diagram.",
+    "takeaway": "A staged migration gives teams room to learn, adjust and keep important work moving.",
+    "sections": [
+      {
+        "heading": "Map the workflows before the workloads",
+        "paragraphs": ["Talk with the people who use each system. Note where files are created, who needs to approve them, which tools depend on each other and what must remain available during a move.", "This often surfaces overlooked details such as external collaborators, specialist software or reporting deadlines that a server list cannot show."],
+        "points": ["Group applications by business process", "Identify data owners and access needs", "Mark dependencies and fixed business dates"]
+      },
+      {
+        "heading": "Move in stages with a real pilot",
+        "paragraphs": ["Choose a representative team for the first migration, and include everyday users in the pilot. Confirm identity, permissions, device readiness and support routes before expanding to more people.", "Use feedback to simplify instructions and resolve friction while the change is still small."]
+      },
+      {
+        "heading": "Define ownership after launch",
+        "paragraphs": ["Decide who manages access, licensing, backups and ongoing support once the new environment is live. Capture the handover in concise documentation that the service desk and team leads can actually use.", "A clear rollback or recovery plan helps everyone understand what happens if a key step does not go to plan."]
+      }
+    ]
+  },
+  {
+    "slug": "choosing-it-support-partner",
+    "category": "Managed IT",
+    "categorySlug": "support",
+    "title": "What to expect from a responsive IT partner",
+    "excerpt": "Look beyond the response-time promise. Ownership, communication and useful prevention matter too.",
+    "date": "29 October 2026",
+    "readTime": "5 min read",
+    "image": "workshop.png",
+    "imageAlt": "IT support team working together to resolve a business issue",
+    "author": "Hannah Cole",
+    "authorRole": "Client services lead",
+    "avatar": "review-ruth.jpg",
+    "intro": "A support agreement is only useful when it translates into a better day for your staff. Response times are one part of the picture; the way a provider takes ownership and communicates through an issue matters just as much.",
+    "quote": "A ticket is not resolved when it is closed. It is resolved when the work can continue.",
+    "takeaway": "Choose a partner that can explain how it will improve the experience, not only how it will count tickets.",
+    "sections": [
+      {
+        "heading": "Ask how an issue is owned",
+        "paragraphs": ["Find out who keeps responsibility when a problem needs more than one team. A clear escalation route prevents users from having to repeat the story each time an issue moves between specialists.", "Ask how the provider confirms that the service is working again and how updates reach the affected people."],
+        "points": ["Named ownership through resolution", "Plain-language updates at agreed intervals", "A clear route for urgent business-impacting issues"]
+      },
+      {
+        "heading": "Review recurring problems, not just ticket totals",
+        "paragraphs": ["Useful service reviews explain what keeps disrupting work, which fixes are underway and what needs a decision from your business. A falling ticket count can be encouraging, but it should be considered alongside user feedback and repeat incidents."]
+      },
+      {
+        "heading": "Make the service fit your team",
+        "paragraphs": ["Check that support hours, onboarding, device management and security responsibilities match the way your people work. A good partner should be able to show what is included, what sits outside the agreement and how that changes as your needs grow."]
+      }
+    ]
+  },
+  {
+    "slug": "business-continuity-first-hour",
+    "category": "Continuity",
+    "categorySlug": "continuity",
+    "title": "The first hour of a business IT disruption",
+    "excerpt": "A practical response starts with clear roles, trusted information and a recovery order everyone understands.",
+    "date": "14 October 2026",
+    "readTime": "8 min read",
+    "image": "boardroom.png",
+    "imageAlt": "Business and technology leaders reviewing a continuity plan",
+    "author": "James Mercer",
+    "authorRole": "IT operations lead",
+    "avatar": "review-james.jpg",
+    "intro": "When an important service stops working, uncertainty can spread faster than the technical problem. A short, rehearsed response plan helps people share reliable information and focus on the work that needs to recover first.",
+    "quote": "The first decision is who is coordinating the response and where updates will come from.",
+    "takeaway": "Keep the first-hour plan short enough to use under pressure, and test it with the people who will rely on it.",
+    "sections": [
+      {
+        "heading": "Establish one clear response lead",
+        "paragraphs": ["Name a person who can coordinate technical teams, business owners and staff communications. Give them a current contact list and a simple way to record decisions, times and open questions.", "If the primary contact is unavailable, everyone should know who takes over."]
+      },
+      {
+        "heading": "Confirm what is affected",
+        "paragraphs": ["Use trusted system information to distinguish a local issue from a wider outage. Record which services and locations are affected, what still works and whether there are signs of a security incident.", "Avoid broad changes until the team understands their likely impact. Preserve relevant logs and follow your security response process if compromise is suspected."],
+        "points": ["List impacted services and teams", "Share verified updates through one agreed channel", "Record actions and decisions as they happen"]
+      },
+      {
+        "heading": "Recover in an agreed order",
+        "paragraphs": ["Prioritise systems according to business impact and dependency. Confirm data integrity and access controls as services return, and tell users what they can safely resume.", "After recovery, review what caused delays and update the plan. A brief exercise several times a year can keep roles and contact details fresh."]
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": [":root {\n  --as-ink: #19182a;\n  --as-muted: #747389;\n  --as-paper: #fff;\n  --as-lilac: #f4f1ff;\n  --as-lilac-2: #e9e5ff;\n  --as-violet: #7555e9;\n  --as-violet-dark: #5c3bd1;\n  --as-pink: #f49f9d;\n  --as-peach: #fff0e9;\n  --as-line: #e9e7f1;\n  --as-deep: #211942;\n  --as-accent: var(--as-violet);\n  --as-accent-strong: var(--as-violet-dark);\n  --as-accent-2: var(--as-pink);\n  --as-accent-soft: var(--as-lilac);\n  --as-surface: var(--as-paper);\n  --as-surface-2: #fbfaff;\n  --as-text: var(--as-ink);\n  --as-border: var(--as-line);\n  --as-font: \"Inter\", \"Aptos\", \"Segoe UI\", sans-serif;\n  --as-shadow: 0 24px 70px rgba(67, 52, 125, 0.12);\n}\n"],
+  "mappings": "AAAA;AACE,YAAA;AACA,cAAA;AACA,cAAA;AACA,cAAA;AACA,gBAAA;AACA,eAAA;AACA,oBAAA;AACA,aAAA;AACA,cAAA;AACA,aAAA;AACA,aAAA;AACA,eAAA,IAAA;AACA,sBAAA,IAAA;AACA,iBAAA,IAAA;AACA,oBAAA,IAAA;AACA,gBAAA,IAAA;AACA,kBAAA;AACA,aAAA,IAAA;AACA,eAAA,IAAA;AACA;IAAA,OAAA;IAAA,OAAA;IAAA,UAAA;IAAA;AACA,eAAA,EAAA,KAAA,KAAA,KAAA,EAAA,EAAA,EAAA,EAAA,GAAA,EAAA;;",
+  "names": []
+}

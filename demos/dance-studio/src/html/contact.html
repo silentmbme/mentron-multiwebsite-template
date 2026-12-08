@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Contact | Mentron Dance Studio</title>
+    <meta
+      name="description"
+      content="Prepare a dance class enquiry, explore the class planner and find answers before your first visit."
+    />
+    <!-- include mainhead.html"-->
+    <script defer src="../assets/js/dance-contact.js"></script>
+  </head>
+  <body id="top" class="studio-contact-page">
+    <a class="studio-skip" href="#main">Skip to content</a>
+    <div class="studio-journal-top"><!-- include header.html"--></div>
+    <main id="main" tabindex="-1">
+      <section
+        class="studio-contact-introduction"
+        aria-labelledby="contact-title"
+      >
+        <div class="container studio-container studio-contact-cover">
+          <div data-dance-reveal>
+            <p class="studio-kicker">Contact Mentron Dance Studio</p>
+            <h1 id="contact-title">Let’s talk<br /><em>dance.</em></h1>
+            <p>
+              Ask about class levels, coming on your own or what you need to
+              feel comfortable in the studio.
+            </p>
+            <a
+              class="studio-button studio-button-outline"
+              href="#studio-enquiry"
+              >Prepare an enquiry
+              <i class="ri-arrow-down-line" aria-hidden="true"></i
+            ></a>
+          </div>
+          <figure data-dance-reveal>
+            <img
+              src="../assets/images/salsa.jpg"
+              alt="Two dancers working through a salsa step"
+              width="887"
+              height="443"
+              fetchpriority="high"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section
+        class="studio-space container studio-container studio-enquiry-section"
+        id="studio-enquiry"
+        aria-labelledby="enquiry-title"
+      >
+        <div class="studio-enquiry-layout">
+          <div data-dance-reveal>
+            <h2 id="enquiry-title">What’s on <em>your mind?</em></h2>
+            <p>
+              Pick a topic to start your draft, or explore the classes first.
+            </p>
+            <div class="studio-enquiry-topics">
+              <a href="#enquiry-topic" data-enquiry-topic="classes"
+                ><i class="ri-music-2-line" aria-hidden="true"></i
+                ><span
+                  ><strong>Choosing a class</strong
+                  ><small>Ask about styles and experience levels.</small></span
+                ><i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+              <a href="#enquiry-topic" data-enquiry-topic="first-visit"
+                ><i class="ri-group-line" aria-hidden="true"></i
+                ><span
+                  ><strong>Your first visit</strong
+                  ><small>Ask what to bring or how a class works.</small></span
+                ><i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+              <a href="#enquiry-topic" data-enquiry-topic="access"
+                ><i class="ri-chat-smile-2-line" aria-hidden="true"></i
+                ><span
+                  ><strong>Access and class adjustments</strong
+                  ><small
+                    >Ask about entry, space or movement options.</small
+                  ></span
+                ><i class="ri-arrow-right-up-line" aria-hidden="true"></i
+              ></a>
+            </div>
+            <a
+              class="studio-button studio-button-dark"
+              href="classes.html#plan-a-class"
+              >Try the class planner
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+            ></a>
+          </div>
+          <form
+            class="studio-enquiry-form"
+            id="dance-enquiry-form"
+            aria-describedby="dance-enquiry-note"
+            data-dance-reveal
+          >
+            <h3>Write your enquiry</h3>
+            <p id="dance-enquiry-note">
+              This demo keeps your draft in this tab. Use Copy draft to take it
+              with you.
+            </p>
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <label for="enquiry-name">Name</label
+                ><input
+                  class="form-control"
+                  id="enquiry-name"
+                  autocomplete="name"
+                  maxlength="100"
+                  required
+                />
+              </div>
+              <div class="col-sm-6">
+                <label for="enquiry-email">Email address</label
+                ><input
+                  class="form-control"
+                  id="enquiry-email"
+                  type="email"
+                  autocomplete="email"
+                  maxlength="254"
+                  required
+                />
+              </div>
+              <div class="col-12">
+                <label for="enquiry-topic">Topic</label
+                ><select class="form-select" id="enquiry-topic" required>
+                  <option value="">Choose a topic</option>
+                  <option value="classes">Choosing a class</option>
+                  <option value="first-visit">Your first visit</option>
+                  <option value="access">Access and class adjustments</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="enquiry-message">Message</label
+                ><textarea
+                  class="form-control"
+                  id="enquiry-message"
+                  rows="5"
+                  maxlength="2000"
+                  required
+                ></textarea>
+              </div>
+              <div class="col-12">
+                <button
+                  class="studio-button studio-button-red"
+                  type="submit"
+                  id="preview-message"
+                  disabled
+                >
+                  Preview my draft
+                  <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <noscript
+              ><p class="mt-3 mb-0">
+                Enable JavaScript to prepare a draft.
+              </p></noscript
+            >
+            <div class="studio-enquiry-draft" id="dance-draft-panel" hidden>
+              <label for="dance-draft">Your draft</label>
+              <textarea
+                id="dance-draft"
+                class="form-control"
+                rows="6"
+                readonly
+              ></textarea>
+              <button
+                type="button"
+                class="studio-button studio-button-dark"
+                id="copy-dance-draft"
+              >
+                Copy draft <i class="ri-file-copy-line" aria-hidden="true"></i>
+              </button>
+            </div>
+            <p
+              class="studio-enquiry-status"
+              id="dance-enquiry-status"
+              role="status"
+            ></p>
+          </form>
+        </div>
+      </section>
+
+      <section
+        class="studio-space studio-about-method"
+        aria-labelledby="contact-faq-title"
+      >
+        <div class="container studio-container row g-5 mx-auto">
+          <div class="col-lg-5" data-dance-reveal>
+            <h2 id="contact-faq-title">Before you <em>arrive.</em></h2>
+            <a
+              class="studio-button studio-button-dark"
+              href="journal-first-dance-class.html"
+              >Read the first-class guide
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+            ></a>
+          </div>
+          <div class="col-lg-7 studio-about-faq" data-dance-reveal>
+            <details open>
+              <summary>Which level should I choose?</summary>
+              <p>
+                Choose Beginner if the style is new to you. If you’re
+                comfortable with the basics and want to try longer combinations,
+                explore Open level on the
+                <a href="classes.html">Classes page</a>.
+              </p>
+            </details>
+            <details>
+              <summary>Can I come to salsa without a partner?</summary>
+              <p>
+                Yes. You’ll start with individual footwork before trying partner
+                patterns.
+              </p>
+            </details>
+            <details>
+              <summary>Can I reserve a place through this page?</summary>
+              <p>
+                The class planner suggests a starting point and the enquiry form
+                creates a draft for you to copy. This demo has no live booking
+                or messaging service.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- include footer.html"-->
+    <!-- include studio-dialog.html"-->
+  </body>
+</html>

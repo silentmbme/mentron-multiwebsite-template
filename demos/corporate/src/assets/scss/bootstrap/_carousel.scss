@@ -1,0 +1,37 @@
+@use "../variables";
+/* ######## CAROUSEL ######## */
+.carousel-indicators [data-bs-target] {
+  background-color: #{variables.$white};
+  height: 7px;
+  width: 7px;
+  border-radius: 50%;
+  opacity: 1;
+  border: 3px solid #{variables.$primary-02};
+  transition: all ease 0.5s;
+
+  &.active {
+    border-color: #{variables.$primary};
+  }
+
+  &:not(.active):hover {
+    border-color: #{variables.$primary-05};
+  }
+}
+
+.carousel-item {
+  .card {
+    background-color: variables.$primary;
+    color: variables.$white;
+  }
+}
+
+@media (max-width: 767px) {
+  .carousel-inner .carousel-item > div {
+    display: none;
+  }
+
+  .carousel-inner .carousel-item > div:first-child {
+    display: block;
+  }
+}
+/* ######## CAROUSEL END ######## */

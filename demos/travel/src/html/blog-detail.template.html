@@ -1,0 +1,32 @@
+<!-- include head.html"-->
+<title>{{title}} | Mentron Travel Journal</title>
+<meta name="description" content="{{deck}}">
+</head>
+<body class="tr-site tr-blog-article-page">
+  <a class="tr-skip" href="#main-content">Skip to content</a>
+  <!-- include header.html"-->
+  <main id="main-content">
+    <section class="tr-article-hero" aria-labelledby="article-title">
+      <img class="tr-article-hero__image" src="../assets/images/{{image}}" alt="{{imageAlt}}" fetchpriority="high">
+      <div class="tr-article-hero__shade"></div>
+      <div class="tr-container tr-article-hero__inner">
+        <nav class="tr-breadcrumb tr-breadcrumb--light" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="ri-arrow-right-s-line" aria-hidden="true"></i><a href="blog.html">Journal</a><i class="ri-arrow-right-s-line" aria-hidden="true"></i><span>{{destination}}</span></nav>
+        <div class="tr-article-hero__copy" data-tr-reveal><span class="tr-eyebrow tr-eyebrow--light"><span></span>{{category}}</span><p class="tr-article-hero__meta">{{destination}} <i></i> {{readTime}}</p><h1 id="article-title">{{title}}</h1><p class="tr-article-hero__deck">{{deck}}</p><div class="tr-article-author"><img src="../assets/images/{{authorImage}}" alt="" width="48" height="48"><span><b>{{author}}</b><small>{{authorRole}} <i></i> {{date}}</small></span></div></div>
+      </div>
+    </section>
+    <article class="tr-article-content">
+      <div class="tr-container tr-article-layout">
+        <div class="tr-article-body"><p class="tr-article-intro">{{intro}}</p>{{articleSections}}<blockquote><i class="ri-double-quotes-l" aria-hidden="true"></i><p>{{note}}</p></blockquote><p>{{closing}}</p><div class="tr-article-end"><span>Keep exploring</span><a href="blog.html">Back to all field notes <i class="ri-arrow-left-line" aria-hidden="true"></i></a></div></div>
+        <aside class="tr-article-aside" data-tr-reveal><span class="tr-eyebrow">A NOTE FOR THE ROAD</span><h2>Make room<br>for <em>the unexpected.</em></h2><p>We plan the important details and leave enough space for the moments you could not have planned.</p><a href="index.html#plan">Plan a considered trip <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a><div class="tr-article-aside__line"><i></i><span>MENTRON TRAVEL JOURNAL</span></div></aside>
+      </div>
+    </article>
+    <section class="tr-section tr-article-related" aria-labelledby="related-notes-title"><div class="tr-container"><div class="tr-section-head" data-tr-reveal><div><span class="tr-eyebrow">KEEP WANDERING</span><h2 id="related-notes-title">More notes for<br><em>the journey.</em></h2></div><a class="tr-text-link" href="blog.html">All field notes <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div><div class="tr-blog-grid">{{relatedCards}}</div></div></section>
+  </main>
+  <!-- include footer.html"-->
+  <script src="../assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/libs/gsap/gsap.min.js"></script>
+  <script src="../assets/libs/gsap/ScrollTrigger.min.js"></script>
+  <script src="../assets/libs/swiper/swiper-bundle.min.js"></script>
+  <script src="../assets/js/travel.js"></script>
+</body>
+</html>

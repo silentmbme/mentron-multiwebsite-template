@@ -1,0 +1,20 @@
+:root {
+  --build-ink: #14243a;
+  --build-navy: #13253d;
+  --build-navy-deep: #0d182b;
+  --build-muted: #66717f;
+  --build-paper: #f7f5ef;
+  --build-sand: #ece7dc;
+  --build-orange: #e76d38;
+  --build-orange-dark: #bd4b21;
+  --build-line: #dedbd1;
+  --build-display:
+    "Plus Jakarta Sans",
+    "Inter",
+    sans-serif;
+  --build-body:
+    "DM Sans",
+    "Inter",
+    sans-serif;
+}
+/*# sourceMappingURL=variables.css.map */

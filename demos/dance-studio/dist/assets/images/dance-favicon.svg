@@ -1,0 +1,17 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 64 64"
+  role="img"
+  aria-labelledby="title"
+>
+  <title>Mentron Dance</title>
+  <rect width="64" height="64" rx="16" fill="#091c1b" />
+  <circle cx="23" cy="20" r="6" fill="#d81f49" />
+  <path
+    d="M23 27v18M23 31h15v-8M38 23v22M17 45h12M33 45h11"
+    fill="none"
+    stroke="#f5f0eb"
+    stroke-linecap="round"
+    stroke-width="5"
+  />
+</svg>

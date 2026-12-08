@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Eat &amp; Drink | Mentron Hotel</title>
+    <meta
+      name="description"
+      content="Explore the Mentron dining room, sample menus and private dining."
+    />
+    <!-- include mainhead.html"-->
+    <script defer src="../assets/js/hotel-dining.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="site">
+      <!-- include header.html"-->
+      <main id="main">
+        <section
+          class="hero about-hero dining-hero"
+          aria-labelledby="dining-title"
+        >
+          <img
+            src="../assets/images/dining-seasonal-dish.png"
+            alt="A seasonal dish served on dark ceramic"
+            fetchpriority="high"
+          />
+          <div class="hero-panel">
+            <span class="eyebrow">Eat &amp; drink at Mentron</span>
+            <h1 id="dining-title">Make an evening<br /><em>of it.</em></h1>
+            <p>
+              Start with a long breakfast, come back for dinner and stay for one
+              last drink.
+            </p>
+            <a href="#dining-menus" class="button white"
+              >Explore the menus
+              <i class="ri-arrow-down-line" aria-hidden="true"></i
+            ></a>
+          </div>
+        </section>
+
+        <section class="section container" aria-labelledby="dining-room-title">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6" data-dining-reveal>
+              <img
+                class="dining-editorial-image"
+                src="../assets/images/interior.png"
+                alt="The dining room lit for an evening service"
+                loading="lazy"
+              />
+            </div>
+            <div class="col-lg-5 offset-lg-1" data-dining-reveal>
+              <span class="eyebrow">The dining room</span>
+              <h2 id="dining-room-title">A table worth lingering at.</h2>
+              <p>
+                Breakfast is made for slow starts. At dinner, the kitchen pairs
+                familiar ingredients with seasonal produce. Pull up a chair at
+                the bar for something lighter or a nightcap.
+              </p>
+              <a href="#dining-menus" class="text-button"
+                >See what’s on the table
+                <i class="ri-arrow-right-line" aria-hidden="true"></i
+              ></a>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="section about-values"
+          id="dining-menus"
+          aria-labelledby="menus-title"
+        >
+          <div class="container">
+            <h2 class="section-title" id="menus-title">The menus</h2>
+            <div class="dining-menu" data-dining-reveal>
+              <div
+                class="nav service-tabs dining-tabs"
+                role="tablist"
+                aria-label="Dining menus"
+              >
+                <button
+                  type="button"
+                  class="active"
+                  id="breakfast-tab"
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="breakfast-menu"
+                  data-bs-toggle="tab"
+                  data-bs-target="#breakfast-menu"
+                >
+                  <i class="ri-sun-line" aria-hidden="true"></i> Breakfast
+                </button>
+                <button
+                  type="button"
+                  id="dinner-tab"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="dinner-menu"
+                  data-bs-toggle="tab"
+                  data-bs-target="#dinner-menu"
+                >
+                  <i class="ri-restaurant-line" aria-hidden="true"></i> Dinner
+                </button>
+                <button
+                  type="button"
+                  id="drinks-tab"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="drinks-menu"
+                  data-bs-toggle="tab"
+                  data-bs-target="#drinks-menu"
+                >
+                  <i class="ri-goblet-line" aria-hidden="true"></i> Drinks
+                </button>
+              </div>
+              <div class="tab-content">
+                <div
+                  id="breakfast-menu"
+                  class="tab-pane active"
+                  role="tabpanel"
+                  aria-labelledby="breakfast-tab"
+                  tabindex="0"
+                >
+                  <ul class="dining-menu-items">
+                    <li>
+                      <div>
+                        <h3>Buttermilk pancakes</h3>
+                        <p>Roasted pear, cultured cream and maple syrup</p>
+                      </div>
+                      <span>£13</span>
+                    </li>
+                    <li>
+                      <div>
+                        <h3>Soft scrambled eggs</h3>
+                        <p>Grilled sourdough, chives and wild mushrooms</p>
+                      </div>
+                      <span>£15</span>
+                    </li>
+                    <li>
+                      <div>
+                        <h3>House granola</h3>
+                        <p>
+                          Natural yoghurt, poached apple and toasted hazelnuts
+                        </p>
+                      </div>
+                      <span>£10</span>
+                    </li>
+                  </ul>
+                </div>
+                <div
+                  id="dinner-menu"
+                  class="tab-pane"
+                  role="tabpanel"
+                  aria-labelledby="dinner-tab"
+                  tabindex="0"
+                >
+                  <ul class="dining-menu-items">
+                    <li>
+                      <div>
+                        <h3>Roast heritage carrots</h3>
+                        <p>Whipped ricotta, orange and toasted seeds</p>
+                      </div>
+                      <span>£12</span>
+                    </li>
+                    <li>
+                      <div>
+                        <h3>Pan-roasted sea bass</h3>
+                        <p>Crushed potatoes, greens and lemon butter</p>
+                      </div>
+                      <span>£28</span>
+                    </li>
+                    <li>
+                      <div>
+                        <h3>Wild mushroom risotto</h3>
+                        <p>Shaved Parmesan, thyme and crisp shallots</p>
+                      </div>
+                      <span>£23</span>
+                    </li>
+                  </ul>
+                </div>
+                <div
+                  id="drinks-menu"
+                  class="tab-pane"
+                  role="tabpanel"
+                  aria-labelledby="drinks-tab"
+                  tabindex="0"
+                >
+                  <ul class="dining-menu-items">
+                    <li>
+                      <div>
+                        <h3>Orchard Highball</h3>
+                        <p>Calvados, cloudy apple, ginger and soda</p>
+                      </div>
+                      <span>£14</span>
+                    </li>
+                    <li>
+                      <div>
+                        <h3>Garden Spritz</h3>
+                        <p>
+                          Cucumber, elderflower and sparkling water ·
+                          alcohol-free
+                        </p>
+                      </div>
+                      <span>£10</span>
+                    </li>
+                    <li>
+                      <div>
+                        <h3>After Dinner</h3>
+                        <p>Espresso, coffee liqueur and vanilla</p>
+                      </div>
+                      <span>£14</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <p class="dining-menu-note">
+                Sample menus and prices for the Mentron hotel demo.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="section container"
+          id="private-dining"
+          aria-labelledby="private-title"
+        >
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-5" data-dining-reveal>
+              <span class="eyebrow">Private dining</span>
+              <h2 id="private-title">A room of your own.</h2>
+              <p>
+                Bring friends together for a birthday, a reunion or a dinner
+                simply because everyone is in town. A shared menu and a private
+                table let the evening unfold at your pace.
+              </p>
+              <a class="button" href="services.html#service-planner"
+                >Explore gathering ideas
+                <i class="ri-arrow-right-line" aria-hidden="true"></i
+              ></a>
+            </div>
+            <div class="col-lg-6 offset-lg-1" data-dining-reveal>
+              <img
+                class="dining-editorial-image"
+                src="../assets/images/dining-gathering.png"
+                alt="Guests sharing dinner at a warmly lit table"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </section>
+
+        <section class="about-detail" aria-labelledby="dining-faq-title">
+          <div class="container about-faq">
+            <div class="row g-5">
+              <div class="col-lg-4" data-dining-reveal>
+                <h2 id="dining-faq-title">Before you visit</h2>
+                <a class="text-button" href="rooms.html"
+                  >Explore rooms &amp; suites
+                  <i class="ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+              </div>
+              <div class="col-lg-7 offset-lg-1">
+                <div class="accordion" id="dining-faq">
+                  <div class="accordion-item">
+                    <h3 class="accordion-header">
+                      <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#dining-answer-one"
+                        aria-expanded="true"
+                        aria-controls="dining-answer-one"
+                      >
+                        Can I reserve a table?
+                      </button>
+                    </h3>
+                    <div
+                      class="accordion-collapse collapse show"
+                      id="dining-answer-one"
+                      data-bs-parent="#dining-faq"
+                    >
+                      <div class="accordion-body">
+                        Mentron is a hotel website demo. The menus and spaces
+                        are illustrative, and table reservations are
+                        unavailable.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h3 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#dining-answer-two"
+                        aria-expanded="false"
+                        aria-controls="dining-answer-two"
+                      >
+                        Are there alcohol-free options?
+                      </button>
+                    </h3>
+                    <div
+                      class="accordion-collapse collapse"
+                      id="dining-answer-two"
+                      data-bs-parent="#dining-faq"
+                    >
+                      <div class="accordion-body">
+                        The sample drinks menu includes the Garden Spritz, made
+                        with cucumber, elderflower and sparkling water.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <!-- include footer.html"-->
+    </div>
+  </body>
+</html>

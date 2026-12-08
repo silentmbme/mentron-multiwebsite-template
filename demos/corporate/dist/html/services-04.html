@@ -1,0 +1,1032 @@
+<!doctype html>
+<html
+  lang="en"
+  dir="ltr"
+  data-nav-layout="horizontal"
+  data-nav-style="menu-hover"
+  data-theme-mode="light"
+  data-loader="disable"
+  data-menu-position="scrollable"
+>
+  <head>
+    <!-- META DATA -->
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=0"
+    />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    
+    <meta
+      name="keywords"
+      content="agency html5 template, agency website template, bootstrap html responsive template, creative agency template, creative html template, creative portfolio html template, design portfolio template, digital agency html template, digital marketing agency, html bootstrap template, html5 portfolio template, marketing agency template, portfolio showcase template, portfolio site template, website portfolio template."
+    />
+
+    <!-- TITLE -->
+    
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="../assets/images/brand/mentron-favicon.svg"
+    />
+
+    <!-- Choices JS -->
+    <script src="../assets/libs/choices.js/public/assets/scripts/choices.min.js"></script>
+
+    <!-- BOOTSTRAP CSS -->
+    <link
+      id="style"
+      href="../assets/libs/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- THEME VARIABLES CSS -->
+    <link href="../assets/css/variables.css" rel="stylesheet" />
+
+    <!-- STYLE CSS -->
+    <link href="../assets/css/styles.css" rel="stylesheet" />
+
+    <!-- Typing CSS -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.11/typed.min.js"
+      integrity="sha512-BdHyGtczsUoFcEma+MfXc71KJLv/cd+sUsUaYYf2mXpfG/PtBjNXsPo78+rxWjscxUYN2Qr2+DbeGGiJx81ifg=="
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Simonwep-picker CSS -->
+    <link
+      href="../assets/libs/@simonwep/pickr/themes/classic.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="../assets/libs/@simonwep/pickr/themes/monolith.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="../assets/libs/@simonwep/pickr/themes/nano.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- ICONS CSS -->
+    <link href="../assets/css/icons.css" rel="stylesheet" />
+
+    <!-- Choices Css -->
+    <link
+      rel="stylesheet"
+      href="../assets/libs/choices.js/public/assets/styles/choices.min.css"
+    />
+    <link rel="stylesheet" href="../assets/libs/animate.css/animate.min.css" />
+
+    <script>
+      if (localStorage.Mentrondarktheme) {
+        document.querySelector("html").setAttribute("data-theme-mode", "dark");
+      }
+      if (localStorage.Mentronrtl) {
+        document.querySelector("html").setAttribute("dir", "rtl");
+        document
+          .querySelector("#style")
+          ?.setAttribute(
+            "href",
+            "../assets/libs/bootstrap/css/bootstrap.rtl.min.css",
+          );
+      }
+    </script>
+  <title>Operations &mdash; Mentron</title>
+    <meta name="description" content="Mentron improves operating models, processes, service and performance through connected Operations advisory." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Operations — Mentron" />
+    <meta property="og:description" content="Mentron improves operating models, processes, service and performance through connected Operations advisory." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mentron" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Operations — Mentron" />
+    <meta name="twitter:description" content="Mentron improves operating models, processes, service and performance through connected Operations advisory." />
+  </head>
+</html>
+</head>
+<body class="main-body light-theme corporate-home corporate-service-page"><div
+  class="offcanvas offcanvas-end corporate-switcher"
+  tabindex="-1"
+  id="switcher-canvas"
+  aria-labelledby="corporateSwitcherLabel"
+  aria-describedby="corporateSwitcherDescription"
+>
+  <div class="offcanvas-header">
+    <div class="corporate-switcher__heading">
+      <span class="corporate-switcher__eyebrow"
+        ><i class="ri-sparkling-2-line" aria-hidden="true"></i> Live design
+        controls</span
+      >
+      <h5 class="offcanvas-title" id="corporateSwitcherLabel">Style Studio</h5>
+      <p id="corporateSwitcherDescription">
+        Personalize the page while you explore.
+      </p>
+    </div>
+    <button
+      type="button"
+      class="corporate-switcher__close"
+      data-bs-dismiss="offcanvas"
+      aria-label="Close"
+    >
+      <i class="ri-close-line"></i>
+    </button>
+  </div>
+  <div class="offcanvas-body">
+    <section class="corporate-switcher__section">
+      <div class="corporate-switcher__section-head">
+        <div>
+          <h6>Color palette</h6>
+          <p>Choose an accent for this demo.</p>
+        </div>
+      </div>
+      <div
+        class="corporate-preset-grid"
+        role="group"
+        aria-label="Color presets"
+      >
+        <button
+          type="button"
+          class="corporate-preset is-active"
+          data-corp-preset="teal"
+          aria-pressed="true"
+        >
+          <i style="--preset: #5b50f1" aria-hidden="true"></i
+          ><span>Violet</span>
+        </button>
+        <button
+          type="button"
+          class="corporate-preset"
+          data-corp-preset="navy"
+          aria-pressed="false"
+        >
+          <i style="--preset: #345a9b" aria-hidden="true"></i><span>Navy</span>
+        </button>
+        <button
+          type="button"
+          class="corporate-preset"
+          data-corp-preset="emerald"
+          aria-pressed="false"
+        >
+          <i style="--preset: #2f8065" aria-hidden="true"></i
+          ><span>Emerald</span>
+        </button>
+        <button
+          type="button"
+          class="corporate-preset"
+          data-corp-preset="wine"
+          aria-pressed="false"
+        >
+          <i style="--preset: #98536c" aria-hidden="true"></i><span>Wine</span>
+        </button>
+        <button
+          type="button"
+          class="corporate-preset"
+          data-corp-preset="graphite"
+          aria-pressed="false"
+        >
+          <i style="--preset: #646b73" aria-hidden="true"></i
+          ><span>Graphite</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="corporate-switcher__section">
+      <div class="corporate-switcher__section-head">
+        <div>
+          <h6>Appearance</h6>
+          <p>Set the canvas tone.</p>
+        </div>
+      </div>
+      <div class="corporate-segmented">
+        <label
+          ><input
+            type="radio"
+            name="theme-style"
+            id="switcher-light-theme"
+            checked
+          /><span
+            ><i class="ri-sun-line" aria-hidden="true"></i> Light</span
+          ></label
+        >
+        <label
+          ><input
+            type="radio"
+            name="theme-style"
+            id="switcher-dark-theme"
+          /><span
+            ><i class="ri-moon-line" aria-hidden="true"></i> Dark</span
+          ></label
+        >
+      </div>
+    </section>
+
+    <section class="corporate-switcher__section">
+      <div class="corporate-switcher__section-head">
+        <div>
+          <h6>Reading direction</h6>
+          <p>Set the page flow for your language.</p>
+        </div>
+      </div>
+      <div
+        class="corporate-segmented"
+        role="group"
+        aria-label="Page reading direction"
+      >
+        <label
+          ><input
+            type="radio"
+            id="switcher-ltr"
+            name="direction"
+            checked
+          /><span
+            ><i class="ri-text-direction-l" aria-hidden="true"></i> Left to
+            right</span
+          ></label
+        >
+        <label
+          ><input type="radio" id="switcher-rtl" name="direction" /><span
+            ><i class="ri-text-direction-r" aria-hidden="true"></i> Right to
+            left</span
+          ></label
+        >
+      </div>
+    </section>
+
+    <section class="corporate-switcher__section">
+      <div class="corporate-switcher__section-head">
+        <div>
+          <h6>Typography</h6>
+          <p>Pair a display face with a readable body.</p>
+        </div>
+      </div>
+      <label class="corporate-field"
+        ><span>Headings</span
+        ><select id="corp-heading-font">
+          <option value="jakarta" selected>Plus Jakarta Sans</option>
+          <option value="manrope">Manrope</option>
+          <option value="outfit">Outfit</option>
+          <option value="bricolage">Bricolage Grotesque</option>
+          <option value="space">Space Grotesk</option>
+          <option value="archivo">Archivo</option>
+          <option value="unbounded">Unbounded</option>
+        </select></label
+      >
+      <label class="corporate-field"
+        ><span>Body</span
+        ><select id="corp-body-font">
+          <option value="dm" selected>DM Sans</option>
+          <option value="manrope">Manrope</option>
+          <option value="archivo">Archivo</option>
+          <option value="outfit">Outfit</option>
+          <option value="space">Space Grotesk</option>
+        </select></label
+      >
+    </section>
+
+    <section class="corporate-switcher__section">
+      <div class="corporate-switcher__section-head">
+        <div>
+          <h6>Shape language</h6>
+          <p>Adjust surfaces and controls.</p>
+        </div>
+      </div>
+      <span class="corporate-control-label">Card corners</span>
+      <div
+        class="corporate-segmented corporate-segmented--four"
+        role="group"
+        aria-label="Corner style"
+      >
+        <label
+          ><input type="radio" name="corp-corners" value="square" /><span
+            >Square</span
+          ></label
+        >
+        <label
+          ><input type="radio" name="corp-corners" value="subtle" /><span
+            >Subtle</span
+          ></label
+        >
+        <label
+          ><input
+            type="radio"
+            name="corp-corners"
+            value="default"
+            checked
+          /><span>Default</span></label
+        >
+        <label
+          ><input type="radio" name="corp-corners" value="round" /><span
+            >Round</span
+          ></label
+        >
+      </div>
+    </section>
+
+    <section class="corporate-switcher__section">
+      <div class="corporate-switcher__section-head"><h6>Buttons</h6></div>
+      <p class="corporate-switcher__section-note">
+        Choose the edge style for calls to action.
+      </p>
+      <div
+        class="corporate-segmented corporate-segmented--three"
+        role="group"
+        aria-label="Button style"
+      >
+        <label
+          ><input type="radio" name="corp-buttons" value="square" /><span
+            >Square</span
+          ></label
+        >
+        <label
+          ><input
+            type="radio"
+            name="corp-buttons"
+            value="rounded"
+            checked
+          /><span>Rounded</span></label
+        >
+        <label
+          ><input type="radio" name="corp-buttons" value="pill" /><span
+            >Pill</span
+          ></label
+        >
+      </div>
+    </section>
+
+    <section class="corporate-switcher__section">
+      <div class="corporate-switcher__section-head">
+        <div>
+          <h6>Page rhythm</h6>
+          <p>Fine-tune width and vertical breathing room.</p>
+        </div>
+      </div>
+      <label class="corporate-range"
+        ><span
+          >Content width
+          <output id="corp-container-output">1200px</output></span
+        ><input
+          type="range"
+          id="corp-container-width"
+          min="1120"
+          max="1520"
+          step="40"
+          value="1200"
+      /></label>
+      <label class="corporate-range"
+        ><span
+          >Section spacing <output id="corp-spacing-output">112px</output></span
+        ><input
+          type="range"
+          id="corp-section-spacing"
+          min="80"
+          max="144"
+          step="8"
+          value="112"
+      /></label>
+    </section>
+
+    <div class="visually-hidden" aria-hidden="true">
+      <input
+        type="radio"
+        id="switcher-full-width"
+        name="layout-width"
+        checked
+      /><input type="radio" id="switcher-boxed" name="layout-width" />
+      <input
+        type="radio"
+        id="switcher-loader-enable"
+        name="page-loader"
+      /><input
+        type="radio"
+        id="switcher-loader-disable"
+        name="page-loader"
+        checked
+      />
+      <div class="theme-container-primary"></div>
+      <div class="pickr-container-primary"></div>
+      <div class="theme-container-background"></div>
+      <div class="pickr-container-background"></div>
+    </div>
+  </div>
+  <div class="corporate-switcher__footer">
+    <button type="button" id="corp-reset-style" class="corporate-reset">
+      <i class="ri-refresh-line" aria-hidden="true"></i> Reset style</button
+    ><span>Changes are saved in this browser.</span>
+  </div>
+</div>
+<button
+  type="button"
+  class="switcher-icon corporate-switcher-trigger"
+  data-bs-toggle="offcanvas"
+  data-bs-target="#switcher-canvas"
+  aria-controls="switcher-canvas"
+  aria-label="Open style studio"
+>
+  <i class="ri-equalizer-2-line"></i><span class="visually-hidden">Style</span>
+</button>
+<!-- Start loader-Icon -->
+<div class="page-loader">
+  <div class="page-loader__wrapper">
+    <div class="page-loader__spinner"></div>
+    <div class="page-loader__brand">
+      <img
+        src="../assets/images/brand/mentron-mark.png"
+        alt="Loading Mentron"
+        width="48"
+        height="32"
+        style="display: block; width: 48px; height: auto"
+      />
+    </div>
+  </div>
+</div>
+<!-- End loader-Icon -->
+<!-- Back-to-top -->
+<a
+  aria-label="anchor"
+  href="#top"
+  id="back-to-top"
+  class="back-to-top rounded-circle shadow all-ease-03 fade-in"
+>
+  <i class="fe fe-arrow-up"></i>
+</a>
+<div class="page corporate-page"><div class="head_menu_container corporate-header">
+  <header class="main-header" id="stickyHeader">
+    <div class="main-brand-header d-lg-none">
+      <div class="container brand-header-container">
+        <a
+          href="index.html"
+          class="brand-main corporate-wordmark"
+          aria-label="Mentron home"
+          ><img
+            class="mentron-logo"
+            src="../assets/images/brand/mentron-logo-corporate-light.png"
+            alt="Mentron"
+            width="1847"
+            height="357"
+        /></a>
+        <button
+          class="sidemenu-toggle1 header-link"
+          type="button"
+          data-bs-toggle="sidebar"
+          aria-label="Open navigation"
+        >
+          <i class="ri-menu-line"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="sticky">
+    <aside class="app-sidebar" id="sidebar">
+      <div class="app-toggle-header">
+        <a
+          href="index.html"
+          class="brand-main corporate-wordmark"
+          aria-label="Mentron home"
+          ><img
+            class="mentron-logo"
+            src="../assets/images/brand/mentron-logo-corporate.png"
+            alt="Mentron"
+            width="1847"
+            height="357"
+        /></a>
+      </div>
+      <div class="main-sidebar" id="sidebar-scroll">
+        <nav
+          class="main-menu-container nav nav-pills sub-open align-items-center"
+        >
+          <div class="main-brand-header">
+            <div class="container brand-header-container d-none d-lg-flex">
+              <a
+                href="index.html"
+                class="brand-main corporate-wordmark"
+                aria-label="Mentron home"
+                ><img
+                  class="mentron-logo"
+                  src="../assets/images/brand/mentron-logo-corporate-light.png"
+                  alt="Mentron"
+                  width="1847"
+                  height="357"
+              /></a>
+            </div>
+          </div>
+          <ul class="main-menu">
+            <li class="slide">
+              <a href="index.html" class="side-menu__item">
+                <span class="side-menu__label">Home</span>
+              </a>
+            </li>
+            <li class="slide has-sub corporate-mega corporate-mega--company">
+              <a
+                href="javascript:void(0);"
+                class="side-menu__item"
+                aria-haspopup="true"
+                aria-expanded="false"
+                ><span class="side-menu__label">Company</span
+                ><i class="ri-arrow-down-s-line side-menu__angle ms-1"></i
+              ></a>
+              <ul class="slide-menu child1 without-icon corporate-mega-menu">
+                <li class="corporate-mega__inner">
+                  <div class="corporate-mega__intro">
+                    <span>Inside Mentron</span>
+                    <h3>Built around the decision, not the discipline.</h3>
+                    <p>
+                      Meet the people, principles and operating model behind
+                      connected transformation.
+                    </p>
+                    <a href="about.html"
+                      >Explore our company <i class="ri-arrow-right-line"></i
+                    ></a>
+                  </div>
+                  <div class="corporate-mega__links">
+                    <a href="about.html"
+                      ><i class="ri-building-4-line"></i
+                      ><span
+                        ><strong>Our company</strong
+                        ><small>Purpose, principles and approach</small></span
+                      ></a
+                    >
+                    <a href="team.html"
+                      ><i class="ri-team-line"></i
+                      ><span
+                        ><strong>Leadership</strong
+                        ><small>Senior ownership from day one</small></span
+                      ></a
+                    >
+                    <a href="careers.html"
+                      ><i class="ri-briefcase-4-line"></i
+                      ><span
+                        ><strong>Careers</strong
+                        ><small>Build meaningful change with us</small></span
+                      ></a
+                    >
+                    <a href="client-partnership.html"
+                      ><i class="ri-chat-quote-line"></i
+                      ><span
+                        ><strong>Client perspective</strong
+                        ><small>Illustrative partnership stories</small></span
+                      ></a
+                    >
+                  </div>
+                  <a href="about.html" class="corporate-mega__feature">
+                    <img
+                      src="../assets/images/projects/corporate-about.png"
+                      alt="Mentron advisors reviewing a transformation plan"
+                    />
+                    <span>How we work</span
+                    ><strong
+                      >One accountable team from framing to adoption.</strong
+                    ><small
+                      >Discover the model <i class="ri-arrow-right-up-line"></i
+                    ></small>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="slide has-sub corporate-mega corporate-mega--expertise">
+              <a
+                href="javascript:void(0);"
+                class="side-menu__item"
+                aria-haspopup="true"
+                aria-expanded="false"
+                ><span class="side-menu__label">Expertise</span
+                ><i class="ri-arrow-down-s-line side-menu__angle ms-1"></i
+              ></a>
+              <ul
+                class="slide-menu child1 without-icon corporate-mega-menu corporate-mega-menu--wide"
+              >
+                <li class="corporate-mega__inner corporate-mega__inner--wide">
+                  <div class="corporate-mega__intro">
+                    <span>Connected capability</span>
+                    <h3>
+                      Start with the outcome. Add only the expertise it needs.
+                    </h3>
+                    <p>
+                      Five practices work through one evidence base, one
+                      programme lead and one delivery rhythm.
+                    </p>
+                    <a href="#services"
+                      >View all capabilities <i class="ri-arrow-right-line"></i
+                    ></a>
+                  </div>
+                  <div
+                    class="corporate-mega__links corporate-mega__links--services"
+                  >
+                    <a href="services-01.html"
+                      ><i class="ri-compass-3-line"></i
+                      ><span
+                        ><strong>Direction &amp; Finance</strong
+                        ><small>Growth, portfolio and capital</small></span
+                      ></a
+                    >
+                    <a href="services-02.html"
+                      ><i class="ri-team-line"></i
+                      ><span
+                        ><strong>Organization &amp; Change</strong
+                        ><small>Roles, leadership and adoption</small></span
+                      ></a
+                    >
+                    <a href="services-03.html"
+                      ><i class="ri-cpu-line"></i
+                      ><span
+                        ><strong>Technology &amp; Data</strong
+                        ><small>Platforms, analytics and AI</small></span
+                      ></a
+                    >
+                    <a href="services-04.html"
+                      ><i class="ri-settings-5-line"></i
+                      ><span
+                        ><strong>Operations</strong
+                        ><small>Process, service and supply chain</small></span
+                      ></a
+                    >
+                    <a href="services-05.html"
+                      ><i class="ri-shield-check-line"></i
+                      ><span
+                        ><strong>Risk &amp; Resilience</strong
+                        ><small>Controls, continuity and assurance</small></span
+                      ></a
+                    >
+                    <a href="pricing.html"
+                      ><i class="ri-layout-grid-line"></i
+                      ><span
+                        ><strong>Engagement options</strong
+                        ><small>Focused, integrated or enterprise</small></span
+                      ><em><i class="ri-arrow-right-line"></i></em
+                    ></a>
+                  </div>
+                  <a
+                    href="contact-us.html"
+                    class="corporate-mega__feature corporate-mega__feature--accent"
+                  >
+                    <span>Need a mixed team?</span
+                    ><strong
+                      >Shape an integrated brief around the decision.</strong
+                    ><small
+                      >Talk to a strategist
+                      <i class="ri-arrow-right-up-line"></i
+                    ></small>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="slide">
+              <a href="pricing.html" class="side-menu__item"
+                ><span class="side-menu__label">Pricing</span></a
+              >
+            </li>
+            <li class="slide has-sub corporate-resources-menu">
+              <a
+                href="javascript:void(0);"
+                class="side-menu__item"
+                aria-haspopup="true"
+                aria-expanded="false"
+                ><span class="side-menu__label">Resources</span
+                ><i class="ri-arrow-down-s-line side-menu__angle ms-1"></i
+              ></a>
+              <ul class="slide-menu child1 without-icon">
+                <li class="slide">
+                  <a href="blog01.html" class="side-menu__item"
+                    ><i class="ri-article-line"></i
+                    ><span
+                      ><strong>Insights</strong
+                      ><small>Practical thinking for leaders</small></span
+                    ></a
+                  >
+                </li>
+                <li class="slide">
+                  <a href="client-partnership.html" class="side-menu__item"
+                    ><i class="ri-chat-quote-line"></i
+                    ><span
+                      ><strong>Client perspective</strong
+                      ><small>Illustrative partnership stories</small></span
+                    ></a
+                  >
+                </li>
+                <li class="slide">
+                  <a href="testimonials.html" class="side-menu__item"
+                    ><i class="ri-double-quotes-l"></i
+                    ><span
+                      ><strong>Testimonials</strong
+                      ><small>Representative client voices</small></span
+                    ></a
+                  >
+                </li>
+                <li class="slide">
+                  <a href="faq.html" class="side-menu__item"
+                    ><i class="ri-question-line"></i
+                    ><span
+                      ><strong>FAQs</strong
+                      ><small>How engagement works</small></span
+                    ></a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="slide">
+              <a href="contact-us.html" class="side-menu__item"
+                ><span class="side-menu__label">Contact</span></a
+              >
+            </li>
+          </ul>
+          <div class="corporate-header__actions">
+            <a
+              href="tel:+12125550142"
+              class="corporate-header__call"
+              aria-label="Call Mentron"
+              ><i class="ri-phone-line"></i><span>Talk to us</span></a
+            >
+            <a href="contact-us.html" class="corporate-header__contact"
+              ><span>Shape a brief</span><i class="ri-arrow-right-line"></i
+            ></a>
+          </div>
+        </nav>
+      </div>
+    </aside>
+  </div>
+</div>
+<div class="main-content app-content"><div id="scroll-shell"><div id="scroll-stage"><main id="main-area" class="main-area">
+<section class="corp-cap-hero" aria-labelledby="cap-title"><div class="corp-cap-hero__glow"></div><div class="container corp-cap-hero__inner"><nav class="corp-cap-breadcrumb" aria-label="Breadcrumb" data-corp-reveal><a href="index.html">Home</a><i class="ri-arrow-right-s-line"></i><span>Expertise</span><i class="ri-arrow-right-s-line"></i><strong>Operations</strong></nav><div class="row align-items-center g-5"><div class="col-lg-7"><p class="corp-eyebrow" data-corp-reveal><span></span>04 · Operations</p><h1 id="cap-title" data-corp-reveal>Make performance<br><strong>repeatable.</strong></h1><p class="corp-cap-hero__lead" data-corp-reveal>Build operating routines that improve customer experience, productivity and resilience together.</p><div class="corp-cap-hero__actions" data-corp-reveal><a href="contact-us.html" class="btn btn-primary corp-btn corp-btn--primary">Discuss performance <i class="ri-arrow-right-line"></i></a><a href="#capabilities" class="btn btn-outline-light corp-btn corp-btn--glass">Explore capability</a></div></div><div class="col-lg-5"><div class="corp-cap-hero__visual" data-corp-reveal><img src="../assets/images/projects/corporate-process.png" alt="Operations team designing a practical implementation plan"><span><i class="ri-settings-5-line"></i>Process connected to management rhythm</span><b>04</b></div></div></div><div class="row g-0 corp-cap-outcomes" data-corp-stagger><div class="col-md-4"><i class="ri-flow-chart"></i><span><strong>Better flow</strong><small>Work designed around value.</small></span></div><div class="col-md-4"><i class="ri-customer-service-2-line"></i><span><strong>Better service</strong><small>Experience and efficiency aligned.</small></span></div><div class="col-md-4"><i class="ri-dashboard-3-line"></i><span><strong>Better control</strong><small>Performance visible every day.</small></span></div></div></div></section>
+<section class="corp-section corp-cap-intro"><div class="container"><div class="row g-5 align-items-center"><div class="col-lg-6"><div class="corp-cap-intro__image" data-corp-reveal><img src="../assets/images/projects/corporate-finance.png" alt="Operational leaders reviewing performance"><span>From process map to management routine</span></div></div><div class="col-lg-6"><div data-corp-reveal><p class="corp-kicker">Operations as a connected system</p><h2 class="corp-display split-title">Improve the work.<br><strong>Strengthen the rhythm.</strong></h2><p class="corp-cap-intro__lead">We connect process, capacity, service and management routines so improvement holds under real operating pressure.</p><ul class="corp-cap-checks"><li><i class="ri-check-line"></i>Processes shaped around customer value</li><li><i class="ri-check-line"></i>Capacity and demand made visible</li><li><i class="ri-check-line"></i>Measures connected to ownership</li><li><i class="ri-check-line"></i>Improvement embedded into daily work</li></ul></div></div></div></div></section>
+<section class="corp-section corp-cap-services" id="capabilities"><div class="container"><div class="row align-items-end g-4 corp-section-heading"><div class="col-lg-8"><p class="corp-kicker">Capability in practice</p><h2 class="corp-display split-title">Flow, service and performance.<br><strong>Improved together.</strong></h2></div><div class="col-lg-4 ms-lg-auto"><p>Sustainable performance comes from the operating system, not isolated efficiency projects.</p></div></div><div class="corp-cap-service-list" data-corp-stagger><article><b>01</b><i class="ri-flow-chart"></i><div><h3>Operating model and process</h3><p>Redesign work, interfaces and ownership around customer and business value.</p></div><span>Model · process · accountability</span></article><article><b>02</b><i class="ri-customer-service-line"></i><div><h3>Service and customer operations</h3><p>Improve journeys, capacity and service performance without shifting cost elsewhere.</p></div><span>Service · experience · capacity</span></article><article><b>03</b><i class="ri-truck-line"></i><div><h3>Supply chain and performance</h3><p>Connect planning, execution, measures and management routines across the value chain.</p></div><span>Planning · supply · performance</span></article></div></div></section>
+<section class="corp-section corp-cap-method"><div class="container"><div class="corp-cap-method__head" data-corp-reveal><p class="corp-kicker">How we move the work</p><h2 class="corp-display split-title">Diagnose the system.<br><strong>Improve the work.</strong></h2></div><div class="row g-0 corp-cap-method__steps" data-corp-stagger><div class="col-md-6 col-xl-3"><article><span>01</span><h3>Observe</h3><p>See work, demand and friction as they are.</p></article></div><div class="col-md-6 col-xl-3"><article><span>02</span><h3>Redesign</h3><p>Connect flow, roles and measures.</p></article></div><div class="col-md-6 col-xl-3"><article><span>03</span><h3>Prove</h3><p>Test changes in real operating conditions.</p></article></div><div class="col-md-6 col-xl-3"><article><span>04</span><h3>Scale</h3><p>Embed routines and expand with control.</p></article></div></div></div></section>
+<section class="corp-cap-related"><div class="container"><div class="row align-items-center g-4"><div class="col-lg-4"><p class="corp-kicker">Connect another capability</p><h2>Performance depends on connected choices.</h2></div><div class="col-lg-8"><div class="corp-cap-related__links"><a href="services-01.html"><span>01</span>Direction &amp; Finance<i class="ri-arrow-right-up-line"></i></a><a href="services-03.html"><span>03</span>Technology &amp; Data<i class="ri-arrow-right-up-line"></i></a><a href="services-05.html"><span>05</span>Risk &amp; Resilience<i class="ri-arrow-right-up-line"></i></a></div></div></div></div></section>
+<footer class="corp-footer">
+  <div class="corp-footer__ambient" aria-hidden="true"></div>
+  <div class="container">
+    <section
+      class="corp-footer__statement row g-0 align-items-end"
+      aria-labelledby="footer-statement-title"
+    >
+      <div class="col-lg-7" data-corp-reveal>
+        <span class="corp-footer__eyebrow"><i></i> Your next move</span>
+        <h2 id="footer-statement-title">
+          Make the next<br /><span>decision count.</span>
+        </h2>
+      </div>
+      <div class="col-lg-5" data-corp-reveal>
+        <p>
+          Bring us the decision. We will connect the right expertise and
+          delivery path around it.
+        </p>
+        <div class="corp-footer__statement-actions">
+          <a href="contact-us.html" class="corp-footer__primary-link"
+            >Shape a brief <i class="ri-arrow-right-up-line"></i
+          ></a>
+          <a href="tel:+12125550142" class="corp-footer__quiet-link"
+            ><i class="ri-phone-line"></i> +1 (212) 555-0142</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <div class="corp-footer__top row gy-5">
+      <div class="corp-footer__brand col-lg-4" data-corp-reveal>
+        <a
+          href="index.html"
+          class="corporate-wordmark corporate-wordmark--footer"
+          aria-label="Mentron home"
+          ><img
+            class="mentron-logo"
+            src="../assets/images/brand/mentron-logo-corporate-light.png"
+            alt="Mentron"
+            width="1847"
+            height="357"
+        /></a>
+        <p>
+          Connected expertise for leaders moving through consequential business
+          change.
+        </p>
+        <div class="corp-footer__social" aria-label="Social links">
+          <a href="javascript:void(0);" aria-label="LinkedIn"
+            ><i class="ri-linkedin-fill"></i
+          ></a>
+          <a href="javascript:void(0);" aria-label="X"
+            ><i class="ri-twitter-x-line"></i
+          ></a>
+          <a href="javascript:void(0);" aria-label="Instagram"
+            ><i class="ri-instagram-line"></i
+          ></a>
+          <a href="javascript:void(0);" aria-label="YouTube"
+            ><i class="ri-youtube-line"></i
+          ></a>
+        </div>
+      </div>
+
+      <div class="corp-footer__nav-grid col-lg-5" data-corp-reveal>
+        <nav class="row g-4" aria-label="Footer navigation">
+          <div class="corp-footer__column col-6">
+            <h3>Expertise</h3>
+            <ul>
+              <li><a href="services-01.html">Direction &amp; Finance</a></li>
+              <li><a href="services-02.html">Organization &amp; Change</a></li>
+              <li><a href="services-03.html">Technology &amp; Data</a></li>
+              <li><a href="services-04.html">Operations</a></li>
+              <li><a href="services-05.html">Risk &amp; Resilience</a></li>
+            </ul>
+          </div>
+          <div class="corp-footer__column col-6">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="team.html">Leadership</a></li>
+              <li><a href="client-partnership.html">Client partnerships</a></li>
+              <li><a href="testimonials.html">Testimonials</a></li>
+              <li><a href="careers.html">Careers</a></li>
+              <li><a href="pricing.html">Pricing</a></li>
+              <li><a href="faq.html">FAQs</a></li>
+              <li><a href="blog01.html">Journal</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <aside class="corp-footer__contact-card col-lg-3" data-corp-reveal>
+        <span>New York &middot; London</span>
+        <h3>Close to the decision.<br />Present for delivery.</h3>
+        <p>
+          Senior-led support across strategy, transformation and implementation.
+        </p>
+        <a href="contact-us.html"
+          >View contact details <i class="ri-arrow-right-line"></i
+        ></a>
+      </aside>
+    </div>
+
+    <div class="corp-footer__contact">
+      <div>
+        <span>Prefer to write?</span
+        ><small>New business and partnership enquiries</small>
+      </div>
+      <a href="mailto:hello@mentron.example"
+        ><span>hello@mentron.example</span><i class="ri-arrow-right-up-line"></i
+      ></a>
+    </div>
+
+    <div class="corp-footer__bottom">
+      <p>&copy; 2026 Mentron Advisory. All rights reserved.</p>
+      <span>Strategy &middot; Transformation &middot; Delivery</span>
+      <nav aria-label="Legal">
+        <a href="javascript:void(0);">Privacy</a
+        ><a href="javascript:void(0);">Terms</a
+        ><a href="javascript:void(0);">Cookies</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+</main></div></div></div></div><div class="offcanvas offcanvas-end" tabindex="-1" id="menu-bar-canvas">
+  <div class="canvas-wrapper">
+    <div class="offcanvas-body">
+      <button
+        type="button"
+        class="btn-close"
+        data-bs-dismiss="offcanvas"
+        aria-label="Close"
+      >
+        <i class="ri-close-large-line"></i>
+      </button>
+      <a href="index.html">
+        <img
+          src="../assets/images/brand/mentron-logo-corporate-light.png"
+          alt="Mentron"
+          width="1847"
+          height="357"
+          style="display: block; width: 185px; height: auto"
+        />
+      </a>
+      <div class="offcanvas-text">
+        <p class="mb-0">
+          Delivering tailored customer experiences that boost satisfaction and
+          loyalty.
+        </p>
+      </div>
+      <div>
+        <h3 class="fw-semibold fs-22 text-fixed-white mb-3">Contact Info</h3>
+        <div class="contact-menu">
+          <div class="contact-menu-item">
+            <span class="text-fixed-white op-7 d-block">Phone</span>
+            <a class="text-fixed-white fw-semibold" href="tel:10095447818"
+              >+91 (986) 785-8653</a
+            >
+          </div>
+          <div class="contact-menu-item">
+            <span class="text-fixed-white op-7 d-block">Email</span>
+            <a
+              class="text-fixed-white fw-semibold"
+              href="mailto:info@Mentron.com"
+              >info@mentron.com</a
+            >
+          </div>
+          <div class="contact-menu-item">
+            <span class="text-fixed-white op-7 d-block">Location</span>
+            <div class="text-fixed-white fw-semibold">
+              993 Renner Burg, San Francisco, CA
+            </div>
+          </div>
+          <div class="contact-menu-item">
+            <span class="text-fixed-white op-7 d-block">Working Hours</span>
+            <div class="text-fixed-white fw-semibold">
+              Mon - Fri : 9am - 6pm
+            </div>
+          </div>
+        </div>
+        <h3 class="fw-semibold fs-22 text-fixed-white mb-3">Search Now!</h3>
+        <div class="search-input-group mb-5">
+          <input
+            class="form-control"
+            placeholder="Search for anything..."
+            type="text"
+          />
+          <button class="btn bg-transparent border-0">
+            <i class="fe fe-search text-dark d-none d-md-block"></i>
+          </button>
+        </div>
+        <div class="social-wrapper">
+          <h3 class="fw-semibold fs-22 text-fixed-white mb-0">Follow Us :</h3>
+          <div class="social-links">
+            <ul class="ps-0 mt-4">
+              <li>
+                <a href="https://www.facebook.com/" target="_blank"
+                  ><i class="ri-facebook-circle-fill"></i
+                ></a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/" target="_blank"
+                  ><i class="ri-instagram-fill"></i
+                ></a>
+              </li>
+              <li>
+                <a href="https://x.com/" target="_blank"
+                  ><i class="ri-twitter-x-fill"></i
+                ></a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/" target="_blank"
+                  ><i class="ri-linkedin-box-fill"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div
+  class="offcanvas offcanvas-top"
+  tabindex="-1"
+  id="search-canvas"
+  data-bs-backdrop="false"
+  aria-labelledby="search-canvasLabel"
+  aria-modal="true"
+  role="dialog"
+>
+  <div class="offcanvas-body">
+    <div class="headersearch_form">
+      <form action="#">
+        <div class="headersearch_input">
+          <div class="search-box">
+            <input
+              class="search-form-input form-control"
+              type="text"
+              placeholder="Enter here to search..."
+              required=""
+            />
+            <button
+              type="submit"
+              class="btn bg-transparent border-0 serach-btn"
+            >
+              <i class="ri-search-line"></i>
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+<!-- Bootstrap js -->
+<script src="../assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+<!-- Popper JS -->
+<script src="../assets/libs/@popperjs/core/umd/popper.min.js"></script>
+
+<script src="../assets/libs/gsap/gsap.min.js"></script>
+<script src="../assets/libs/gsap/SplitText.min.js"></script>
+<script src="../assets/libs/gsap/ScrollTrigger.min.js"></script>
+<script src="../assets/libs/wowjs/wow.min.js"></script>
+
+<!-- Defaultmenu JS -->
+<script src="../assets/js/defaultmenu.js"></script>
+
+<!-- Accept-cookie JS -->
+<!-- <script src="../assets/js/cookies.js"></script> -->
+
+<!-- Simonwep-picker JS -->
+<script src="../assets/libs/@simonwep/pickr/pickr.es5.min.js"></script>
+<script src="../assets/js/picker.js"></script>
+
+<!-- Custom-switcher JS -->
+<script src="../assets/js/custom-switcher.js"></script>
+<script src="../assets/libs/gsap/ScrollSmoother.min.js"></script><script src="../assets/libs/gsap/ScrollToPlugin.min.js"></script><script src="../assets/js/sticky.js"></script><script src="../assets/js/index.js"></script><script src="../assets/js/corporate-theme.js"></script><script src="../assets/js/corporate-home.js"></script></body></html>

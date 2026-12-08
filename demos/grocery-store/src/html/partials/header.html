@@ -1,0 +1,42 @@
+<header class="market-header">
+  <div class="market-container market-header-top">
+    <!-- include market-brand.html"-->
+    <form id="market-search" role="search" action="shop.html#shop">
+      <label for="grocery-search" class="visually-hidden"
+        >Search groceries</label
+      ><input
+        id="grocery-search"
+        name="q"
+        type="search"
+        placeholder="Search groceries"
+      /><button type="submit" aria-label="Search">
+        <i class="ri-search-line" aria-hidden="true"></i>
+      </button>
+    </form>
+    <div class="market-header-actions">
+      <a href="wishlist.html" aria-label="Wishlist"
+        ><i class="ri-heart-line" aria-hidden="true"></i>
+        <span class="market-action-label">Wishlist</span>
+        <span id="wish-count">0</span></a
+      >
+      <a href="cart.html" aria-label="Cart"
+        ><i class="ri-shopping-basket-2-line" aria-hidden="true"></i>
+        <span class="market-action-label">Cart</span>
+        <span id="cart-count">0</span></a
+      >
+    </div>
+  </div>
+  <nav class="market-nav" aria-label="Store navigation">
+    <div class="market-container">
+      <div class="market-nav-group">
+        <a href="shop.html">Shop</a><a href="categories.html">Categories</a
+        ><a href="shop.html?category=deals">Sale</a
+        ><a href="about.html">About</a>
+      </div>
+      <a class="market-nav-support" href="index.html#help"
+        ><i class="ri-customer-service-2-line" aria-hidden="true"></i>
+        <span>Help &amp; FAQs</span></a
+      >
+    </div>
+  </nav>
+</header>

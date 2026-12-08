@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "lapland",
+    "name": "Lapland",
+    "country": "Finland",
+    "region": "Arctic north",
+    "category": "WINTER / 7 NIGHTS",
+    "image": "lapland.png",
+    "imageAlt": "Snow-covered Lapland forest beneath the northern sky",
+    "eyebrow": "A QUIETER KIND OF WINTER",
+    "lead": "Follow the hush of the Arctic: snow-dusted forests, fireside stays and nights that might just glow green.",
+    "duration": "7 nights",
+    "bestTime": "December–March",
+    "price": "$2,850",
+    "intro": "Lapland asks you to slow down. Spend bright winter days moving through silent pine woods, then return to a warm cabin as the sky deepens into blue. We balance the iconic moments with enough stillness to make them yours.",
+    "highlights": [
+      {"title":"Chase the northern lights","text":"A private guide reads the forecast and finds a dark-sky place away from the crowds."},
+      {"title":"Move at snow pace","text":"Choose a gentle husky-led trail, a snowshoe walk or a day with nowhere to be."},
+      {"title":"Stay somewhere soulful","text":"A timber cabin, a sauna and a table set with the flavours of the north."}
+    ],
+    "related": ["santorini", "kyoto", "bali"]
+  },
+  {
+    "slug": "paris",
+    "name": "Paris",
+    "country": "France",
+    "region": "Western Europe",
+    "category": "CITY / 5 NIGHTS",
+    "image": "paris.png",
+    "imageAlt": "Paris rooftops and the Eiffel Tower in warm evening light",
+    "eyebrow": "A CITY WITH ROOM TO WANDER",
+    "lead": "Find your own Paris in the small rituals: a market morning, a long lunch and one more turn down a quiet street.",
+    "duration": "5 nights",
+    "bestTime": "April–June · September–October",
+    "price": "$2,150",
+    "intro": "Paris is best experienced between the landmarks. We shape a stay around the neighbourhoods, galleries and tables that suit you, with time left open for the discoveries that no itinerary can predict.",
+    "highlights": [
+      {"title":"A neighbourhood first","text":"Stay in a walkable quarter chosen for your pace, from the Marais to Saint-Germain."},
+      {"title":"See beyond the queue","text":"Private introductions to art, architecture and the stories behind the city."},
+      {"title":"Leave room for lunch","text":"A short list of trusted tables, bakeries and wine bars worth finding."}
+    ],
+    "related": ["new-york", "santorini", "lapland"]
+  },
+  {
+    "slug": "new-york",
+    "name": "New York",
+    "country": "United States",
+    "region": "North America",
+    "category": "CITY / 4 NIGHTS",
+    "image": "new-york.png",
+    "imageAlt": "New York skyline glowing at golden hour",
+    "eyebrow": "THE CITY, ON YOUR FREQUENCY",
+    "lead": "A few good anchors, a table you will remember and the freedom to let each neighbourhood set the pace.",
+    "duration": "4 nights",
+    "bestTime": "April–June · September–November",
+    "price": "$2,780",
+    "intro": "New York rewards curiosity. We make the scale feel manageable with a well-placed stay, local recommendations and thoughtful pacing, so the days feel full without becoming a checklist.",
+    "highlights": [
+      {"title":"Choose your corner","text":"A considered hotel base close to the neighbourhoods you want to explore."},
+      {"title":"Meet the makers","text":"Independent galleries, design studios and food spots with a point of view."},
+      {"title":"See the skyline differently","text":"A golden-hour harbour ride or a quieter rooftop above the avenues."}
+    ],
+    "related": ["paris", "kyoto", "bali"]
+  },
+  {
+    "slug": "kyoto",
+    "name": "Kyoto & Fuji",
+    "country": "Japan",
+    "region": "East Asia",
+    "category": "CULTURE / 10 NIGHTS",
+    "image": "japan.png",
+    "imageAlt": "A traditional Japanese pagoda framed by Mount Fuji and blossoms",
+    "eyebrow": "A JOURNEY IN TWO RHYTHMS",
+    "lead": "Begin with Kyoto’s quiet lanes and temple gardens, then trade the city for mountain air beneath Mount Fuji.",
+    "duration": "10 nights",
+    "bestTime": "March–May · October–November",
+    "price": "$3,450",
+    "intro": "This is a journey for noticing. A private guide opens the door to Kyoto’s craft and culture, while a few unhurried days near Fuji give the landscape time to take over.",
+    "highlights": [
+      {"title":"Kyoto before the crowds","text":"Early access to temple paths and a guide who knows when to linger."},
+      {"title":"A craft-led afternoon","text":"Meet an artisan and understand the care behind a local tradition."},
+      {"title":"A slower view of Fuji","text":"Onsen time, lake paths and a stay selected for the mountain outlook."}
+    ],
+    "related": ["bali", "paris", "lapland"]
+  },
+  {
+    "slug": "santorini",
+    "name": "Santorini",
+    "country": "Greece",
+    "region": "Aegean islands",
+    "category": "ISLAND / 6 NIGHTS",
+    "image": "santorini.png",
+    "imageAlt": "Whitewashed Santorini homes above the deep blue Aegean Sea",
+    "eyebrow": "THE AEGEAN, AT YOUR OWN PACE",
+    "lead": "Trade the busy hours for caldera walks, hidden coves and the long, warm light that settles over the island.",
+    "duration": "6 nights",
+    "bestTime": "May–June · September–October",
+    "price": "$2,490",
+    "intro": "Santorini can be more than a view. We find a quieter base, bring you to the island’s lesser-known corners and leave generous space for the simple pleasure of being by the water.",
+    "highlights": [
+      {"title":"A quieter place to stay","text":"A small design-led hideaway chosen for the view, not the crowds."},
+      {"title":"Follow the island paths","text":"A local-led walk between villages, vineyards and volcanic coastline."},
+      {"title":"Dinner as the light changes","text":"A table worth the evening, with time to arrive slowly."}
+    ],
+    "related": ["bali", "maldives", "paris"]
+  },
+  {
+    "slug": "bali",
+    "name": "Bali",
+    "country": "Indonesia",
+    "region": "Southeast Asia",
+    "category": "ISLAND / 8 NIGHTS",
+    "image": "bali.png",
+    "imageAlt": "A Balinese temple beside a still mountain lake",
+    "eyebrow": "BALI, BEYOND THE SHORE",
+    "lead": "Move from green highlands to a coast that feels like your own, with room for ceremony, craft and quiet.",
+    "duration": "8 nights",
+    "bestTime": "May–October",
+    "price": "$2,390",
+    "intro": "Bali changes from one valley to the next. We pair a calm inland retreat with a coastal stay, connecting the journey through local hosts, thoughtful transfers and days that are not overplanned.",
+    "highlights": [
+      {"title":"Wake in the highlands","text":"A garden retreat near rice terraces, water temples and village life."},
+      {"title":"Meet local makers","text":"A personal introduction to craft, food and the island’s living traditions."},
+      {"title":"End near the water","text":"A few slow days by the sea with a beach that suits your kind of quiet."}
+    ],
+    "related": ["santorini", "maldives", "kyoto"]
+  },
+  {
+    "slug": "sahara",
+    "name": "Sahara",
+    "country": "Morocco",
+    "region": "North Africa",
+    "category": "DESERT / 5 NIGHTS",
+    "image": "sahara.png",
+    "imageAlt": "The last light of day falling across Moroccan desert dunes",
+    "eyebrow": "LET THE DESERT SET THE PACE",
+    "lead": "Cross the changing colours of the dunes, share mint tea beneath an open sky and sleep far from the noise.",
+    "duration": "5 nights",
+    "bestTime": "October–April",
+    "price": "$1,590",
+    "intro": "The Sahara is a landscape that asks for attention. A trusted local team, comfortable desert camp and unhurried route bring the journey closer to the people and places that make it memorable.",
+    "highlights": [
+      {"title":"Take the scenic route","text":"Travel through mountain towns and oasis communities with a local driver."},
+      {"title":"An evening under the stars","text":"A small desert camp, a warm meal and a sky with nothing in the way."},
+      {"title":"Welcome the morning","text":"Watch first light over the dunes before the day begins to warm."}
+    ],
+    "related": ["lapland", "bali", "paris"]
+  },
+  {
+    "slug": "maldives",
+    "name": "Maldives",
+    "country": "Indian Ocean",
+    "region": "South Asia",
+    "category": "ISLAND / 6 NIGHTS",
+    "image": "maldives.png",
+    "imageAlt": "A quiet overwater escape above clear turquoise water in the Maldives",
+    "eyebrow": "TIME, WITH NOTHING TO PROVE",
+    "lead": "Clear water, easy mornings and the rare luxury of a day with no plan at all.",
+    "duration": "6 nights",
+    "bestTime": "November–April",
+    "price": "$3,290",
+    "intro": "The right island makes all the difference. We match the stay to what matters to you, from house-reef snorkelling and thoughtful food to privacy, family-friendly space or a little of each.",
+    "highlights": [
+      {"title":"Find your kind of island","text":"A small selection matched to your style, travel dates and priorities."},
+      {"title":"Step into the lagoon","text":"Snorkelling, sailing or simply watching the colours change from the shore."},
+      {"title":"Keep the day open","text":"A light touch itinerary with only the experiences you truly want."}
+    ],
+    "related": ["santorini", "bali", "lapland"]
+  }
+]

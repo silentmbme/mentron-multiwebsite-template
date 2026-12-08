@@ -1,0 +1,21 @@
+:root {
+  --tr-ink: #10243c;
+  --tr-muted: #64748b;
+  --tr-blue: #3578f6;
+  --tr-blue-dark: #1454c8;
+  --tr-sky: #eef6ff;
+  --tr-paper: #ffffff;
+  --tr-line: #dce7f3;
+  --tr-mint: #dff5ed;
+  --tr-display:
+    Inter Local,
+    Arial Narrow,
+    Arial,
+    sans-serif;
+  --tr-body:
+    Inter Local,
+    Inter,
+    Arial,
+    sans-serif;
+}
+/*# sourceMappingURL=variables.css.map */

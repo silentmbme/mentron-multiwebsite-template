@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": [":root {\n  --fit-ink: #171714;\n  --fit-muted: #55534e;\n  --fit-paper: #faf9f6;\n  --fit-stone: #ebe6dd;\n  --fit-line: #dedbd4;\n  --fit-font: \"Inter\", Arial, sans-serif;\n  --fit-display: \"Bahnschrift Condensed\", \"Arial Narrow\", \"Inter\", sans-serif;\n}\n"],
+  "mappings": "AAAA;AACE,aAAA;AACA,eAAA;AACA,eAAA;AACA,eAAA;AACA,cAAA;AACA;IAAA,OAAA;IAAA,KAAA;IAAA;AACA;IAAA,uBAAA;IAAA,cAAA;IAAA,OAAA;IAAA;;",
+  "names": []
+}

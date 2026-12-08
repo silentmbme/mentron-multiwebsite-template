@@ -1,0 +1,37 @@
+:root {
+  --ai-ink: #0c0b12;
+  --ai-ink-soft: #3e3848;
+  --ai-muted: #736d79;
+  --ai-line: #e2dce7;
+  --ai-paper: #ffffff;
+  --ai-paper-soft: #f4f4f7;
+  --ai-lilac: #f0e5fa;
+  --ai-night: #07040f;
+  --ai-night-2: #12081e;
+  --ai-night-3: #22102e;
+  --ai-white: #f8f8ff;
+  --ai-accent: #8e21e7;
+  --ai-accent-rgb:
+    142,
+    33,
+    231;
+  --ai-accent-2: #e51dff;
+  --ai-accent-text: #7420bf;
+  --ai-accent-gradient:
+    linear-gradient(
+      
+      110deg,
+      var(--ai-accent),
+      var(--ai-accent-2) );
+  --ai-accent-soft: color-mix(in srgb, var(--ai-accent) 10%, white);
+  --ai-accent-light: #e8b5ff;
+  --ai-accent-border: color-mix(in srgb, var(--ai-accent) 28%, white);
+  --ai-cyan: #54e8ff;
+  --ai-heading: "Manrope", sans-serif;
+  --ai-body: "Inter", sans-serif;
+  --ai-radius: 18px;
+  --ai-radius-sm: 11px;
+  --ai-section: clamp(6.5rem, 9vw, 9.5rem);
+  --ai-shadow: 0 30px 90px rgba(8, 10, 23, 0.12);
+}
+/*# sourceMappingURL=variables.css.map */

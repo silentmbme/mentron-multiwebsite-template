@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": ["$cn-ink: #162d29;\n$cn-muted: #64736d;\n$cn-green: #174d45;\n$cn-green-deep: #103b35;\n$cn-lime: #d7ee72;\n$cn-sage: #edf3e8;\n$cn-cream: #faf9f4;\n$cn-paper: #ffffff;\n$cn-line: #dce4db;\n$cn-orange: #e99358;\n$cn-body: \"Inter Local\", Inter, Arial, sans-serif;\n\n:root {\n  --cn-ink: #{$cn-ink};\n  --cn-muted: #{$cn-muted};\n  --cn-green: #{$cn-green};\n  --cn-green-deep: #{$cn-green-deep};\n  --cn-lime: #{$cn-lime};\n  --cn-sage: #{$cn-sage};\n  --cn-cream: #{$cn-cream};\n  --cn-paper: #{$cn-paper};\n  --cn-line: #{$cn-line};\n  --cn-orange: #{$cn-orange};\n  --cn-body: #{$cn-body};\n}\n"],
+  "mappings": "AAYA;AACE,YAAA;AACA,cAAA;AACA,cAAA;AACA,mBAAA;AACA,aAAA;AACA,aAAA;AACA,cAAA;AACA,cAAA;AACA,aAAA;AACA,eAAA;AACA;IAAA,MAAA,KAAA;IAAA,KAAA;IAAA,KAAA;IAAA;;",
+  "names": []
+}

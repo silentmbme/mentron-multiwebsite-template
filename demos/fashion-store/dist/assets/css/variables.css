@@ -1,0 +1,22 @@
+:root {
+  --fs-cream: #eff3ef;
+  --fs-paper: #fcfdfb;
+  --fs-sand: #e4ebe5;
+  --fs-ink: #182520;
+  --fs-muted: #65736b;
+  --fs-line: #d6e1d9;
+  --fs-brass: #3d7258;
+  --fs-brass-light: #9cbfa5;
+  --fs-night: #12201a;
+  --fs-body:
+    DM Sans,
+    Inter Local,
+    Arial,
+    sans-serif;
+  --fs-display:
+    Playfair Display,
+    Bodoni MT,
+    Georgia,
+    serif;
+}
+/*# sourceMappingURL=variables.css.map */

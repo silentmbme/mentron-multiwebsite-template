@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Contact Mentron Fitness | Visit the Studio</title>
+    <meta
+      name="description"
+      content="Get in touch with Mentron Fitness about classes, first visits and studio membership."
+    />
+    <!-- include mainhead.html"-->
+  </head>
+  <body id="top">
+    <a class="fit-skip" href="#main">Skip to content</a>
+    <!-- include header.html"-->
+    <main id="main" class="fit-contact-page">
+      <section
+        class="fit-contact-hero fit-container"
+        aria-labelledby="contact-title"
+        data-reveal
+      >
+        <div>
+          <p class="fit-kicker">
+            <i class="ri-chat-smile-3-line" aria-hidden="true"></i> Real people,
+            happy to help
+          </p>
+          <h1 id="contact-title">Let’s make your <em>next move easy.</em></h1>
+          <p>
+            Questions about your first class, a membership or finding the right
+            format? Drop us a note or come say hello at the studio.
+          </p>
+          <a class="fit-contact-email" href="mailto:hello@mentron.fit"
+            ><i class="ri-mail-line" aria-hidden="true"></i> hello@mentron.fit
+            <i class="ri-arrow-up-right-line" aria-hidden="true"></i
+          ></a>
+        </div>
+        <div class="fit-contact-mark" aria-hidden="true">LET’S<br />TALK</div>
+      </section>
+
+      <section
+        class="fit-container fit-contact-main"
+        aria-label="Contact information and message form"
+      >
+        <div class="fit-contact-details" data-reveal>
+          <div class="fit-contact-info-card">
+            <p class="fit-kicker">Come by</p>
+            <h2>Your neighborhood training floor.</h2>
+            <address>18 Mercer Street<br />New York, NY 10013</address>
+            <a
+              class="fit-text-link"
+              href="https://maps.google.com/?q=18+Mercer+Street+New+York+NY+10013"
+              target="_blank"
+              rel="noreferrer"
+              >Get directions
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+            ></a>
+          </div>
+          <div class="fit-contact-map">
+            <iframe
+              title="Map to Mentron Fitness at 18 Mercer Street, New York"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-74.005%2C40.718%2C-73.993%2C40.727&amp;layer=mapnik&amp;marker=40.7235%2C-73.9995"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <a
+              href="https://maps.google.com/?q=18+Mercer+Street+New+York+NY+10013"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Open Mentron Fitness directions in Google Maps"
+              ><i class="ri-arrow-up-right-line" aria-hidden="true"></i
+            ></a>
+          </div>
+          <div class="fit-contact-meta">
+            <article>
+              <i class="ri-time-line" aria-hidden="true"></i>
+              <div>
+                <strong>Studio hours</strong>
+                <p>Mon–Fri · 6:00 am–8:00 pm<br />Saturday · 8:00 am–1:00 pm</p>
+              </div>
+            </article>
+            <article>
+              <i class="ri-phone-line" aria-hidden="true"></i>
+              <div>
+                <strong>Call the front desk</strong>
+                <p>
+                  <a href="tel:+12125550184">(212) 555-0184</a><br />We usually
+                  reply within one business day.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="fit-contact-form-wrap" data-reveal>
+          <div class="fit-contact-form-heading">
+            <p class="fit-kicker">Send us a note</p>
+            <h2>What can we help with?</h2>
+            <p>
+              Share a little context and our studio team will point you in the
+              right direction.
+            </p>
+          </div>
+          <form class="fit-contact-form" data-contact-form>
+            <div class="fit-contact-fields">
+              <div>
+                <label for="fit-contact-name">Your name</label
+                ><input
+                  class="form-control"
+                  id="fit-contact-name"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="Jordan Lee"
+                  required
+                />
+              </div>
+              <div>
+                <label for="fit-contact-email">Email address</label
+                ><input
+                  class="form-control"
+                  id="fit-contact-email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+              <div>
+                <label for="fit-contact-topic">I’m asking about</label
+                ><select
+                  class="form-select"
+                  id="fit-contact-topic"
+                  name="topic"
+                  required
+                >
+                  <option value="" selected disabled>Choose a topic</option>
+                  <option>Trying a first class</option>
+                  <option>Class formats and schedule</option>
+                  <option>Membership options</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div>
+                <label for="fit-contact-timing"
+                  >Best time to reach you <span>(optional)</span></label
+                ><select
+                  class="form-select"
+                  id="fit-contact-timing"
+                  name="timing"
+                >
+                  <option>Any time</option>
+                  <option>Morning</option>
+                  <option>Afternoon</option>
+                  <option>Evening</option>
+                </select>
+              </div>
+              <div class="fit-contact-message">
+                <label for="fit-contact-message">Your message</label
+                ><textarea
+                  class="form-control"
+                  id="fit-contact-message"
+                  name="message"
+                  rows="5"
+                  maxlength="1200"
+                  placeholder="Tell us what you’d like to know…"
+                  required
+                ></textarea>
+              </div>
+            </div>
+            <button class="fit-button" type="submit">
+              Send your note
+              <i class="ri-arrow-right-line" aria-hidden="true"></i>
+            </button>
+            <p
+              class="fit-contact-status"
+              data-contact-status
+              role="status"
+              aria-live="polite"
+            ></p>
+            <small>This is a local demo form. No message will be sent.</small>
+          </form>
+        </div>
+      </section>
+
+      <section class="fit-container fit-contact-next" data-reveal>
+        <div>
+          <p class="fit-kicker">Want to get moving?</p>
+          <h2>Pick a class, and we’ll take it from there.</h2>
+        </div>
+        <a class="fit-button fit-light" href="schedule.html"
+          >Explore the schedule
+          <i class="ri-arrow-right-line" aria-hidden="true"></i
+        ></a>
+      </section>
+    </main>
+    <!-- include footer.html"-->
+  </body>
+</html>

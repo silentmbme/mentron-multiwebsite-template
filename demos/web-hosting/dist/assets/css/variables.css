@@ -1,0 +1,21 @@
+:root {
+  --wh-night: #101b17;
+  --wh-night-2: #17251f;
+  --wh-ink: #19241e;
+  --wh-muted: #718078;
+  --wh-paper: #f5f7ed;
+  --wh-white: #fff;
+  --wh-line: rgba(17, 40, 29, 0.13);
+  --wh-lime: #c5f322;
+  --wh-green: #1d6247;
+  --wh-display:
+    "Barlow Condensed",
+    Impact,
+    sans-serif;
+  --wh-body:
+    "DM Sans",
+    Arial,
+    sans-serif;
+  --wh-shell: 1420px;
+}
+/*# sourceMappingURL=variables.css.map */

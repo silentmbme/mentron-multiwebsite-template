@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    
+    
+    <meta charset="utf-8" /><meta
+  name="viewport"
+  content="width=device-width,initial-scale=1"
+/><link
+  rel="icon"
+  type="image/svg+xml"
+  href="../assets/images/brand/mentron-favicon.svg"
+/><link
+  href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap"
+  rel="stylesheet"
+/><link
+  rel="stylesheet"
+  href="../assets/libs/bootstrap/css/bootstrap.min.css"
+/><link rel="stylesheet" href="../assets/css/icons.css" /><link
+  rel="stylesheet"
+  href="../assets/css/styles.css"
+/>
+<script
+  defer
+  src="../assets/libs/bootstrap/js/bootstrap.bundle.min.js"
+></script>
+<script defer src="../assets/libs/gsap/gsap.min.js"></script>
+<script defer src="../assets/libs/gsap/ScrollTrigger.min.js"></script>
+<script defer src="../assets/js/hotel.js"></script>
+<script defer src="../assets/js/hotel-motion.js"></script>
+
+    <script src="../assets/js/hotel-rooms.js" defer></script>
+  <title>Rooms & Suites | Mentron Hotel</title>
+    <meta name="description" content="Find your favourite retreat at Mentron. Explore considered rooms and spacious suites, compare comforts and plan an unhurried stay." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Rooms &amp; Suites | Mentron Hotel" />
+    <meta property="og:description" content="Find your favourite retreat at Mentron. Explore considered rooms and spacious suites, compare comforts and plan an unhurried stay." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mentron Hotel" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Rooms &amp; Suites | Mentron Hotel" />
+    <meta name="twitter:description" content="Find your favourite retreat at Mentron. Explore considered rooms and spacious suites, compare comforts and plan an unhurried stay." />
+  </head>
+  <body id="top" class="hotel-rooms">
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="site">
+      <header class="hotel-header navbar navbar-expand-lg">
+  <a href="index.html" aria-label="Mentron hotel home"
+    ><img
+      class="logo"
+      src="../assets/images/mentron-logo.png"
+      alt="Mentron" /></a
+  ><button
+    class="navbar-toggler"
+    data-bs-toggle="collapse"
+    data-bs-target="#navigation"
+    aria-controls="navigation"
+    aria-expanded="false"
+    aria-label="Open navigation"
+  >
+    <i class="ri-menu-line"></i>
+  </button>
+  <nav id="navigation" class="collapse navbar-collapse">
+    <a href="about.html">About</a><a href="rooms.html">Rooms</a
+    ><a href="services.html">Services</a
+    ><a href="eat-and-drink.html">Eat &amp; Drink</a
+    ><a href="journal.html">Journal</a><a href="contact.html">Contact</a
+    ><a class="button" href="index.html#booking">Book your stay</a>
+  </nav>
+</header>
+
+      <main id="main">
+        <section
+          class="hero about-hero rooms-hero"
+          aria-labelledby="rooms-title"
+        >
+          <img
+            src="../assets/images/room-courtyard.png"
+            alt="Ivory king bed and a reading chair beside a courtyard window"
+            fetchpriority="high"
+            width="1536"
+            height="1024"
+          />
+          <div class="hero-panel">
+            <span class="eyebrow">Rooms & suites</span>
+            <h1 id="rooms-title">
+              Close the door.<br /><em>Leave the hurry.</em>
+            </h1>
+            <p>
+              Soft mornings, thoughtful comforts and a space that feels entirely
+              yours.
+            </p>
+            <a class="button white" href="#room-collection"
+              >Find your room
+              <i class="ri-arrow-down-line" aria-hidden="true"></i
+            ></a>
+          </div>
+          <span class="about-hero__caption"
+            >Three ways to settle in. One warm welcome.</span
+          >
+        </section>
+
+        <section
+          class="section container"
+          id="room-collection"
+          aria-labelledby="collection-title"
+        >
+          <div class="row g-4 align-items-end mb-4">
+            <div class="col-lg-7" data-room-reveal>
+              <span class="eyebrow">Choose your own pace</span>
+              <h2 id="collection-title">
+                A room for your<br />kind of escape.
+              </h2>
+            </div>
+            <div class="col-lg-5" data-room-reveal>
+              <p>
+                From a cosy city hideaway to a suite with space to linger. Find
+                the details that matter to you.
+              </p>
+              <span class="room-demo-note"
+                >Concept rooms and indicative nightly rates.</span
+              >
+            </div>
+          </div>
+          <div class="room-toolbar">
+            <div class="room-filters" role="group" aria-label="Room type">
+              <button
+                class="is-active"
+                type="button"
+                data-filter="all"
+                aria-pressed="true"
+              >
+                All stays
+              </button>
+              <button type="button" data-filter="room" aria-pressed="false">
+                Rooms
+              </button>
+              <button type="button" data-filter="suite" aria-pressed="false">
+                Suites
+              </button>
+            </div>
+            <div class="room-toolbar__selects">
+              <label
+                >Guests<select id="room-guests">
+                  <option value="1">Any party size</option>
+                  <option value="2">2 guests</option>
+                  <option value="3">3 guests</option>
+                  <option value="4">4 guests</option>
+                </select></label
+              >
+              <label
+                >Sort by<select id="room-sort">
+                  <option value="featured">Featured</option>
+                  <option value="price">Price: low to high</option>
+                  <option value="space">Most space</option>
+                </select></label
+              >
+            </div>
+          </div>
+          <p
+            class="room-result-count"
+            id="room-result-count"
+            role="status"
+            aria-live="polite"
+          >
+            3 stays to explore
+          </p>
+          <div class="room-list" id="room-list">
+            <article
+              class="room-listing"
+              id="courtyard"
+              data-kind="room"
+              data-capacity="2"
+              data-price="245"
+              data-area="32"
+              data-order="0"
+            >
+              <div class="room-listing__photo">
+                <img
+                  src="../assets/images/room-courtyard.png"
+                  alt="The Courtyard Room with a king bed and garden-facing window"
+                  loading="lazy"
+                  width="1536"
+                  height="1024"
+                /><span>01 / A quieter outlook</span
+                ><button
+                  type="button"
+                  data-preview="courtyard"
+                  aria-label="Preview The Courtyard Room"
+                >
+                  <i class="ri-expand-diagonal-line" aria-hidden="true"></i>
+                </button>
+              </div>
+              <div class="room-listing__body">
+                <span class="eyebrow">A peaceful favourite</span>
+                <h3>The Courtyard Room</h3>
+                <p>
+                  Morning light, warm natural textures and a reading corner
+                  overlooking the greenery. Your little pause in the city.
+                </p>
+                <ul class="room-facts">
+                  <li>
+                    <i class="ri-hotel-bed-line" aria-hidden="true"></i> King
+                    bed
+                  </li>
+                  <li>
+                    <i class="ri-group-line" aria-hidden="true"></i> 2 guests
+                  </li>
+                  <li>
+                    <i class="ri-ruler-line" aria-hidden="true"></i> 32 m²
+                  </li>
+                </ul>
+                <div class="room-listing__bottom">
+                  <p>
+                    <strong>£245</strong><span> / night · example rate</span>
+                  </p>
+                  <button type="button" class="button" data-preview="courtyard">
+                    Explore room
+                    <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article
+              class="room-listing"
+              id="residence"
+              data-kind="suite"
+              data-capacity="4"
+              data-price="395"
+              data-area="58"
+              data-order="1"
+            >
+              <div class="room-listing__photo">
+                <img
+                  src="../assets/images/room-residence.png"
+                  alt="The Residence Suite with a king bed and generous lounge area"
+                  loading="lazy"
+                  width="1536"
+                  height="1024"
+                /><span>02 / A little more room</span
+                ><button
+                  type="button"
+                  data-preview="residence"
+                  aria-label="Preview The Residence Suite"
+                >
+                  <i class="ri-expand-diagonal-line" aria-hidden="true"></i>
+                </button>
+              </div>
+              <div class="room-listing__body">
+                <span class="eyebrow">Make yourself at home</span>
+                <h3>The Residence Suite</h3>
+                <p>
+                  A generous sitting area, a beautifully made bed and space to
+                  share. For longer stays and the pleasure of doing less.
+                </p>
+                <ul class="room-facts">
+                  <li>
+                    <i class="ri-hotel-bed-line" aria-hidden="true"></i> King +
+                    sofa bed
+                  </li>
+                  <li>
+                    <i class="ri-group-line" aria-hidden="true"></i> 4 guests
+                  </li>
+                  <li>
+                    <i class="ri-ruler-line" aria-hidden="true"></i> 58 m²
+                  </li>
+                </ul>
+                <div class="room-listing__bottom">
+                  <p>
+                    <strong>£395</strong><span> / night · example rate</span>
+                  </p>
+                  <button type="button" class="button" data-preview="residence">
+                    Explore suite
+                    <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article
+              class="room-listing"
+              id="cosy"
+              data-kind="room"
+              data-capacity="2"
+              data-price="185"
+              data-area="24"
+              data-order="2"
+            >
+              <div class="room-listing__photo">
+                <img
+                  src="../assets/images/room-cosy.png"
+                  alt="The Cosy Retreat with walnut panelling and a comfortable double bed"
+                  loading="lazy"
+                  width="1536"
+                  height="1024"
+                /><span>03 / Small, beautifully considered</span
+                ><button
+                  type="button"
+                  data-preview="cosy"
+                  aria-label="Preview The Cosy Retreat"
+                >
+                  <i class="ri-expand-diagonal-line" aria-hidden="true"></i>
+                </button>
+              </div>
+              <div class="room-listing__body">
+                <span class="eyebrow">Your city hideaway</span>
+                <h3>The Cosy Retreat</h3>
+                <p>
+                  Rich walnut, soft linen and everything you need within easy
+                  reach. An intimate retreat after a day of discovery.
+                </p>
+                <ul class="room-facts">
+                  <li>
+                    <i class="ri-hotel-bed-line" aria-hidden="true"></i> Double
+                    bed
+                  </li>
+                  <li>
+                    <i class="ri-group-line" aria-hidden="true"></i> 2 guests
+                  </li>
+                  <li>
+                    <i class="ri-ruler-line" aria-hidden="true"></i> 24 m²
+                  </li>
+                </ul>
+                <div class="room-listing__bottom">
+                  <p>
+                    <strong>£185</strong><span> / night · example rate</span>
+                  </p>
+                  <button type="button" class="button" data-preview="cosy">
+                    Explore room
+                    <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="room-empty" id="room-empty" hidden>
+            <i class="ri-search-line" aria-hidden="true"></i>
+            <h3>A little more space?</h3>
+            <p>
+              No rooms match those choices. Try a suite or reset your filters.
+            </p>
+            <button class="button" type="button" id="room-reset">
+              Show all stays
+            </button>
+          </div>
+        </section>
+
+        <section class="section about-values">
+          <div class="container">
+            <div class="row g-4 align-items-end mb-4">
+              <div class="col-lg-7" data-room-reveal>
+                <span class="eyebrow">Part of every stay</span>
+                <h2>Comfort is in<br />the little things.</h2>
+              </div>
+              <div class="col-lg-5" data-room-reveal>
+                <p>
+                  Whichever door you choose, these considered comforts come with
+                  you.
+                </p>
+              </div>
+            </div>
+            <div class="row g-4 room-comforts">
+              <div class="col-6 col-lg-3" data-room-reveal>
+                <i class="ri-moon-line" aria-hidden="true"></i>
+                <h3>Rest comes first</h3>
+                <p>Soft bedding and curtains for slow mornings.</p>
+              </div>
+              <div class="col-6 col-lg-3" data-room-reveal>
+                <i class="ri-cup-line" aria-hidden="true"></i>
+                <h3>Your morning ritual</h3>
+                <p>Tea and coffee, whenever the day begins.</p>
+              </div>
+              <div class="col-6 col-lg-3" data-room-reveal>
+                <i class="ri-wifi-line" aria-hidden="true"></i>
+                <h3>Stay connected</h3>
+                <p>Wi-Fi for the moments you want to check in.</p>
+              </div>
+              <div class="col-6 col-lg-3" data-room-reveal>
+                <i class="ri-drop-line" aria-hidden="true"></i>
+                <h3>A fresh start</h3>
+                <p>A private bathroom and thoughtful essentials.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="section container room-comparison"
+          aria-labelledby="compare-title"
+        >
+          <span class="eyebrow text-center">Find your fit</span>
+          <h2 class="section-title" id="compare-title">
+            The details, side by side.
+          </h2>
+          <div
+            class="table-responsive"
+            tabindex="0"
+            role="region"
+            aria-label="Room comparison, scroll horizontally on small screens"
+          >
+            <table class="table">
+              <caption>
+                Illustrative room specifications. Nightly prices are examples,
+                not live offers.
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Your stay</th>
+                  <th scope="col">Courtyard Room</th>
+                  <th scope="col">Residence Suite</th>
+                  <th scope="col">Cosy Retreat</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Space to unwind</th>
+                  <td>32 m²</td>
+                  <td>58 m²</td>
+                  <td>24 m²</td>
+                </tr>
+                <tr>
+                  <th scope="row">Make yourself comfortable</th>
+                  <td>King bed</td>
+                  <td>King + sofa bed</td>
+                  <td>Double bed</td>
+                </tr>
+                <tr>
+                  <th scope="row">Your company</th>
+                  <td>Up to 2 guests</td>
+                  <td>Up to 4 guests</td>
+                  <td>Up to 2 guests</td>
+                </tr>
+                <tr>
+                  <th scope="row">Something special</th>
+                  <td>Courtyard outlook</td>
+                  <td>Generous sitting area</td>
+                  <td>Intimate walnut interior</td>
+                </tr>
+                <tr>
+                  <th scope="row">Example nightly rate</th>
+                  <td>£245</td>
+                  <td>£395</td>
+                  <td>£185</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section
+          class="room-planner section"
+          id="plan-stay"
+          aria-labelledby="plan-title"
+        >
+          <div class="container">
+            <div class="row g-5">
+              <div class="col-lg-5" data-room-reveal>
+                <span class="eyebrow">Picture your next escape</span>
+                <h2 id="plan-title">A few days.<br />Just for you.</h2>
+                <p>
+                  Choose a room, set your dates and see an illustrative stay
+                  estimate.
+                </p>
+                <div class="room-arrival">
+                  <span
+                    ><i class="ri-login-box-line" aria-hidden="true"></i> Check
+                    in from 3 pm</span
+                  ><span
+                    ><i class="ri-logout-box-line" aria-hidden="true"></i> Check
+                    out by 11 am</span
+                  >
+                </div>
+                <p class="room-demo-note">
+                  This demo does not check availability, collect payment or
+                  confirm a reservation.
+                </p>
+              </div>
+              <div class="col-lg-7">
+                <form id="stay-form" class="stay-form">
+                  <div class="row g-3">
+                    <div class="col-12">
+                      <label for="stay-room">Your room</label
+                      ><select id="stay-room" class="form-select">
+                        <option value="courtyard">
+                          The Courtyard Room · £245 / night
+                        </option>
+                        <option value="residence">
+                          The Residence Suite · £395 / night
+                        </option>
+                        <option value="cosy">
+                          The Cosy Retreat · £185 / night
+                        </option>
+                      </select>
+                    </div>
+                    <div class="col-sm-6">
+                      <label for="stay-arrival">Check in</label
+                      ><input
+                        class="form-control"
+                        type="date"
+                        id="stay-arrival"
+                        required
+                      />
+                    </div>
+                    <div class="col-sm-6">
+                      <label for="stay-departure">Check out</label
+                      ><input
+                        class="form-control"
+                        type="date"
+                        id="stay-departure"
+                        required
+                      />
+                    </div>
+                    <div class="col-12">
+                      <label for="stay-guests"
+                        >Total guests, including children</label
+                      ><select id="stay-guests" class="form-select">
+                        <option value="1">1 guest</option>
+                        <option value="2" selected>2 guests</option>
+                        <option value="3">3 guests</option>
+                        <option value="4">4 guests</option>
+                      </select>
+                    </div>
+                    <div class="col-12">
+                      <button class="button w-100" type="submit">
+                        Preview my stay
+                        <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                      </button>
+                    </div>
+                  </div>
+                  <div
+                    class="stay-result"
+                    id="stay-result"
+                    role="status"
+                    aria-live="polite"
+                  ></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section container about-faq">
+          <div class="row g-5">
+            <div class="col-lg-4">
+              <span class="eyebrow">Before you arrive</span>
+              <h2>A little clarity.<br />A more restful stay.</h2>
+            </div>
+            <div class="col-lg-7 offset-lg-1">
+              <div class="accordion" id="room-questions">
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#room-answer-one"
+                      type="button"
+                      aria-expanded="true"
+                      aria-controls="room-answer-one"
+                    >
+                      Which room suits a family?
+                    </button>
+                  </h3>
+                  <div
+                    id="room-answer-one"
+                    class="accordion-collapse collapse show"
+                    data-bs-parent="#room-questions"
+                  >
+                    <div class="accordion-body">
+                      The Residence Suite concept accommodates up to four guests
+                      with a king bed and sofa bed. The Courtyard Room and Cosy
+                      Retreat each accommodate up to two.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#room-answer-two"
+                      type="button"
+                      aria-expanded="false"
+                      aria-controls="room-answer-two"
+                    >
+                      Are the images and prices for a real hotel?
+                    </button>
+                  </h3>
+                  <div
+                    id="room-answer-two"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#room-questions"
+                  >
+                    <div class="accordion-body">
+                      These are generated concept images and illustrative
+                      specifications for the Mentron template. Prices are sample
+                      nightly rates; the planner does not represent live
+                      availability or a bookable offer.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#room-answer-three"
+                      type="button"
+                      aria-expanded="false"
+                      aria-controls="room-answer-three"
+                    >
+                      What if I have accessibility or arrival requests?
+                    </button>
+                  </h3>
+                  <div
+                    id="room-answer-three"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#room-questions"
+                  >
+                    <div class="accordion-body">
+                      For a live hotel, confirm access needs, room configuration
+                      and arrival arrangements directly with the property before
+                      booking. This template does not confirm accessible-room
+                      facilities or special requests.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer id="contact">
+  <div class="container">
+    <div class="row gy-5">
+      <div class="col-lg-4">
+        <img
+          class="logo light"
+          src="../assets/images/mentron-logo-light.png"
+          alt="Mentron"
+        />
+        <p>A quieter address.<br />A more memorable stay.</p>
+        <a href="mailto:stay@mentron.example">stay@mentron.example</a>
+      </div>
+      <div class="col-6 col-lg">
+        <h3>Your stay</h3>
+        <a href="rooms.html">Rooms</a
+        ><a href="eat-and-drink.html">Eat &amp; Drink</a
+        ><a href="services.html">Facilities</a>
+      </div>
+      <div class="col-6 col-lg">
+        <h3>Discover</h3>
+        <a href="about.html">Our story</a><a href="journal.html">Journal</a
+        ><a href="index.html#offers">Special stays</a>
+      </div>
+      <div class="col-6 col-lg">
+        <h3>Get in touch</h3>
+        <a href="contact.html">Contact</a
+        ><a href="index.html#booking">Plan a visit</a
+        ><a href="index.html#reviews">Guest notes</a
+        ><a href="index.html#newsletter">Stay informed</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Mentron Hotel. A hospitality template.</span
+      ><span>Imagery, stays and guest notes are illustrative.</span
+      ><a href="#top">Back to top <i class="ri-arrow-up-line"></i></a>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    <div
+      class="modal fade room-preview"
+      id="room-preview"
+      tabindex="-1"
+      aria-labelledby="preview-title"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content">
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close room preview"
+          ></button
+          ><img id="preview-image" alt="" />
+          <div class="room-preview__copy">
+            <span class="eyebrow">Your own little retreat</span>
+            <h2 id="preview-title"></h2>
+            <p id="preview-description"></p>
+            <ul class="room-facts" id="preview-facts"></ul>
+            <p id="preview-rate" class="room-demo-note"></p>
+            <button class="button" id="choose-room" type="button">
+              Plan a stay in this room
+              <i class="ri-arrow-right-line" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+:root {
+  --dance-ink: #091c1b;
+  --dance-red: #bd1537;
+  --dance-hot: #ff607c;
+  --dance-paper: #fff;
+  --dance-muted: #485653;
+  --dance-display:
+    "Barlow Condensed",
+    "Arial Narrow",
+    Impact,
+    sans-serif;
+  --dance-body:
+    "DM Sans",
+    Arial,
+    sans-serif;
+}
+/*# sourceMappingURL=variables.css.map */

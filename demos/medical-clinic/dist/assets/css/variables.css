@@ -1,0 +1,25 @@
+@font-face {
+  font-family: "Mentron Sans";
+  src: url(../fonts/inter-latin-wght-normal.woff2) format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --mc-violet: #5652f5;
+  --mc-violet-deep: #4540d9;
+  --mc-lilac: #e9e7ff;
+  --mc-ink: #111136;
+  --mc-muted: #66677e;
+  --mc-line: #e7e8ef;
+  --mc-white: #ffffff;
+  --mc-display:
+    "Mentron Sans",
+    Arial,
+    sans-serif;
+  --mc-body:
+    "Mentron Sans",
+    Arial,
+    sans-serif;
+}
+/*# sourceMappingURL=variables.css.map */

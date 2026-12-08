@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": ["@font-face {\n  font-family: \"Mentron Sans\";\n  src: url(\"../fonts/inter-latin-wght-normal.woff2\") format(\"woff2\");\n  font-style: normal;\n  font-weight: 100 900;\n  font-display: swap;\n}\n\n:root {\n  --mc-violet: #5652f5;\n  --mc-violet-deep: #4540d9;\n  --mc-lilac: #e9e7ff;\n  --mc-ink: #111136;\n  --mc-muted: #66677e;\n  --mc-line: #e7e8ef;\n  --mc-white: #ffffff;\n  --mc-display: \"Mentron Sans\", Arial, sans-serif;\n  --mc-body: \"Mentron Sans\", Arial, sans-serif;\n}\n"],
+  "mappings": "AAAA;AACE,eAAA;AACA,OAAA,4CAAA,OAAA;AACA,cAAA;AACA,eAAA,IAAA;AACA,gBAAA;;AAGF;AACE,eAAA;AACA,oBAAA;AACA,cAAA;AACA,YAAA;AACA,cAAA;AACA,aAAA;AACA,cAAA;AACA;IAAA,cAAA;IAAA,KAAA;IAAA;AACA;IAAA,cAAA;IAAA,KAAA;IAAA;;",
+  "names": []
+}

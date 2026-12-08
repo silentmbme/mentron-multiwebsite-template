@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/assets/scss/_variables.scss"],
+  "sourcesContent": [":root {\n  --a-ink: #173c3b;\n  --a-deep: #102a2a;\n  --a-paper: #fffdfa;\n  --a-white: #ffffff;\n  --a-mist: #ebf5f0;\n  --a-sage: #b8d7c5;\n  --a-coral: #e77256;\n  --a-coral-dark: #c94f34;\n  --a-lime: #c9f1bb;\n  --a-muted: #60716d;\n  --a-line: #dbe7df;\n  --a-oat: #f5f3ed;\n  --a-peach: #fff0e8;\n  --a-forest: #23594e;\n  --a-elevated: 0 28px 64px rgba(20, 57, 49, 0.11);\n  --a-display: \"Inter\", \"Segoe UI\", sans-serif;\n  --a-body: \"Inter\", \"Segoe UI\", sans-serif;\n}\n"],
+  "mappings": "AAAA;AACE,WAAA;AACA,YAAA;AACA,aAAA;AACA,aAAA;AACA,YAAA;AACA,YAAA;AACA,aAAA;AACA,kBAAA;AACA,YAAA;AACA,aAAA;AACA,YAAA;AACA,WAAA;AACA,aAAA;AACA,cAAA;AACA,gBAAA,EAAA,KAAA,KAAA,KAAA,EAAA,EAAA,EAAA,EAAA,EAAA,EAAA;AACA;IAAA,OAAA;IAAA,UAAA;IAAA;AACA;IAAA,OAAA;IAAA,UAAA;IAAA;;",
+  "names": []
+}

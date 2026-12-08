@@ -1,0 +1,17 @@
+<!-- include head.html"-->
+<body class="it-site it-service-site it-insight-detail-page">
+  <a class="it-skip" href="#main-content">Skip to content</a>
+  <!-- include header.html"-->
+  <div class="it-insight-reading-progress" aria-hidden="true"><span></span></div>
+  <main id="main-content">
+    <section class="it-insight-hero" aria-labelledby="insight-title">
+      <div class="it-insight-hero__background"><img src="../assets/images/{{image}}" alt="{{imageAlt}}" fetchpriority="high"></div><div class="it-insight-hero__overlay"></div>
+      <div class="container it-container it-insight-hero__container"><nav class="it-service-breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="ri-arrow-right-s-line" aria-hidden="true"></i><a href="insights.html">Insights</a><i class="ri-arrow-right-s-line" aria-hidden="true"></i><span>{{category}}</span></nav><div class="it-insight-hero__copy" data-it-reveal><span class="it-kicker"><i></i> {{category}} · {{readTime}}</span><h1 id="insight-title">{{title}}</h1><p>{{excerpt}}</p><div class="it-insight-byline"><img src="../assets/images/{{avatar}}" alt=""><span><b>{{author}}</b><small>{{authorRole}}</small></span><span class="it-insight-byline__date">{{date}}</span></div></div></div>
+    </section>
+    <section class="it-insight-article it-section"><div class="container it-container"><div class="it-insight-article__layout"><aside class="it-insight-toc" aria-label="In this article"><span>IN THIS ARTICLE</span>{{toc}}<a class="it-insight-toc__back" href="insights.html"><i class="ri-arrow-left-line" aria-hidden="true"></i> All insights</a></aside><article class="it-insight-article__content"><p class="it-insight-article__intro" data-it-reveal>{{intro}}</p><blockquote class="it-insight-quote" data-it-reveal><i class="ri-double-quotes-l" aria-hidden="true"></i><p>{{quote}}</p></blockquote>{{sections}}<div class="it-insight-takeaway" data-it-reveal><span><i class="ri-lightbulb-flash-line" aria-hidden="true"></i> THE TAKEAWAY</span><p>{{takeaway}}</p></div><div class="it-insight-article__author" data-it-reveal><img src="../assets/images/{{avatar}}" alt=""><span><small>ABOUT THE AUTHOR</small><b>{{author}}</b><em>{{authorRole}}</em></span><a href="contact.html" aria-label="Talk with the Mentron IT team"><i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div></article></div></div></section>
+    <section class="it-insight-related it-section"><div class="container it-container"><div class="it-section-head" data-it-reveal><div><span class="it-kicker"><i></i> KEEP EXPLORING</span><h2>More useful<br><em>field notes.</em></h2></div><a class="it-text-link" href="insights.html">All insights <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div><div class="it-insight-related__list">{{related}}</div></div></section>
+  </main>
+  <!-- include footer.html"-->
+  <script src="../assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script><script src="../assets/libs/gsap/gsap.min.js"></script><script src="../assets/libs/gsap/ScrollTrigger.min.js"></script><script src="../assets/libs/swiper/swiper-bundle.min.js"></script><script src="../assets/js/it-services.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+:root {
+  --sk-forest: #303631;
+  --sk-ink: #292d29;
+  --sk-yellow: #d9c6a2;
+  --sk-paper: #f7f6f2;
+  --sk-serif:
+    "Marcellus",
+    Georgia,
+    serif;
+  --sk-body:
+    "DM Sans",
+    Arial,
+    sans-serif;
+}
+/*# sourceMappingURL=variables.css.map */

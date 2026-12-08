@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Shop Groceries | Mentron Market</title>
+    <meta
+      name="description"
+      content="Shop produce, bakery favourites and pantry essentials. Compare prices and build your grocery basket."
+    />
+    <!-- include mainhead.html"-->
+  </head>
+  <body id="top" class="market-shop-page">
+    <a class="market-skip" href="#main">Skip to content</a>
+    <!-- include header.html"-->
+    <main id="main" tabindex="-1">
+      <div class="market-container">
+        <nav class="market-shop-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a
+          ><i class="ri-arrow-right-line" aria-hidden="true"></i
+          ><span aria-current="page">Shop</span>
+        </nav>
+        <section class="market-shop-banner" aria-labelledby="catalogue-title">
+          <div>
+            <h1 id="catalogue-title">Shop groceries.</h1>
+            <p>
+              Browse fresh produce, bakery favourites and the staples you reach
+              for every week.
+            </p>
+            <a class="market-button" href="#shop" data-market-filter="deals"
+              >Shop sale items
+              <span><i class="ri-arrow-right-line" aria-hidden="true"></i></span
+            ></a>
+          </div>
+          <img
+            src="../assets/images/vegetable-box.png"
+            alt=""
+            width="362"
+            height="362"
+            fetchpriority="high"
+          />
+        </section>
+      </div>
+      <section
+        id="shop"
+        class="market-container market-section market-shop"
+        aria-labelledby="shop-title"
+      >
+        <div class="market-shop-layout">
+          <aside class="market-shop-sidebar" aria-label="Product filters">
+            <details class="market-filter-card" open>
+              <summary>
+                <i class="ri-filter-3-line" aria-hidden="true"></i
+                ><strong>Filter groceries</strong
+                ><i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+              </summary>
+              <div class="market-filter-body">
+                <div
+                  class="market-filter-group"
+                  role="group"
+                  aria-labelledby="department-label"
+                >
+                  <h3 id="department-label">Departments</h3>
+                  <button
+                    type="button"
+                    data-market-filter="all"
+                    aria-pressed="true"
+                  >
+                    All groceries
+                    <span data-department-count aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    data-market-filter="vegetables"
+                    aria-pressed="false"
+                  >
+                    Vegetables
+                    <span data-department-count aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    data-market-filter="fruit"
+                    aria-pressed="false"
+                  >
+                    Fruit <span data-department-count aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    data-market-filter="dairy"
+                    aria-pressed="false"
+                  >
+                    Dairy &amp; eggs
+                    <span data-department-count aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    data-market-filter="bakery"
+                    aria-pressed="false"
+                  >
+                    Bakery
+                    <span data-department-count aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    data-market-filter="fish"
+                    aria-pressed="false"
+                  >
+                    Meat &amp; fish
+                    <span data-department-count aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    data-market-filter="drinks"
+                    aria-pressed="false"
+                  >
+                    Drinks
+                    <span data-department-count aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    data-market-filter="pantry"
+                    aria-pressed="false"
+                  >
+                    Pantry
+                    <span data-department-count aria-hidden="true"></span>
+                  </button>
+                </div>
+                <div class="market-filter-price">
+                  <label for="market-price-limit">Maximum price</label>
+                  <output
+                    id="market-price-value"
+                    for="market-price-limit"
+                  ></output>
+                  <input
+                    type="range"
+                    id="market-price-limit"
+                    min="0"
+                    step="25"
+                  />
+                </div>
+                <label class="market-filter-sale"
+                  ><input type="checkbox" id="market-sale-only" /><span
+                    >On sale only</span
+                  ></label
+                >
+                <button
+                  type="button"
+                  class="market-filter-clear"
+                  id="market-clear-filters"
+                >
+                  Clear filters
+                </button>
+              </div>
+            </details>
+          </aside>
+          <div class="market-shop-results">
+            <div class="market-heading market-catalogue-heading">
+              <div>
+                <h2 id="shop-title" tabindex="-1">All groceries</h2>
+                <p id="product-count" role="status">12 products</p>
+              </div>
+              <label class="market-shop-sort" for="market-sort"
+                >Sort by
+                <select class="form-select" id="market-sort">
+                  <option value="featured">Featured</option>
+                  <option value="price-low">Price: low to high</option>
+                  <option value="price-high">Price: high to low</option>
+                  <option value="name">Name: A to Z</option>
+                </select>
+              </label>
+            </div>
+            <!-- include market-catalogue.html"-->
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- include footer.html"-->
+    <!-- include market-dialogs.html"-->
+  </body>
+</html>

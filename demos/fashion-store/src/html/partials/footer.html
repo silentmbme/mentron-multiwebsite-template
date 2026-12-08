@@ -1,0 +1,175 @@
+<section class="fs-newsletter" id="newsletter">
+  <div class="fs-container fs-newsletter__inner">
+    <div>
+      <span class="fs-eyebrow">A note from the atelier</span>
+      <h2>Good things,<br /><em>occasionally.</em></h2>
+      <p>
+        First looks, considered edits and stories worth opening. No noise, just
+        the occasional note.
+      </p>
+    </div>
+    <form class="fs-newsletter__form" data-fs-newsletter>
+      <label for="fsEmail" class="visually-hidden">Your email address</label>
+      <div>
+        <input
+          id="fsEmail"
+          type="email"
+          placeholder="Your email address"
+          autocomplete="email"
+          required
+        /><button type="submit" aria-label="Join the mailing list">
+          <i class="ri-arrow-right-line" aria-hidden="true"></i>
+        </button>
+      </div>
+      <small data-fs-newsletter-status aria-live="polite"
+        >A little inspiration, never inbox clutter.</small
+      >
+    </form>
+  </div>
+</section>
+<footer class="fs-footer">
+  <div class="fs-container">
+    <div class="fs-footer__top">
+      <a
+        class="fs-brand fs-brand--footer"
+        href="index.html"
+        aria-label="Mentron Atelier home"
+        ><img
+          src="../assets/images/mentron-logo.png"
+          alt="Mentron"
+          width="1847"
+          height="357"
+        /><span>ATELIER</span></a
+      >
+      <p>
+        Thoughtful clothes for wherever the day takes you.<br />Designed with
+        intention. Made to be worn often.
+      </p>
+      <a class="fs-back-top" href="#top"
+        >Back to the beginning
+        <i class="ri-arrow-up-line" aria-hidden="true"></i
+      ></a>
+    </div>
+    <div class="fs-footer__links">
+      <nav aria-label="Explore">
+        <h3>Explore</h3>
+        <a href="shop.html">Shop all pieces</a
+        ><a href="collections.html">Collections</a
+        ><a href="index.html#best-dressed">The edit</a
+        ><a href="journal.html">Journal</a>
+      </nav>
+      <nav aria-label="The atelier">
+        <h3>The atelier</h3>
+        <a href="approach.html">Our approach</a
+        ><a href="index.html#values">Materials &amp; care</a
+        ><a href="index.html#newsletter">Notes from us</a
+        ><a href="contact.html">Contact</a>
+      </nav>
+      <nav aria-label="Help">
+        <h3>Here to help</h3>
+        <a href="#footer-care">Delivery &amp; returns</a
+        ><a href="#footer-care">Size guide</a
+        ><a href="#footer-care">Care guide</a><a href="#footer-care">FAQs</a>
+      </nav>
+      <div class="fs-footer__social">
+        <h3>Find us elsewhere</h3>
+        <p>Follow the details, the people and the pieces in progress.</p>
+        <div>
+          <a href="https://www.instagram.com/" aria-label="Instagram"
+            ><i class="ri-instagram-line" aria-hidden="true"></i></a
+          ><a href="https://www.pinterest.com/" aria-label="Pinterest"
+            ><i class="ri-pinterest-line" aria-hidden="true"></i></a
+          ><a href="https://www.tiktok.com/" aria-label="TikTok"
+            ><i class="ri-tiktok-line" aria-hidden="true"></i></a
+          ><a href="https://www.facebook.com/" aria-label="Facebook"
+            ><i class="ri-facebook-fill" aria-hidden="true"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+    <div class="fs-footer__bottom" id="footer-care">
+      <span>© 2026 Mentron Atelier. Considered, always.</span
+      ><span>Designed to be worn. Made to be kept.</span>
+      <div>
+        <a href="#footer-care">Privacy</a><a href="#footer-care">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<div
+  class="modal fade fs-search"
+  id="fsSearch"
+  tabindex="-1"
+  aria-labelledby="fsSearchTitle"
+  aria-hidden="true"
+>
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title" id="fsSearchTitle">
+          Find your next favourite.
+        </h2>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="modal-body">
+        <label class="visually-hidden" for="fsSearchInput"
+          >Search products</label
+        >
+        <div>
+          <i class="ri-search-line" aria-hidden="true"></i
+          ><input
+            id="fsSearchInput"
+            type="search"
+            placeholder="Try tailoring, knitwear, linen…"
+          /><button type="button" data-fs-search>Search</button>
+        </div>
+        <p>Search the pieces in this edit.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div
+  class="offcanvas offcanvas-end fs-bag"
+  tabindex="-1"
+  id="fsBag"
+  aria-labelledby="fsBagTitle"
+>
+  <div class="offcanvas-header">
+    <div>
+      <span class="fs-eyebrow">A good choice</span>
+      <h2 id="fsBagTitle">Your bag <small data-bag-count>0</small></h2>
+    </div>
+    <button
+      type="button"
+      class="btn-close"
+      data-bs-dismiss="offcanvas"
+      aria-label="Close"
+    ></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="fs-bag__items" data-bag-items>
+      <div class="fs-bag__empty">
+        <i class="ri-shopping-bag-3-line" aria-hidden="true"></i>
+        <p>Your bag is ready for something considered.</p>
+        <a href="shop.html" data-bs-dismiss="offcanvas"
+          >Explore the edit
+          <i class="ri-arrow-right-line" aria-hidden="true"></i
+        ></a>
+      </div>
+    </div>
+    <div class="fs-bag__bottom">
+      <div><span>Subtotal</span><b data-bag-subtotal>$0</b></div>
+      <small>Shipping is calculated at checkout.</small
+      ><button type="button" data-fs-checkout>
+        Continue to checkout
+        <i class="ri-arrow-right-line" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</div>
+<div class="fs-toast" role="status" aria-live="polite" data-fs-toast></div>

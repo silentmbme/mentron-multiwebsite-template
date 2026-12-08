@@ -1,0 +1,106 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+main[id],
+main section[id],
+footer[id] {
+  scroll-margin-top: 6.5rem;
+}
+body.ai-site {
+  margin: 0;
+  overflow-x: hidden;
+  background: var(--ai-paper-soft, #f4f4f7);
+  color: var(--ai-ink);
+  font-family: var(--ai-body);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+body.ai-site img {
+  display: block;
+  max-width: 100%;
+}
+body.ai-site a {
+  text-decoration: none;
+}
+body.ai-site button,
+body.ai-site a {
+  -webkit-tap-highlight-color: transparent;
+}
+.ai-skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 9999;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  background: #fff;
+  color: #090812;
+}
+.ai-skip-link:focus {
+  top: 1rem;
+}
+.neo-section {
+  position: relative;
+  padding: clamp(6rem, 9vw, 9rem) 0;
+}
+.neo-title {
+  margin: 1rem 0 1.5rem;
+  color: #0c0b12;
+  font: 700 clamp(2.8rem, 4.7vw, 5rem) / 1.02 var(--ai-heading);
+  letter-spacing: -0.065em;
+}
+.neo-title em {
+  font-style: normal;
+  font-weight: 500;
+}
+.neo-title--light {
+  color: #fff;
+}
+.neo-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid color-mix(in srgb, var(--ai-accent) 38%, transparent);
+  border-radius: 3px;
+  color: var(--ai-accent-text, var(--ai-accent));
+  font: 700 0.66rem/1 var(--ai-heading);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.neo-label i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--ai-accent);
+  box-shadow: 0 0 10px var(--ai-accent);
+}
+.neo-label--light {
+  border-color: color-mix(in srgb, var(--ai-accent) 60%, transparent);
+  color: var(--ai-accent-light, var(--ai-accent-2));
+}
+.neo-section-head {
+  max-width: 850px;
+  margin: 0 auto 4rem;
+}
+body.ai-site :is(a, button):focus-visible {
+  outline: 3px solid var(--ai-accent);
+  outline-offset: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
