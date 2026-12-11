@@ -3043,18 +3043,28 @@ body.analytics-site .a-plan--featured p {
   transform: translateY(-3px);
 }
 
-@media (min-width: 992px) {
-  .a-header .a-nav-item--mega:hover > .dropdown-menu {
-    display: block;
-  }
-  .a-header .a-nav-item--mega:hover > .dropdown-toggle {
-    color: var(--a-coral-dark);
-  }
-  .a-mega {
+@media (min-width: 992px) and (hover: hover) {
+  .a-header .a-nav-item--mega > .a-mega {
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
     margin-top: 0;
+    display: block;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.16s ease 0.2s, visibility 0s linear 0.36s;
+  }
+  .a-header .a-nav-item--mega:hover > .a-mega,
+  .a-header .a-nav-item--mega:focus-within > .a-mega,
+  .a-header .a-nav-item--mega.show > .a-mega {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+    transition-delay: 0s;
+  }
+  .a-header .a-nav-item--mega:hover > .dropdown-toggle {
+    color: var(--a-coral-dark);
   }
 }
 @media (max-width: 1199px) {

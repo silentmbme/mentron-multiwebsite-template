@@ -2403,6 +2403,12 @@ dialog h2 {
   }
 }
 @media (max-width: 600px) {
+  .masthead .nav-dropdown__menu {
+    grid-template-columns: 1fr;
+  }
+  .masthead .nav-dropdown__intro {
+    display: none;
+  }
   .billing-wrap {
     flex-wrap: wrap;
     margin: 22px 0 24px;
@@ -3659,7 +3665,7 @@ dialog h2 {
   display: none;
 }
 .help-list details[open] summary::after {
-  content: "\2212";
+  content: "\e2\2c6\2019";
 }
 .help-list p {
   margin: 10px 30px 0 0;
@@ -4795,27 +4801,32 @@ dialog h2 {
   }
 }
 @media (max-width: 780px) {
-  .sheet {
-    width: 96%;
-    margin-inline: auto;
-    border-radius: 22px;
-  }
   .masthead {
     grid-template-columns: 1fr auto;
   }
   .nav-pill {
+    position: relative;
     grid-row: 2;
     grid-column: 1/-1;
     justify-self: stretch;
     width: 100%;
-    justify-content: flex-start;
-    overflow-x: auto;
-    overscroll-behavior-inline: contain;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
+    justify-content: center;
+    flex-wrap: wrap;
+    overflow: visible;
   }
-  .nav-pill::-webkit-scrollbar {
-    display: none;
+  .masthead .nav-dropdown__menu {
+    position: fixed;
+    z-index: 200;
+    top: 130px;
+    left: 18px;
+    width: calc(100vw - 36px);
+    max-height: min(70vh, 560px);
+    overflow-y: auto;
+    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+    transform: none;
+  }
+  .masthead .nav-dropdown__menu:not([hidden]) {
+    transform: none;
   }
   .nav-pill a {
     flex: 0 0 auto;
@@ -4826,6 +4837,12 @@ dialog h2 {
   }
 }
 @media (max-width: 600px) {
+  .masthead .nav-dropdown__menu {
+    grid-template-columns: 1fr;
+  }
+  .masthead .nav-dropdown__intro {
+    display: none;
+  }
   .hero {
     border-radius: 20px;
     padding-top: 28px;
@@ -4850,7 +4867,10 @@ dialog h2 {
   }
   .nav-pill a {
     padding: 5px 8px;
-    font-size: 12px;
+    font-size: 11px;
+  }
+  .masthead .nav-dropdown__toggle {
+    font-size: 11px;
   }
   .account button {
     padding: 6px 9px;
@@ -6649,6 +6669,12 @@ dialog h2 {
   }
 }
 @media (max-width: 600px) {
+  .masthead .nav-dropdown__menu {
+    grid-template-columns: 1fr;
+  }
+  .masthead .nav-dropdown__intro {
+    display: none;
+  }
   .service-hero {
     grid-template-columns: 1fr;
     gap: 8px;
@@ -8571,6 +8597,12 @@ dialog h2 {
   }
 }
 @media (max-width: 600px) {
+  .masthead .nav-dropdown__menu {
+    grid-template-columns: 1fr;
+  }
+  .masthead .nav-dropdown__intro {
+    display: none;
+  }
   .product-hero {
     margin: 0 2%;
     padding: 38px 6% 32px;
@@ -9345,6 +9377,12 @@ dialog h2 {
   }
 }
 @media (max-width: 600px) {
+  .masthead .nav-dropdown__menu {
+    grid-template-columns: 1fr;
+  }
+  .masthead .nav-dropdown__intro {
+    display: none;
+  }
   .product-flow__head,
   .product-scenarios__head,
   .inbox-routing__head {
@@ -9950,6 +9988,12 @@ dialog h2 {
   }
 }
 @media (max-width: 600px) {
+  .masthead .nav-dropdown__menu {
+    grid-template-columns: 1fr;
+  }
+  .masthead .nav-dropdown__intro {
+    display: none;
+  }
   .product-hero__visual {
     min-height: 330px;
   }
@@ -10250,6 +10294,12 @@ dialog h2 {
   }
 }
 @media (max-width: 600px) {
+  .masthead .nav-dropdown__menu {
+    grid-template-columns: 1fr;
+  }
+  .masthead .nav-dropdown__intro {
+    display: none;
+  }
   .product-hero__visual::before {
     width: 94%;
   }
@@ -11821,5 +11871,18 @@ html[dir=rtl] input[type=url] {
   html[dir=rtl] .product-proof__item:nth-child(odd) {
     border-left: 0;
   }
+}
+.pricing-compare .pricing-page-heading .section-title {
+  font-weight: 610;
+  font-size: clamp(38px, 4.2vw, 58px);
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+}
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(20, 18, 38, 0.08);
 }
 /*# sourceMappingURL=styles.css.map */

@@ -15,6 +15,30 @@
   }
 }
 
+/* Keep dropdown indicators visible in the corporate header across layouts. */
+.corporate-header .main-menu > .has-sub > .side-menu__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.corporate-header .main-menu > .has-sub > .side-menu__item > .side-menu__angle {
+  display: inline-flex !important;
+  width: 1rem;
+  height: 1rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1;
+  transition: transform 0.25s ease;
+}
+.corporate-header .main-menu > .has-sub:hover > .side-menu__item > .side-menu__angle,
+.corporate-header .main-menu > .has-sub:focus-within > .side-menu__item > .side-menu__angle,
+.corporate-header .main-menu > .has-sub.open > .side-menu__item > .side-menu__angle {
+  transform: rotate(180deg);
+}
+
 .desktop-logo {
   &.logo-color {
     display: none;

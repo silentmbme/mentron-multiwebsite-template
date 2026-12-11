@@ -4,6 +4,7 @@
   box-sizing: border-box;
 }
 html {
+  overflow-x: clip;
   scroll-behavior: smooth;
   scroll-padding-top: 100px;
 }
@@ -3664,5 +3665,83 @@ input {
   }
   .wh-contact-questions > .container-fluid > .wh-text-link {
     justify-self: start;
+  }
+}
+
+
+/* Mobile navigation reachability: web-hosting. */
+@media (max-width: 767.98px) {
+  .wh-nav.is-open {
+    max-height: calc(100vh - 128px);
+    max-height: calc(100dvh - 128px);
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior-y: auto;
+    touch-action: pan-y;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+/* Compact, non-wrapping mobile cloud header and reachable menu. */
+@media (max-width: 767.98px) {
+  .wh-header {
+    left: 8px;
+    width: calc(100% - 16px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    column-gap: 8px;
+    padding: 8px 10px;
+  }
+
+  .wh-brand {
+    grid-column: 1;
+    min-width: 0;
+  }
+
+  .wh-brand img {
+    width: clamp(90px, 30vw, 124px);
+    max-height: 34px;
+  }
+
+  .wh-header-cta {
+    grid-column: 2;
+    min-height: 36px;
+    margin: 0;
+    padding-inline: 8px;
+    gap: 5px;
+    font-size: 10px;
+    white-space: nowrap;
+  }
+
+  .wh-menu-toggle {
+    grid-column: 3;
+    display: grid;
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+    order: 0;
+    place-items: center;
+    padding: 0;
+  }
+
+  .wh-nav {
+    max-height: calc(100vh - 132px);
+    max-height: calc(100dvh - 132px);
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .wh-nav.is-open {
+    display: flex;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .wh-header > .wh-brand,
+  .wh-header > .wh-header-cta,
+  .wh-header > .wh-menu-toggle {
+    grid-row: 1;
   }
 }

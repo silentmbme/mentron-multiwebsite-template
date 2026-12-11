@@ -5188,3 +5188,38 @@ body.mc-site select:focus-visible {
     border-radius: 22px;
   }
 }
+
+.mc-header {
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+}
+
+
+/* Mobile header menu scrolling: keep all navigation reachable. */
+@media (max-width: 991.98px) {
+  .mc-nav .navbar-collapse.show,
+  .mc-nav .navbar-collapse.collapsing {
+    max-height: calc(100vh - 92px);
+    max-height: calc(100dvh - 92px);
+    overflow-x: hidden;
+    overflow-y: auto !important;
+    overscroll-behavior-y: auto;
+    touch-action: pan-y;
+    -webkit-overflow-scrolling: touch;
+  }
+  .mc-nav .navbar-collapse.show {
+    height: auto !important;
+  }
+}
+/* Use a compact panel radius while the mobile navigation is expanded. */
+@media (max-width: 991.98px) {
+  .mc-nav {
+    transition: border-radius 0.24s ease;
+  }
+
+  .mc-nav:has(.navbar-collapse.show),
+  .mc-nav:has(.navbar-collapse.collapsing) {
+    border-radius: 26px;
+  }
+}

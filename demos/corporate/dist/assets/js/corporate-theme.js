@@ -5,7 +5,7 @@
   const page = document.querySelector(".corporate-home");
   if (!page) return;
 
-  const storagePrefix = "AexoraCorporateV2_";
+  const storagePrefix = "MentronCorporateV2_";
 
   const defaults = {
     preset: "teal",
@@ -141,15 +141,15 @@
   document.querySelector("#corp-reset-style")?.addEventListener("click", () => {
     Object.keys(defaults).forEach((key) => {
       localStorage.removeItem(`${storagePrefix}${key}`);
-      localStorage.removeItem(`AexoraCorporate_${key}`);
+      localStorage.removeItem(`MentronCorporate_${key}`);
     });
     // Reset only appearance preferences. The shared reset clears all localStorage.
     [
-      "Aexoradarktheme",
-      "Aexoralighttheme",
+      "Mentrondarktheme",
+      "Mentronlighttheme",
       "bodyBgRGB",
-      "AexorabgColor",
-      "Aexorabgwhite",
+      "MentronbgColor",
+      "Mentronbgwhite",
     ].forEach((key) => localStorage.removeItem(key));
     html.setAttribute("data-theme-mode", "light");
     document.querySelector("#switcher-light-theme")?.click();

@@ -1,4 +1,29 @@
 (() => {
+  const syncActiveNavigation = () => {
+    const file = window.location.pathname.split("/").pop() || "index.html";
+    const hash = window.location.hash;
+    let activeHref = "index.html#home";
+
+    if (file === "about.html") activeHref = "about.html";
+    else if (file === "contact.html") activeHref = "contact.html";
+    else if (file === "projects.html" || file.startsWith("project-")) {
+      activeHref = "projects.html";
+    } else if (file === "services.html" || file.startsWith("service-")) {
+      activeHref = "services.html";
+    } else if (file === "index.html" && hash === "#process") {
+      activeHref = "index.html#process";
+    }
+
+    document.querySelectorAll(".build-nav .nav-link").forEach((link) => {
+      const active = link.getAttribute("href") === activeHref;
+      link.classList.toggle("is-active", active);
+      if (active) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    });
+  };
+  syncActiveNavigation();
+  window.addEventListener("hashchange", syncActiveNavigation);
+
   const reducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)",
   ).matches;

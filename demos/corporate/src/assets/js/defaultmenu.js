@@ -271,9 +271,6 @@ let headerToggleBtn, headerToggleBtn1, WindowPreSize;
     headerToggleBtn.addEventListener("click", toggleSidemenu);
   }
   headerToggleBtn1 = document.querySelector(".sidemenu-toggle1");
-  if (headerToggleBtn1) {
-    headerToggleBtn1.addEventListener("click", toggleSidemenu);
-  }
   let mainContent = document.querySelector(".main-content");
   if (window.innerWidth <= 992) {
     mainContent.addEventListener("click", menuClose);
@@ -294,7 +291,9 @@ let headerToggleBtn, headerToggleBtn1, WindowPreSize;
   }
 
   window.addEventListener("resize", ResizeMenu);
-  toggleSidemenu();
+  if (window.innerWidth >= 992) {
+    toggleSidemenu();
+  }
 
   if (
     (html.getAttribute("data-nav-style") === "menu-hover" ||
@@ -303,9 +302,16 @@ let headerToggleBtn, headerToggleBtn1, WindowPreSize;
   ) {
     clearNavDropdown();
   }
-  if (window.innerWidth < 992) {
+  if (window.innerWidth < 992 && html.getAttribute("toggled") !== "open") {
     html.setAttribute("toggled", "close");
   }
+  syncSidemenuToggle();
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && window.innerWidth < 992) {
+      menuClose();
+      headerToggleBtn1?.focus();
+    }
+  });
 })();
 
 function ResizeMenu() {
@@ -324,7 +330,8 @@ function ResizeMenu() {
       // less than 992;
       mainContent.addEventListener("click", menuClose);
       setNavActive();
-      toggleSidemenu();
+      html.setAttribute("toggled", "close");
+      syncSidemenuToggle();
       mainContent.removeEventListener("click", clearNavDropdown);
     }
 
@@ -345,9 +352,21 @@ function ResizeMenu() {
     }
   }
 }
+function syncSidemenuToggle() {
+  const html = document.querySelector("html");
+  const toggle = document.querySelector(".sidemenu-toggle1");
+  if (!html || !toggle) return;
+
+  const isOpen = window.innerWidth < 992 && html.getAttribute("toggled") === "open";
+  toggle.classList.toggle("is-open", isOpen);
+  toggle.setAttribute("aria-expanded", String(isOpen));
+  toggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+}
+
 function menuClose() {
   let html = document.querySelector("html");
   html.setAttribute("toggled", "close");
+  syncSidemenuToggle();
 }
 function toggleSidemenu() {
   let html = document.querySelector("html");
@@ -394,12 +413,13 @@ function toggleSidemenu() {
       }
     }
   } else {
-    if (html.getAttribute("toggled") === "close") {
-      html.setAttribute("toggled", "open");
-    } else {
+    if (html.getAttribute("toggled") === "open") {
       html.setAttribute("toggled", "close");
+    } else {
+      html.setAttribute("toggled", "open");
     }
   }
+  syncSidemenuToggle();
 }
 function menuhoverFn() {
   let html = document.querySelector("html");

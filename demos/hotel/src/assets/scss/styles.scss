@@ -521,6 +521,9 @@ footer a {
     height: 590px;
     padding: 30px 24px 70px;
   }
+   .booking-fields {
+    grid-template-columns: 1fr;
+  }
   .hero-panel {
     padding: 25px;
     background: #211a13b8;
@@ -1954,5 +1957,31 @@ footer a {
   font-size: 14px;
   &:empty {
     display: none;
+  }
+}
+
+.hotel-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(24, 19, 15, .12);
+}
+
+
+/* Mobile header menu scrolling: keep all navigation reachable. */
+@media (max-width: 991.98px) {
+  .hotel-header .navbar-collapse.show,
+  .hotel-header .navbar-collapse.collapsing {
+    max-height: calc(100vh - 92px);
+    max-height: calc(100dvh - 92px);
+    overflow-x: hidden;
+    overflow-y: auto !important;
+    overscroll-behavior-y: auto;
+    touch-action: pan-y;
+    -webkit-overflow-scrolling: touch;
+  }
+  .hotel-header .navbar-collapse.show {
+    height: auto !important;
   }
 }

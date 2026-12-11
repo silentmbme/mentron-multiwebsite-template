@@ -45,9 +45,10 @@
               !item.contains(document.activeElement)
             )
               dropdown.hide();
-          }, 140);
+          }, 350);
         };
         item.addEventListener("mouseenter", openMenu);
+        menu.addEventListener("mouseenter", () => window.clearTimeout(closeTimer));
         item.addEventListener("mouseleave", closeMenu);
         item.addEventListener("focusin", openMenu);
         item.addEventListener("focusout", closeMenu);

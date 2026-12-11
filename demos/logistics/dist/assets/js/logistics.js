@@ -1,4 +1,31 @@
 (() => {
+  const header = document.querySelector(".log-header");
+  const syncStickyHeader = () =>
+    header?.classList.toggle("is-scrolled", window.scrollY > 48);
+  syncStickyHeader();
+  window.addEventListener("scroll", syncStickyHeader, { passive: true });
+
+  const logNav = document.querySelector("#logNav");
+  const logMobileQuery = window.matchMedia("(max-width: 991.98px)");
+  const syncLogMobileMenu = (open) => {
+    const locked = logMobileQuery.matches && open;
+    header?.classList.toggle("is-menu-open", locked);
+    document.documentElement.classList.toggle("log-nav-open", locked);
+    document.body.classList.toggle("log-nav-open", locked);
+  };
+  logNav?.addEventListener("shown.bs.collapse", () => syncLogMobileMenu(true));
+  logNav?.addEventListener("hidden.bs.collapse", () => syncLogMobileMenu(false));
+  logNav?.addEventListener("click", (event) => {
+    const link = event.target.closest("a:not(.dropdown-toggle)");
+    if (!link || !logNav.classList.contains("show")) return;
+    window.bootstrap?.Collapse.getOrCreateInstance(logNav).hide();
+  });
+  window.addEventListener(
+    "resize",
+    () => syncLogMobileMenu(logNav?.classList.contains("show") || false),
+    { passive: true },
+  );
+
   const reducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)",
   ).matches;

@@ -142,6 +142,66 @@
     }),
   );
 
+  const enrollmentForm = document.querySelector("[data-cn-enroll-form]");
+  if (enrollmentForm) {
+    const courseSelect = enrollmentForm.querySelector("[data-cn-enroll-course]");
+    const options = [...courseSelect.options];
+    const summary = document.querySelector("[data-cn-enroll-summary]");
+    const couponInput = document.querySelector("#cn-enroll-coupon");
+    const couponStatus = document.querySelector("[data-cn-coupon-status]");
+    const discountRow = document.querySelector("[data-cn-discount-row]");
+    const status = document.querySelector("[data-cn-enroll-status]");
+    let couponApplied = false;
+
+    const updateEnrollmentSummary = () => {
+      const option = courseSelect.selectedOptions[0];
+      const price = Number(option.dataset.price || 0);
+      const discount = couponApplied ? price * 0.1 : 0;
+      summary.querySelector("[data-cn-enroll-title]").textContent = option.dataset.title;
+      summary.querySelector("[data-cn-enroll-category]").textContent = option.dataset.category;
+      summary.querySelector("[data-cn-enroll-instructor]").textContent = option.dataset.instructor;
+      summary.querySelector("[data-cn-enroll-lessons]").textContent = option.dataset.lessons;
+      const image = summary.querySelector("[data-cn-enroll-image]");
+      image.src = `../assets/images/${option.dataset.image}`;
+      image.alt = `${option.dataset.title} course preview`;
+      document.querySelector("[data-cn-enroll-price]").textContent = `$${price.toFixed(2)}`;
+      document.querySelector("[data-cn-enroll-discount]").textContent = `−$${discount.toFixed(2)}`;
+      document.querySelector("[data-cn-enroll-total]").textContent = `$${(price - discount).toFixed(2)}`;
+      discountRow.hidden = !couponApplied;
+    };
+
+    const requestedCourse = new URLSearchParams(window.location.search).get("course");
+    if (requestedCourse && options.some((option) => option.value === requestedCourse)) {
+      courseSelect.value = requestedCourse;
+    }
+    updateEnrollmentSummary();
+    courseSelect.addEventListener("change", updateEnrollmentSummary);
+
+    document.querySelector("[data-cn-apply-coupon]").addEventListener("click", () => {
+      couponApplied = couponInput.value.trim().toUpperCase() === "FIRST10";
+      couponStatus.textContent = couponApplied
+        ? "FIRST10 applied — 10% has been taken off your course."
+        : "That code wasn’t recognized. Try FIRST10.";
+      couponStatus.classList.toggle("is-success", couponApplied);
+      couponStatus.classList.toggle("is-error", !couponApplied);
+      updateEnrollmentSummary();
+    });
+
+    enrollmentForm.querySelectorAll('input[name="payment"]').forEach((input) => {
+      input.addEventListener("change", () => {
+        enrollmentForm.querySelectorAll(".cn-enroll-payment").forEach((item) => {
+          item.classList.toggle("is-selected", item.contains(input));
+        });
+      });
+    });
+
+    enrollmentForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!enrollmentForm.reportValidity()) return;
+      status.textContent = "Your enrollment details are ready. Connect a checkout provider to complete payment; this demo will not charge you.";
+      status.classList.add("is-success");
+    });
+  }
   const contactForm = document.querySelector("[data-cn-contact-form]");
   contactForm?.addEventListener("submit", (event) => {
     event.preventDefault();

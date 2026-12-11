@@ -4,9 +4,41 @@
   ).matches;
   const header = document.querySelector(".rd-header");
   const updateHeader = () =>
-    header?.classList.toggle("is-scrolled", window.scrollY > 36);
+    header?.classList.toggle(
+      "is-scrolled",
+      window.scrollY > 36 || header.classList.contains("is-menu-open"),
+    );
   updateHeader();
   window.addEventListener("scroll", updateHeader, { passive: true });
+  const restaurantNav = document.querySelector("#restaurantNav");
+  const restaurantNavToggle = document.querySelector(
+    '[data-bs-target="#restaurantNav"]',
+  );
+  restaurantNav?.addEventListener("shown.bs.collapse", () => {
+    header?.classList.add("is-menu-open", "is-scrolled");
+    restaurantNavToggle?.setAttribute("aria-label", "Close navigation");
+  });
+  restaurantNav?.addEventListener("hidden.bs.collapse", () => {
+    header?.classList.remove("is-menu-open");
+    restaurantNavToggle?.setAttribute("aria-label", "Open navigation");
+    updateHeader();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (
+      event.key === "Escape" &&
+      restaurantNav?.classList.contains("show") &&
+      window.bootstrap
+    ) {
+      window.bootstrap.Collapse.getOrCreateInstance(restaurantNav).hide();
+      restaurantNavToggle?.focus();
+    }
+  });
+  restaurantNav?.querySelectorAll("a[href]").forEach((link) => {
+    link.addEventListener("click", () => {
+      if (restaurantNav.classList.contains("show") && window.bootstrap)
+        window.bootstrap.Collapse.getOrCreateInstance(restaurantNav).hide();
+    });
+  });
 
   const currentPage =
     window.location.pathname.split("/").filter(Boolean).pop() || "index.html";
@@ -286,7 +318,11 @@
           event.pointerType !== "touch" &&
           window.matchMedia("(min-width: 992px)").matches
         ) {
-          closeTimer = window.setTimeout(() => menuDropdown.hide(), 180);
+          window.clearTimeout(closeTimer);
+          closeTimer = window.setTimeout(() => {
+            if (!menuItem.matches(":hover") && !menuItem.contains(document.activeElement))
+              menuDropdown.hide();
+          }, 350);
         }
       });
       menuItem.addEventListener("focusin", () => menuDropdown.show());

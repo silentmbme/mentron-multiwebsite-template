@@ -14,6 +14,7 @@
   box-sizing: border-box;
 }
 html {
+  overflow-x: clip;
   scroll-behavior: smooth;
   scroll-padding-top: 92px;
 }
@@ -8612,5 +8613,51 @@ body.it-site {
   }
   .it-contact-office__status {
     font-size: 8px;
+  }
+}
+
+
+/* Keep the mobile navigation pinned while its own content scrolls. */
+@media (max-width: 991.98px) {
+  html.it-nav-open,
+  body.it-nav-open {
+    overflow: hidden;
+  }
+
+  .it-header.is-menu-open {
+    position: fixed;
+    z-index: 1055;
+    top: 0;
+    right: 0;
+    left: 0;
+  }
+
+  .it-header.is-menu-open:not(.is-stuck) {
+    background: var(--it-forest-deep);
+    color: #fff;
+  }
+
+  .it-header .navbar-collapse.show,
+  .it-header .navbar-collapse.collapsing {
+    max-height: calc(100vh - 88px);
+    max-height: calc(100dvh - 88px);
+    overflow-x: hidden;
+    overflow-y: auto !important;
+    overscroll-behavior-y: contain;
+    touch-action: pan-y;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.42) transparent;
+  }
+
+  .it-header .navbar-collapse.show {
+    height: auto !important;
+  }
+
+  .it-header .navbar-nav .dropdown-menu {
+    position: static;
+    width: 100%;
+    margin-block: 0 8px;
+    transform: none !important;
   }
 }

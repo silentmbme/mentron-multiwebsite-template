@@ -1,4 +1,4 @@
-(() => {
+﻿(() => {
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const contactForm = document.querySelector("#skContactForm");
   if (contactForm) {
@@ -94,11 +94,15 @@
     nav.classList.remove("open");
     menu.setAttribute("aria-expanded", "false");
     menu.setAttribute("aria-label", "Open menu");
+    menu.innerHTML = '<i class="ri-menu-4-line" aria-hidden="true"></i>';
   };
   menu.addEventListener("click", () => {
     const open = nav.classList.toggle("open");
     menu.setAttribute("aria-expanded", String(open));
     menu.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    menu.innerHTML = open
+      ? '<i class="ri-close-line" aria-hidden="true"></i>'
+      : '<i class="ri-menu-4-line" aria-hidden="true"></i>';
   });
   nav
     .querySelectorAll("a")

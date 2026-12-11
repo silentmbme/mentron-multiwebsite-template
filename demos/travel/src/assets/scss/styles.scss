@@ -3029,7 +3029,9 @@ body.tr-site {
   .tr-nav .dropdown-menu {
     position: static;
     float: none;
-    margin: 0 0 8px 8px;
+    width: 100%;
+    min-width: 0;
+    margin: 0 0 8px;
   }
   .tr-nav__cta {
     margin-top: 8px;
@@ -5616,5 +5618,36 @@ body.tr-site {
   }
   .tr-about-invite h2 {
     font-size: 38px;
+  }
+}
+
+.tr-header.is-scrolled {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 1030;
+}
+.tr-header.is-scrolled .tr-nav {
+  width: min(100% - 32px, 1360px);
+  border-color: rgba(255, 255, 255, .16);
+  border-radius: 0 0 16px 16px;
+  background: rgba(15, 55, 91, .96);
+  box-shadow: 0 12px 30px rgba(4, 22, 40, .2);
+}
+
+
+/* Mobile header menu scrolling: keep all navigation reachable. */
+@media (max-width: 991.98px) {
+  .tr-nav .navbar-collapse.show,
+  .tr-nav .navbar-collapse.collapsing {
+    max-height: calc(100vh - 68px);
+    max-height: calc(100dvh - 68px);
+    overflow-x: hidden;
+    overflow-y: auto !important;
+    overscroll-behavior-y: auto;
+    touch-action: pan-y;
+    -webkit-overflow-scrolling: touch;
+  }
+  .tr-nav .navbar-collapse.show {
+    height: auto !important;
   }
 }

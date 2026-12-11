@@ -28,6 +28,7 @@
   box-sizing: border-box;
 }
 html {
+  overflow-x: clip;
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
 }
@@ -628,6 +629,7 @@ body.cn-site {
   letter-spacing: -0.07em;
   line-height: 0.97;
   text-wrap: balance;
+  word-break: break-all;
 }
 .cn-section-head h2 em,
 .cn-mentors__copy h2 em,
@@ -2688,8 +2690,10 @@ body.cn-site {
   height: 100%;
   object-fit: contain;
 }
-.cn-brand__logo--base {
-  filter: brightness(0) invert(1);
+@media (min-width: 991.98px) {
+  .cn-brand__logo--base {
+    filter: brightness(0) invert(1);
+  }
 }
 .cn-brand__logo--mark {
   clip-path: inset(0 71.4% 0 0);
@@ -6829,6 +6833,660 @@ body.cn-site {
   .cn-hero__book-motif {
     animation: none;
     transition: none;
+  }
+}
+.cn-enroll-hero {
+  padding: 36px 0 0;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 88% 18%,
+      rgba(215, 238, 114, 0.3),
+      transparent 25%),
+    var(--cn-cream);
+}
+.cn-enroll-hero__inner {
+  position: relative;
+}
+.cn-enroll-hero__content {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 36px;
+  padding: 42px 0 38px;
+}
+.cn-enroll-hero__content h1 {
+  max-width: 720px;
+  margin: 18px 0;
+  color: var(--cn-ink);
+  font-size: clamp(46px, 7vw, 82px);
+  font-weight: 700;
+  letter-spacing: -0.075em;
+  line-height: 0.98;
+}
+.cn-enroll-hero__content h1 em,
+.cn-enroll-form__heading h2 em,
+.cn-enroll-summary h2 em {
+  color: #648b5b;
+  font-style: normal;
+}
+.cn-enroll-hero__content p {
+  max-width: 540px;
+  margin: 0;
+  color: var(--cn-muted);
+  font-size: 17px;
+  line-height: 1.7;
+}
+.cn-enroll-hero__promise {
+  display: flex;
+  flex: 0 0 290px;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid var(--cn-line);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.82);
+}
+.cn-enroll-hero__promise > i {
+  display: grid;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 14px;
+  background: var(--cn-sage);
+  color: var(--cn-green);
+  font-size: 22px;
+}
+.cn-enroll-hero__promise div,
+.cn-enroll-reassurance span {
+  display: grid;
+  gap: 4px;
+}
+.cn-enroll-hero__promise b {
+  color: var(--cn-ink);
+  font-size: 14px;
+}
+.cn-enroll-hero__promise span {
+  color: var(--cn-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.cn-enroll-steps {
+  display: flex;
+  gap: clamp(18px, 5vw, 62px);
+  margin: 0;
+  padding: 20px 0;
+  border-top: 1px solid var(--cn-line);
+  list-style: none;
+}
+.cn-enroll-steps li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #8a958d;
+  font-size: 12px;
+}
+.cn-enroll-steps li > span {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid var(--cn-line);
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 800;
+}
+.cn-enroll-steps li.is-current {
+  color: var(--cn-ink);
+}
+.cn-enroll-steps li.is-current > span {
+  border-color: var(--cn-green);
+  background: var(--cn-green);
+  color: #fff;
+}
+.cn-enroll-main {
+  background: #f4f6f1;
+}
+.cn-enroll-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(300px, 0.75fr);
+  align-items: start;
+  gap: clamp(22px, 4vw, 50px);
+}
+.cn-enroll-form,
+.cn-enroll-summary {
+  min-width: 0;
+  padding: clamp(22px, 3.5vw, 42px);
+  border: 1px solid var(--cn-line);
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 18px 55px rgba(30, 54, 43, 0.055);
+}
+.cn-enroll-form__heading {
+  margin-bottom: 30px;
+}
+.cn-enroll-form__heading h2,
+.cn-enroll-summary > h2 {
+  margin: 14px 0 10px;
+  color: var(--cn-ink);
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 700;
+  letter-spacing: -0.065em;
+  line-height: 1;
+}
+.cn-enroll-form__heading p {
+  margin: 0;
+  color: var(--cn-muted);
+  font-size: 14px;
+}
+.cn-enroll-fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 24px 0;
+  border: 0;
+  border-top: 1px solid var(--cn-line);
+}
+.cn-enroll-fieldset legend {
+  display: flex;
+  float: none;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin: 0 0 18px;
+  color: var(--cn-ink);
+  font-size: 17px;
+  font-weight: 700;
+}
+.cn-enroll-fieldset legend > span {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--cn-sage);
+  color: var(--cn-green);
+  font-size: 11px;
+}
+.cn-enroll-fieldset label,
+.cn-enroll-label {
+  display: block;
+  margin: 0 0 7px;
+  color: var(--cn-ink);
+  font-size: 12px;
+  font-weight: 700;
+}
+.cn-enroll-fieldset input:not([type=checkbox]):not([type=radio]),
+.cn-enroll-fieldset select,
+.cn-enroll-coupon input {
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 13px;
+  border: 1px solid var(--cn-line);
+  border-radius: 10px;
+  outline: 0;
+  background: #fff;
+  color: var(--cn-ink);
+  font: inherit;
+  font-size: 13px;
+}
+.cn-enroll-fieldset input:focus,
+.cn-enroll-fieldset select:focus,
+.cn-enroll-coupon input:focus {
+  border-color: var(--cn-green);
+  box-shadow: 0 0 0 3px rgba(23, 77, 69, 0.1);
+}
+.cn-enroll-fieldset small,
+.cn-enroll-coupon > small {
+  display: block;
+  margin-top: 7px;
+  color: var(--cn-muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+.cn-enroll-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 14px;
+}
+.cn-enroll-fields > div {
+  min-width: 0;
+}
+.cn-enroll-payment-options {
+  display: grid;
+  gap: 10px;
+}
+.cn-enroll-payment {
+  position: relative;
+  display: flex !important;
+  align-items: center;
+  gap: 12px;
+  margin: 0 !important;
+  padding: 14px;
+  border: 1px solid var(--cn-line);
+  border-radius: 13px;
+  cursor: pointer;
+}
+.cn-enroll-payment.is-selected {
+  border-color: var(--cn-green);
+  background: #f6f9f3;
+  box-shadow: inset 0 0 0 1px var(--cn-green);
+}
+.cn-enroll-payment input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.cn-enroll-payment > i:first-of-type {
+  display: grid;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 11px;
+  background: var(--cn-sage);
+  color: var(--cn-green);
+  font-size: 19px;
+}
+.cn-enroll-payment > span {
+  display: grid;
+  flex: 1;
+  gap: 3px;
+}
+.cn-enroll-payment b {
+  color: var(--cn-ink);
+  font-size: 13px;
+}
+.cn-enroll-payment small {
+  margin: 0;
+  font-weight: 400;
+}
+.cn-enroll-payment > i:last-child {
+  color: var(--cn-green);
+  font-size: 19px;
+  opacity: 0;
+}
+.cn-enroll-payment.is-selected > i:last-child {
+  opacity: 1;
+}
+.cn-enroll-consent {
+  display: flex !important;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 17px 0 0 !important;
+  color: var(--cn-muted) !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  line-height: 1.55;
+}
+.cn-enroll-consent input {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  accent-color: var(--cn-green);
+}
+.cn-enroll-consent a {
+  color: var(--cn-green);
+  font-weight: 700;
+  text-decoration: underline;
+}
+.cn-enroll-submit {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  min-height: 54px;
+  margin-top: 4px;
+  border: 0;
+  color: var(--cn-green-deep);
+  font-size: 14px;
+}
+.cn-enroll-status {
+  margin: 12px 0 0;
+  color: var(--cn-green);
+  font-size: 13px;
+  font-weight: 600;
+}
+.cn-enroll-secure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin: 13px 0 0;
+  color: var(--cn-muted);
+  font-size: 11px;
+  text-align: center;
+}
+.cn-enroll-summary {
+  position: sticky;
+  top: 24px;
+  padding: clamp(20px, 2.6vw, 30px);
+}
+.cn-enroll-summary__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.cn-enroll-summary__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--cn-green);
+  font-size: 10px;
+  font-weight: 700;
+}
+.cn-enroll-summary > h2 {
+  margin-bottom: 22px;
+  font-size: 36px;
+}
+.cn-enroll-course {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--cn-line);
+}
+.cn-enroll-course > img {
+  width: 92px;
+  height: 88px;
+  border-radius: 12px;
+  object-fit: cover;
+  background: var(--cn-sage);
+}
+.cn-enroll-course > div > span {
+  color: var(--cn-green);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+.cn-enroll-course h3 {
+  margin: 5px 0;
+  color: var(--cn-ink);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+.cn-enroll-course p {
+  margin: 0;
+  color: var(--cn-muted);
+  font-size: 11px;
+}
+.cn-enroll-includes {
+  display: grid;
+  gap: 12px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--cn-line);
+}
+.cn-enroll-includes span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--cn-muted);
+  font-size: 12px;
+}
+.cn-enroll-includes i {
+  color: var(--cn-green);
+  font-size: 17px;
+}
+.cn-enroll-includes b {
+  color: var(--cn-ink);
+}
+.cn-enroll-coupon {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--cn-line);
+}
+.cn-enroll-coupon > div {
+  display: flex;
+  gap: 8px;
+}
+.cn-enroll-coupon input {
+  min-width: 0;
+  min-height: 42px;
+}
+.cn-enroll-coupon button {
+  flex: 0 0 auto;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--cn-sage);
+  color: var(--cn-green);
+  font-size: 12px;
+  font-weight: 800;
+}
+.cn-enroll-totals {
+  display: grid;
+  gap: 12px;
+  padding: 18px 0;
+}
+.cn-enroll-totals > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--cn-muted);
+  font-size: 13px;
+}
+.cn-enroll-totals b {
+  color: var(--cn-ink);
+  font-size: 13px;
+}
+.cn-enroll-totals .cn-enroll-total {
+  margin-top: 2px;
+  padding-top: 15px;
+  border-top: 1px solid var(--cn-line);
+  color: var(--cn-ink);
+  font-size: 15px;
+  font-weight: 700;
+}
+.cn-enroll-totals .cn-enroll-total b {
+  font-size: 22px;
+}
+.cn-enroll-help {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 14px;
+  border-radius: 13px;
+  background: var(--cn-cream);
+}
+.cn-enroll-help > i {
+  display: grid;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--cn-lime);
+  color: var(--cn-green);
+}
+.cn-enroll-help p {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+}
+.cn-enroll-help b {
+  color: var(--cn-ink);
+  font-size: 12px;
+}
+.cn-enroll-help small {
+  color: var(--cn-muted);
+  font-size: 11px;
+}
+.cn-enroll-help a {
+  color: var(--cn-green);
+  font-size: 11px;
+  font-weight: 800;
+}
+.cn-enroll-reassurance {
+  padding: 26px 0;
+  border-top: 1px solid var(--cn-line);
+  background: var(--cn-cream);
+}
+.cn-enroll-reassurance .container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.cn-enroll-reassurance .container > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.cn-enroll-reassurance .container > div > i {
+  color: var(--cn-green);
+  font-size: 23px;
+}
+.cn-enroll-reassurance b {
+  color: var(--cn-ink);
+  font-size: 12px;
+}
+.cn-enroll-reassurance small {
+  color: var(--cn-muted);
+  font-size: 10px;
+}
+@media (max-width: 991.98px) {
+  .cn-enroll-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(270px, 0.82fr);
+    gap: 18px;
+  }
+  .cn-enroll-summary {
+    top: 16px;
+  }
+}
+@media (max-width: 767.98px) {
+  .cn-enroll-hero__content {
+    display: grid;
+    gap: 24px;
+    padding: 34px 0;
+  }
+  .cn-enroll-hero__promise {
+    width: 100%;
+    max-width: 400px;
+  }
+  .cn-enroll-steps {
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .cn-enroll-steps li {
+    gap: 6px;
+    font-size: 10px;
+  }
+  .cn-enroll-layout {
+    grid-template-columns: 1fr;
+  }
+  .cn-enroll-summary {
+    position: static;
+    grid-row: 1;
+  }
+  .cn-enroll-reassurance .container {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .cn-enroll-reassurance .container > div {
+    justify-content: flex-start;
+  }
+}
+@media (max-width: 480px) {
+  .cn-enroll-steps li {
+    align-items: center;
+  }
+  .cn-enroll-steps li b {
+    max-width: 66px;
+    line-height: 1.25;
+  }
+  .cn-enroll-form,
+  .cn-enroll-summary {
+    padding: 21px 17px;
+    border-radius: 17px;
+  }
+  .cn-enroll-fields {
+    grid-template-columns: 1fr;
+  }
+  .cn-enroll-course {
+    grid-template-columns: 76px minmax(0, 1fr);
+  }
+  .cn-enroll-course > img {
+    width: 76px;
+    height: 76px;
+  }
+  .cn-enroll-summary__top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+.cn-enroll-status.is-success,
+.cn-enroll-coupon small.is-success {
+  color: var(--cn-green);
+}
+.cn-enroll-coupon small.is-error {
+  color: #b44735;
+}
+.cn-enroll-page .cn-library-hero.cn-enroll-hero {
+  min-height: 570px;
+  padding: 138px 0 0;
+  color: #fff;
+  background:
+    radial-gradient(
+      ellipse at 78% 15%,
+      rgba(215, 238, 114, 0.2),
+      transparent 28%),
+    linear-gradient(
+      128deg,
+      #103b35 0%,
+      #174d45 56%,
+      #23695b 100%);
+}
+.cn-enroll-note .container {
+  align-items: center;
+}
+.cn-enroll-note .cn-enroll-steps {
+  flex: 1;
+  justify-content: flex-end;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.cn-enroll-note .cn-enroll-steps li {
+  color: var(--cn-muted);
+}
+.cn-enroll-note .cn-enroll-steps li.is-current {
+  color: var(--cn-ink);
+}
+.cn-enroll-note .cn-enroll-steps li > span {
+  background: #fff;
+}
+.cn-enroll-note .cn-enroll-steps li.is-current > span {
+  background: var(--cn-green);
+}
+@media (max-width: 767.98px) {
+  .cn-enroll-page .cn-library-hero.cn-enroll-hero {
+    min-height: auto;
+    padding-top: 120px;
+  }
+  .cn-enroll-note .container {
+    align-items: flex-start;
+  }
+  .cn-enroll-note .cn-enroll-steps {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+@media (max-width: 991.98px) {
+  .cn-nav .navbar-collapse.show,
+  .cn-nav .navbar-collapse.collapsing {
+    max-height: calc(100vh - 92px);
+    max-height: calc(100dvh - 92px);
+    overflow-x: hidden;
+    overflow-y: auto !important;
+    overscroll-behavior-y: auto;
+    touch-action: pan-y;
+    -webkit-overflow-scrolling: touch;
+  }
+  .cn-nav .navbar-collapse.show {
+    height: auto !important;
   }
 }
 /*# sourceMappingURL=styles.css.map */

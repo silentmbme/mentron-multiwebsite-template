@@ -11,6 +11,17 @@
   updateHeader();
   window.addEventListener("scroll", updateHeader, { passive: true });
   const nav = document.querySelector("#creativeNav");
+  const navToggle = document.querySelector(".cs-nav-toggle");
+  nav?.addEventListener("show.bs.collapse", () => header?.classList.add("is-nav-open"));
+  nav?.addEventListener("hide.bs.collapse", () => header?.classList.remove("is-nav-open"));
+  nav?.addEventListener("shown.bs.collapse", () => navToggle?.setAttribute("aria-label", "Close navigation"));
+  nav?.addEventListener("hidden.bs.collapse", () => navToggle?.setAttribute("aria-label", "Open navigation"));
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && nav?.classList.contains("show") && window.bootstrap) {
+      window.bootstrap.Collapse.getOrCreateInstance(nav).hide();
+      navToggle?.focus();
+    }
+  });
   nav?.querySelectorAll("a[href]").forEach((link) =>
     link.addEventListener("click", () => {
       if (window.bootstrap && nav.classList.contains("show"))
@@ -22,8 +33,26 @@
       const toggle = item.querySelector('[data-bs-toggle="dropdown"]');
       if (!toggle) return;
       const dropdown = window.bootstrap.Dropdown.getOrCreateInstance(toggle);
-      item.addEventListener("mouseenter", () => dropdown.show());
-      item.addEventListener("mouseleave", () => dropdown.hide());
+      const menu = item.querySelector(".dropdown-menu");
+      let closeTimer;
+      const queueClose = () => {
+        window.clearTimeout(closeTimer);
+        closeTimer = window.setTimeout(() => {
+          if (!item.matches(":hover") && !item.contains(document.activeElement))
+            dropdown.hide();
+        }, 350);
+      };
+      item.addEventListener("mouseenter", () => {
+        window.clearTimeout(closeTimer);
+        dropdown.show();
+      });
+      item.addEventListener("mouseleave", queueClose);
+      item.addEventListener("focusin", () => {
+        window.clearTimeout(closeTimer);
+        dropdown.show();
+      });
+      item.addEventListener("focusout", queueClose);
+      menu?.addEventListener("mouseenter", () => window.clearTimeout(closeTimer));
     });
   }
 

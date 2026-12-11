@@ -54,18 +54,33 @@
     const submenu = trigger.nextElementSibling;
     if (!menuItem || !submenu) return;
 
-    const setExpanded = (expanded) =>
+    const setExpanded = (expanded) => {
       trigger.setAttribute("aria-expanded", String(expanded));
+      menuItem.classList.toggle("is-hover-open", expanded);
+    };
+    let closeTimer;
+    const queueClose = () => {
+      window.clearTimeout(closeTimer);
+      closeTimer = window.setTimeout(() => {
+        if (!menuItem.matches(":hover") && !menuItem.contains(document.activeElement))
+          setExpanded(false);
+      }, 350);
+    };
 
     menuItem.addEventListener("mouseenter", () => {
-      if (window.innerWidth >= 992) setExpanded(true);
+      if (window.innerWidth < 992) return;
+      window.clearTimeout(closeTimer);
+      setExpanded(true);
     });
     menuItem.addEventListener("mouseleave", () => {
-      if (window.innerWidth >= 992) setExpanded(false);
+      if (window.innerWidth >= 992) queueClose();
     });
-    menuItem.addEventListener("focusin", () => setExpanded(true));
+    menuItem.addEventListener("focusin", () => {
+      window.clearTimeout(closeTimer);
+      setExpanded(true);
+    });
     menuItem.addEventListener("focusout", (event) => {
-      if (!menuItem.contains(event.relatedTarget)) setExpanded(false);
+      if (!menuItem.contains(event.relatedTarget)) queueClose();
     });
     trigger.addEventListener("click", () => {
       window.setTimeout(() => {

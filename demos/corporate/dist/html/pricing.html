@@ -9,6 +9,23 @@
   data-menu-position="scrollable"
 >
   <head>
+    <script>
+      (() => {
+        const root = document.documentElement;
+        if (window.innerWidth < 992) root.setAttribute("toggled", "close");
+        document.addEventListener("click", (event) => {
+          const button = event.target.closest?.(".corporate-header .sidemenu-toggle1");
+          if (!button || window.innerWidth >= 992) return;
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          const isOpen = root.getAttribute("toggled") === "open";
+          root.setAttribute("toggled", isOpen ? "close" : "open");
+          button.classList.toggle("is-open", !isOpen);
+          button.setAttribute("aria-expanded", String(!isOpen));
+          button.setAttribute("aria-label", isOpen ? "Open navigation" : "Close navigation");
+        }, true);
+      })();
+    </script>
     <!-- META DATA -->
     <meta charset="UTF-8" />
     <meta
@@ -16,15 +33,15 @@
       content="width=device-width, initial-scale=1.0, user-scalable=0"
     />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="title" content="Mentron | Connected Corporate Advisory &amp; Transformation" />
     
     <meta
       name="keywords"
-      content="agency html5 template, agency website template, bootstrap html responsive template, creative agency template, creative html template, creative portfolio html template, design portfolio template, digital agency html template, digital marketing agency, html bootstrap template, html5 portfolio template, marketing agency template, portfolio showcase template, portfolio site template, website portfolio template."
+      content="corporate advisory, business transformation, strategy consulting, operating model, finance transformation, digital enablement, organizational change, risk and resilience, Mentron"
     />
 
     <!-- TITLE -->
     
-
     <!-- Favicon -->
     <link
       rel="icon"
@@ -475,10 +492,12 @@
         <button
           class="sidemenu-toggle1 header-link"
           type="button"
-          data-bs-toggle="sidebar"
+          aria-controls="sidebar"
           aria-label="Open navigation"
+          aria-expanded="false"
         >
-          <i class="ri-menu-line"></i>
+          <i class="ri-menu-line" aria-hidden="true"></i>
+          <i class="ri-close-line" aria-hidden="true"></i>
         </button>
       </div>
     </div>

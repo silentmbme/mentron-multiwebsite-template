@@ -1,4 +1,10 @@
 (() => {
+  const header = document.querySelector(".tr-header");
+  const syncStickyHeader = () =>
+    header?.classList.toggle("is-scrolled", window.scrollY > 48);
+  syncStickyHeader();
+  window.addEventListener("scroll", syncStickyHeader, { passive: true });
+
   const reducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)",
   ).matches;
@@ -740,7 +746,9 @@
     const item = toggle.closest(".dropdown");
     const dropdownMenu = item?.querySelector(".dropdown-menu");
     if (!item || !dropdownMenu) return;
+    let closeTimer;
     const setOpen = (open) => {
+      window.clearTimeout(closeTimer);
       closeDestinationDropdowns(open ? item : null);
       item.classList.toggle("show", open);
       dropdownMenu.classList.toggle("show", open);
@@ -753,16 +761,22 @@
       if (
         event.pointerType === "mouse" &&
         window.matchMedia("(min-width: 992px)").matches
-      )
+      ) {
+        window.clearTimeout(closeTimer);
         setOpen(true);
+      }
     });
     item.addEventListener("pointerleave", (event) => {
       if (
         event.pointerType === "mouse" &&
-        window.matchMedia("(min-width: 992px)").matches &&
-        !item.contains(document.activeElement)
-      )
-        setOpen(false);
+        window.matchMedia("(min-width: 992px)").matches
+      ) {
+        window.clearTimeout(closeTimer);
+        closeTimer = window.setTimeout(() => {
+          if (!item.matches(":hover") && !item.contains(document.activeElement))
+            setOpen(false);
+        }, 350);
+      }
     });
     dropdownMenu
       .querySelectorAll("a")

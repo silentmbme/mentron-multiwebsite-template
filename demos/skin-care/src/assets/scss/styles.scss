@@ -1,4 +1,4 @@
-@use "variables";
+﻿@use "variables";
 @use "story";
 @use "treatments";
 @use "specialist";
@@ -7,11 +7,13 @@
   box-sizing: border-box;
 }
 html {
+  overflow-x: clip;
   scroll-behavior: smooth;
   scroll-padding-top: 30px;
 }
 body {
   margin: 0;
+  overflow-x: clip;
   background: var(--sk-paper);
   color: var(--sk-ink);
   font: 400 16px/1.6 var(--sk-body);
@@ -219,6 +221,7 @@ section[id] {
   white-space: nowrap;
 }
 .sk-menu {
+  display: none;
   background: none;
   border: 0;
   color: #f6f6ed;
@@ -945,6 +948,13 @@ section[id] {
     padding: 12px 16px;
     justify-content: space-between;
   }
+  .sk-menu {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    cursor: pointer;
+  }
   .sk-header nav {
     display: none;
     position: absolute;
@@ -1298,5 +1308,24 @@ section[id] {
   *:after {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+.sk-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+
+/* Mobile navigation reachability: skin-care. */
+@media (max-width: 767px) {
+  .sk-header nav.open {
+    max-height: calc(100vh - 118px);
+    max-height: calc(100dvh - 118px);
+    overflow-y: auto;
+    overscroll-behavior-y: auto;
+    touch-action: pan-y;
+    -webkit-overflow-scrolling: touch;
   }
 }

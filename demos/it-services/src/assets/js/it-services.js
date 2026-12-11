@@ -9,6 +9,27 @@
   syncHeader();
   window.addEventListener("scroll", syncHeader, { passive: true });
 
+  const mobileNav = document.querySelector("#itServicesNav");
+  const mobileNavQuery = window.matchMedia("(max-width: 991.98px)");
+  const syncMobileNavigation = (open) => {
+    const locked = mobileNavQuery.matches && open;
+    header?.classList.toggle("is-menu-open", locked);
+    document.documentElement.classList.toggle("it-nav-open", locked);
+    document.body.classList.toggle("it-nav-open", locked);
+  };
+
+  mobileNav?.addEventListener("shown.bs.collapse", () =>
+    syncMobileNavigation(true),
+  );
+  mobileNav?.addEventListener("hidden.bs.collapse", () =>
+    syncMobileNavigation(false),
+  );
+  window.addEventListener(
+    "resize",
+    () => syncMobileNavigation(mobileNav?.classList.contains("show") || false),
+    { passive: true },
+  );
+
   document
     .querySelectorAll("#itServicesNav .nav-link:not(.dropdown-toggle)")
     .forEach((link) => {

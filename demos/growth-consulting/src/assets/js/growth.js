@@ -1,4 +1,30 @@
 (() => {
+  const growthNav = document.querySelector("#growthNav");
+  const growthNavToggle = document.querySelector(
+    '[data-bs-target="#growthNav"]',
+  );
+  growthNav?.addEventListener("shown.bs.collapse", () =>
+    growthNavToggle?.setAttribute("aria-label", "Close navigation"),
+  );
+  growthNav?.addEventListener("hidden.bs.collapse", () =>
+    growthNavToggle?.setAttribute("aria-label", "Open navigation"),
+  );
+  document.addEventListener("keydown", (event) => {
+    if (
+      event.key === "Escape" &&
+      growthNav?.classList.contains("show") &&
+      window.bootstrap
+    ) {
+      window.bootstrap.Collapse.getOrCreateInstance(growthNav).hide();
+      growthNavToggle?.focus();
+    }
+  });
+  growthNav?.querySelectorAll("a[href]").forEach((link) =>
+    link.addEventListener("click", () => {
+      if (growthNav.classList.contains("show") && window.bootstrap)
+        window.bootstrap.Collapse.getOrCreateInstance(growthNav).hide();
+    }),
+  );
   const levers = {
     pricing: {
       number: "LEVER 01 / 05",

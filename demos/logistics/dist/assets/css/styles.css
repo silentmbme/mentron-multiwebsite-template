@@ -27,6 +27,7 @@
   box-sizing: border-box;
 }
 html {
+  overflow-x: clip;
   scroll-behavior: smooth;
 }
 body.log-site {
@@ -127,6 +128,11 @@ body.log-site {
   border-radius: 3px;
   background: var(--log-lime);
   content: "";
+}
+@media (max-width: 991.98px) {
+  .log-nav .nav-link.is-active::after {
+    margin: 5px 0 0;
+  }
 }
 .log-nav__cta,
 .log-button {
@@ -3083,6 +3089,7 @@ body.log-site {
   .log-footer,
   .log-footer .log-container {
     width: calc(100% - 30px);
+    margin-inline: auto;
   }
   .log-header {
     position: absolute;
@@ -3480,12 +3487,28 @@ body.log-site {
     transform: translateX(-50%);
   }
 }
-@media (min-width: 992px) {
-  .log-nav .dropdown:hover > .log-mega-menu {
+@media (min-width: 992px) and (hover: hover) {
+  .log-nav .dropdown > .log-mega-menu,
+  .log-nav .dropdown > .log-resource-menu {
+    display: block;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.16s ease 0.2s, visibility 0s linear 0.36s;
+  }
+  .log-nav .dropdown > .log-mega-menu {
     display: grid;
   }
-  .log-nav .dropdown:hover > .log-resource-menu {
-    display: block;
+  .log-nav .dropdown:hover > .log-mega-menu,
+  .log-nav .dropdown:focus-within > .log-mega-menu,
+  .log-nav .dropdown.show > .log-mega-menu,
+  .log-nav .dropdown:hover > .log-resource-menu,
+  .log-nav .dropdown:focus-within > .log-resource-menu,
+  .log-nav .dropdown.show > .log-resource-menu {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+    transition-delay: 0s;
   }
 }
 @media (max-width: 991.98px) {
@@ -6625,6 +6648,209 @@ body.log-site {
   }
   .log-pricing .log-plan {
     min-height: 0;
+  }
+}
+.log-contact-main.log-section .log-container {
+  padding-inline: 2rem;
+}
+.log-contact-map.log-section .log-container {
+  padding-inline: 2rem;
+}
+.log-contact-next.log-section .log-container {
+  padding-inline: 2rem;
+}
+.log-about-story.log-section .log-container {
+  padding-inline: 2rem;
+}
+.log-about-principles.log-section .log-container {
+  padding-inline: 2rem;
+}
+.log-about-cta.log-section .log-container {
+  padding-inline: 2rem;
+}
+.log-faq.log-section.log-faq-page__content .log-container {
+  padding-inline: 2rem;
+}
+.log-feature-pillars.log-section .log-container {
+  padding-inline: 2rem;
+}
+.log-feature-control.log-section .log-container {
+  padding-inline: 2rem;
+}
+.log-feature-automation.log-section .log-container {
+  padding-inline: 2rem;
+}
+.log-feature-insights.log-section .log-container {
+  padding-inline: 2rem;
+}
+.log-header.is-scrolled {
+  position: fixed;
+  z-index: 1030;
+  top: 0;
+  right: 0;
+  left: 0;
+  background: rgba(3, 60, 59, 0.97);
+  box-shadow: 0 12px 30px rgba(3, 35, 37, 0.2);
+  backdrop-filter: blur(14px);
+}
+.log-header.is-scrolled .log-topline {
+  display: none;
+}
+.log-header.is-scrolled .log-nav {
+  width: min(1185px, 100% - 32px);
+  margin: 0 auto;
+  border-color: transparent;
+  border-radius: 0 0 15px 15px;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+@media (max-width: 991.98px) {
+  html.log-nav-open,
+  body.log-nav-open {
+    overflow: hidden;
+  }
+  .log-header.is-menu-open {
+    position: fixed;
+    z-index: 1055;
+    inset: 0 0 auto;
+    background: rgba(3, 60, 59, 0.98);
+    box-shadow: 0 12px 30px rgba(3, 35, 37, 0.2);
+    backdrop-filter: blur(14px);
+  }
+  .log-header.is-menu-open .log-topline {
+    display: none;
+  }
+  .log-header.is-menu-open .log-nav,
+  .log-header.is-scrolled.is-menu-open .log-nav {
+    width: min(1185px, 100% - 32px);
+    margin: 0 auto;
+    border-color: transparent;
+    border-radius: 0 0 15px 15px;
+    background: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+  .log-nav .navbar-collapse.show,
+  .log-nav .navbar-collapse.collapsing {
+    max-height: calc(100vh - 88px);
+    max-height: calc(100dvh - 88px);
+    overflow-x: hidden;
+    overflow-y: auto !important;
+    overscroll-behavior-y: contain;
+    touch-action: pan-y;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.45) transparent;
+  }
+  .log-nav .navbar-collapse.show {
+    height: auto !important;
+  }
+  .log-nav .dropdown-menu {
+    position: static !important;
+    width: 100%;
+    margin-block: 4px 8px;
+    transform: none !important;
+  }
+}
+@media (max-width: 767.98px) {
+  .log-header.is-menu-open .log-nav,
+  .log-header.is-scrolled.is-menu-open .log-nav {
+    width: calc(100% - 30px);
+    padding: 10px 12px;
+  }
+}
+@media (max-width: 767.98px) {
+  .log-nav,
+  .log-header.is-scrolled .log-nav,
+  .log-header.is-menu-open .log-nav,
+  .log-header.is-scrolled.is-menu-open .log-nav {
+    width: calc(100% - 30px);
+    margin: 12px auto 0;
+    padding: 10px 12px;
+  }
+  .log-header.is-scrolled .log-nav,
+  .log-header.is-menu-open .log-nav,
+  .log-header.is-scrolled.is-menu-open .log-nav {
+    margin-top: 0;
+  }
+  .log-nav > .log-container {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .log-nav .log-brand {
+    flex: 0 1 auto;
+    min-width: 0;
+    font-size: clamp(18px, 6vw, 22px);
+  }
+  .log-nav__toggle {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    place-items: center;
+    margin: 0 0 0 auto;
+    padding: 0;
+    border: 0;
+    border-radius: 10px;
+    background: var(--log-lime);
+    color: var(--log-teal-deep);
+  }
+  .log-nav__toggle i {
+    font-size: 21px;
+    line-height: 1;
+  }
+  .log-nav .navbar-collapse {
+    flex-basis: 100%;
+    width: 100%;
+  }
+  .log-hero__frame {
+    min-height: 0;
+  }
+  .log-hero__content {
+    width: 100%;
+    padding: 55px 18px 22px;
+  }
+  .log-hero h1 {
+    max-width: 100%;
+    font-size: clamp(40px, 12.5vw, 66px);
+    line-height: 0.96;
+    letter-spacing: -0.06em;
+    overflow-wrap: anywhere;
+  }
+  .log-hero__content > p {
+    max-width: 100%;
+    line-height: 1.55;
+  }
+  .log-hero__visual {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: clamp(260px, 84vw, 360px);
+    margin-top: 16px;
+    overflow: hidden;
+  }
+  .log-hero__visual > img {
+    width: 100%;
+    height: 100%;
+    object-position: center 55%;
+  }
+  .log-hero__alert {
+    top: 14px;
+    right: 14px;
+  }
+  .log-hero__route {
+    right: 14px;
+    bottom: 14px;
+    min-width: min(230px, 100% - 28px);
+  }
+}
+@media (max-width: 991.98px) {
+  .log-services-swiper {
+    overflow: hidden;
   }
 }
 /*# sourceMappingURL=styles.css.map */

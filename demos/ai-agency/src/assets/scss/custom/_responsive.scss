@@ -545,7 +545,7 @@
     top: 0.25rem;
   }
   .neo-header__shell {
-    width: calc(100% - 0.5rem);
+    width: calc(100% - 1.5rem);
     min-height: 62px;
   }
   .neo-brand {
@@ -703,5 +703,23 @@
   }
   .neo-footer__bottom > div {
     gap: 1rem;
+  }
+}
+
+
+/* Mobile header menu scrolling: keep all navigation reachable. */
+@media (max-width: 991.98px) {
+  .neo-header .navbar-collapse.show,
+  .neo-header .navbar-collapse.collapsing {
+    max-height: calc(100vh - 92px);
+    max-height: calc(100dvh - 92px);
+    overflow-x: hidden;
+    overflow-y: auto !important;
+    overscroll-behavior-y: auto;
+    touch-action: pan-y;
+    -webkit-overflow-scrolling: touch;
+  }
+  .neo-header .navbar-collapse.show {
+    height: auto !important;
   }
 }

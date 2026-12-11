@@ -899,8 +899,17 @@ h2 {
   }
 }
 @media (max-width: 479px) {
+  .market-nav > .market-container {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
   .market-nav-group {
     gap: 0;
+    flex-wrap: wrap;
+  }
+  .market-nav-support {
+    margin-inline-start: auto;
   }
   .market-nav a {
     padding-inline: 6px;
@@ -3450,4 +3459,28 @@ h2 {
   .gm-panel-aside {
     max-width: 500px;
   }
+}
+
+.market-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background: #fff;
+}
+
+
+/* Mobile navigation reachability: grocery-store. */
+@media (max-width: 767px) {
+  .market-nav > .market-container {
+    justify-content: flex-start;
+    gap: 8px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .market-nav > .market-container::-webkit-scrollbar { display: none; }
+  .market-nav-group,
+  .market-nav-support { flex: 0 0 auto; }
+  .market-nav-group { white-space: nowrap; }
 }

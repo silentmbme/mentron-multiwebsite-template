@@ -2396,4 +2396,10 @@ h3 {
     transform: none;
   }
 }
+.fit-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background: var(--fit-paper);
+}
 /*# sourceMappingURL=styles.css.map */

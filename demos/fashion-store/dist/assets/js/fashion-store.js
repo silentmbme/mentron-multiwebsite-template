@@ -786,11 +786,30 @@
     });
   }
 
-  document.querySelectorAll('#fashionNav a[href^="#"]').forEach((link) => {
+  const fashionNav = document.querySelector("#fashionNav");
+  const fashionNavToggle = document.querySelector(
+    '[data-bs-target="#fashionNav"]',
+  );
+  fashionNav?.addEventListener("shown.bs.collapse", () =>
+    fashionNavToggle?.setAttribute("aria-label", "Close navigation"),
+  );
+  fashionNav?.addEventListener("hidden.bs.collapse", () =>
+    fashionNavToggle?.setAttribute("aria-label", "Open navigation"),
+  );
+  document.addEventListener("keydown", (event) => {
+    if (
+      event.key === "Escape" &&
+      fashionNav?.classList.contains("show") &&
+      window.bootstrap
+    ) {
+      window.bootstrap.Collapse.getOrCreateInstance(fashionNav).hide();
+      fashionNavToggle?.focus();
+    }
+  });
+  document.querySelectorAll("#fashionNav a[href]").forEach((link) => {
     link.addEventListener("click", () => {
-      const collapse = document.querySelector("#fashionNav.show");
-      if (collapse && window.bootstrap)
-        window.bootstrap.Collapse.getOrCreateInstance(collapse).hide();
+      if (fashionNav?.classList.contains("show") && window.bootstrap)
+        window.bootstrap.Collapse.getOrCreateInstance(fashionNav).hide();
     });
   });
 

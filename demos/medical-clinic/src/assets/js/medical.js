@@ -583,6 +583,7 @@
       "(min-width: 992px) and (hover: hover) and (pointer: fine)",
     );
     let closeTimer;
+    const servicesMenu = servicesItem.querySelector(".mc-services-menu");
     servicesItem.addEventListener("pointerenter", () => {
       if (!hoverEnabled.matches) return;
       clearTimeout(closeTimer);
@@ -590,8 +591,12 @@
     });
     servicesItem.addEventListener("pointerleave", () => {
       if (!hoverEnabled.matches) return;
-      closeTimer = setTimeout(() => dropdown.hide(), 180);
+      closeTimer = setTimeout(() => {
+        if (!servicesItem.matches(":hover") && !servicesItem.contains(document.activeElement))
+          dropdown.hide();
+      }, 350);
     });
+    servicesMenu?.addEventListener("pointerenter", () => clearTimeout(closeTimer));
     servicesItem.addEventListener("focusout", (event) => {
       if (!servicesItem.contains(event.relatedTarget)) dropdown.hide();
     });

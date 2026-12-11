@@ -190,6 +190,24 @@ a {
   padding-block: 8px;
   padding-inline: 4px;
 }
+@media (min-width: 768px) and (max-width: 1199px) {
+  .health-nav > .health-container {
+    width: min(100% - 24px, 1320px);
+  }
+  .health-nav > div {
+    gap: 4px;
+    padding-inline: 0;
+  }
+  .health-nav a {
+    padding-inline: 4px;
+  }
+}
+@media (min-width: 992px) {
+  .health-footer-grid {
+    --bs-gutter-x: 1.5rem;
+    margin-inline: 0;
+  }
+}
 .health-nav a {
   display: inline-flex;
   align-items: center;
@@ -2467,4 +2485,25 @@ html:has(.health-panel[data-mode="cart"][open]) {
   .health-detail-delivery-cards {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+.health-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+
+/* Mobile navigation reachability: medical-store. */
+@media (max-width: 767px) {
+  .health-nav > .health-container {
+    flex-wrap: nowrap;
+    gap: 4px 10px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .health-nav > .health-container::-webkit-scrollbar { display: none; }
+  .health-nav > .health-container > a { flex: 0 0 auto; }
 }

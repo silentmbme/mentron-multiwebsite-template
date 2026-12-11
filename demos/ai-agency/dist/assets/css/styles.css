@@ -5,6 +5,7 @@
 }
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 main[id],
 main section[id],
@@ -733,7 +734,7 @@ body.ai-site :is(a, button):focus-visible {
 .neo-footer {
   position: relative;
   overflow: hidden;
-  padding: 1rem 0 1.5rem;
+  padding: 5rem 0 1.5rem;
   background: #06050c;
   color: rgba(255, 255, 255, 0.68);
 }
@@ -6908,7 +6909,7 @@ body.ai-site :is(a, button):focus-visible {
   font-size: 0.9rem;
   line-height: 1.75;
 }
-.neo-team-model__orait {
+.neo-team-model__orbit {
   position: relative;
   min-height: 690px;
 }
@@ -7179,7 +7180,7 @@ body.ai-site :is(a, button):focus-visible {
   .neo-team-page-hero__mosaic {
     min-height: 620px;
   }
-  .neo-team-model__orait {
+  .neo-team-model__orbit {
     min-height: 790px;
   }
   .neo-team-model__role.is-one {
@@ -7215,7 +7216,7 @@ body.ai-site :is(a, button):focus-visible {
   .neo-leader-card figure {
     height: 440px;
   }
-  .neo-team-model__orait {
+  .neo-team-model__orbit {
     display: grid;
     min-height: 0;
     gap: 0.7rem;
@@ -13545,7 +13546,7 @@ body.ai-site :is(a, button):focus-visible {
     top: 0.25rem;
   }
   .neo-header__shell {
-    width: calc(100% - 0.5rem);
+    width: calc(100% - 1.5rem);
     min-height: 62px;
   }
   .neo-brand {
@@ -13703,6 +13704,21 @@ body.ai-site :is(a, button):focus-visible {
   }
   .neo-footer__bottom > div {
     gap: 1rem;
+  }
+}
+@media (max-width: 991.98px) {
+  .neo-header .navbar-collapse.show,
+  .neo-header .navbar-collapse.collapsing {
+    max-height: calc(100vh - 92px);
+    max-height: calc(100dvh - 92px);
+    overflow-x: hidden;
+    overflow-y: auto !important;
+    overscroll-behavior-y: auto;
+    touch-action: pan-y;
+    -webkit-overflow-scrolling: touch;
+  }
+  .neo-header .navbar-collapse.show {
+    height: auto !important;
   }
 }
 /*# sourceMappingURL=styles.css.map */
