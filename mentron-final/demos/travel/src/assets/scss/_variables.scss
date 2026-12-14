@@ -1,0 +1,23 @@
+$tr-ink: #10243c;
+$tr-muted: #64748b;
+$tr-blue: #3578f6;
+$tr-blue-dark: #1454c8;
+$tr-sky: #eef6ff;
+$tr-paper: #ffffff;
+$tr-line: #dce7f3;
+$tr-mint: #dff5ed;
+$tr-display: "Inter Local", "Arial Narrow", Arial, sans-serif;
+$tr-body: "Inter Local", Inter, Arial, sans-serif;
+
+:root {
+  --tr-ink: #{$tr-ink};
+  --tr-muted: #{$tr-muted};
+  --tr-blue: #{$tr-blue};
+  --tr-blue-dark: #{$tr-blue-dark};
+  --tr-sky: #{$tr-sky};
+  --tr-paper: #{$tr-paper};
+  --tr-line: #{$tr-line};
+  --tr-mint: #{$tr-mint};
+  --tr-display: #{$tr-display};
+  --tr-body: #{$tr-body};
+}

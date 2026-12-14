@@ -1,0 +1,184 @@
+@use "../variables";
+/* ######## DARK-STYLES ######## */
+[data-theme-mode="dark"] {
+  .newsLetter-sec {
+    .form-control {
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background-color: transparent;
+    }
+  }
+  .accept-cookies::before {
+    filter: invert(1);
+  }
+  @media (max-width: 991.98px) {
+    &[toggled="open"] .app-toggle-header .brand-main .desktop-logo.logo-dark {
+      display: block;
+    }
+
+    &[toggled="open"] .app-toggle-header .brand-main .desktop-logo.logo-color {
+      display: none;
+    }
+  }
+
+  @media (min-width: 575.98px) {
+    .sticky.sticky-pin .desktop-logo {
+      &.logo-dark {
+        display: block;
+      }
+      &.logo-color {
+        display: none;
+      }
+    }
+  }
+
+  .bg-pattern-1.bg-image1::before {
+    opacity: 0.07;
+  }
+
+  .card .tool-img-white {
+    display: block;
+    opacity: 0.8;
+  }
+
+  .card .tool-img {
+    display: none;
+  }
+
+  .bg-gray-custom {
+    background-color: variables.$gray-100;
+  }
+
+  .pricing-icon {
+    background-color: variables.$primary-04;
+    box-shadow: 0px 5px 10px variables.$primary-02;
+  }
+
+  .choices[data-type*="select-one"] .choices__button {
+    filter: invert(1);
+  }
+
+  .auth-logo {
+    &.logo-color {
+      display: none;
+    }
+
+    &.logo-dark {
+      display: block;
+    }
+  }
+
+  .bg-light {
+    background-color: variables.$default-background !important;
+  }
+
+  .custom-bg::before {
+    opacity: 0.05;
+  }
+
+  .modal-content {
+    background-color: variables.$custom-white;
+  }
+
+  .modal-header {
+    border-bottom: 1px solid variables.$border;
+  }
+
+  .app-img-white {
+    display: block;
+    margin: 0 auto;
+  }
+
+  .app-img {
+    display: none;
+  }
+
+  .dark-invert {
+    filter: invert(1);
+  }
+
+  .dark-opacity1 {
+    opacity: 0.1;
+  }
+
+  .domain-img-white {
+    display: block;
+    opacity: 0.8;
+    margin-inline: auto;
+  }
+
+  .domain-img {
+    display: none;
+  }
+
+  .payment-options1 {
+    background-color: variables.$custom-white;
+  }
+
+  @media (min-width: 991.98px) {
+    .header_4 .desktop-logo {
+      &.logo-color {
+        display: none;
+      }
+      &.logo-dark {
+        display: block;
+      }
+    }
+  }
+  img {
+    &.filter-invert {
+      filter: invert(0);
+    }
+  }
+
+  .btn-glare:after {
+    transform: rotate(133deg);
+  }
+
+  .alert-solid-dark {
+    background-color: rgba(0, 0, 0, 0.25);
+    color: rgba(255, 255, 255, 1);
+    border-color: rgba(0, 0, 0, 0.1);
+
+    .btn-close {
+      color: rgba(255, 255, 255, 1);
+    }
+  }
+
+  .alert-outline-dark {
+    color: rgba(255, 255, 255, 1);
+    border-color: rgba(255, 255, 255, 0.2);
+    .btn-close {
+      color: rgba(255, 255, 255, 1);
+    }
+  }
+
+  .alert-dark {
+    background-color: rgba(0, 0, 0, 0.25);
+    color: rgba(255, 255, 255, 1);
+    border-color: rgba(0, 0, 0, 0.1);
+  }
+
+  .alert .tx-dark {
+    color: rgba(255, 255, 255, 1);
+  }
+
+  .country-selector .dropdown-item:hover {
+    background-color: rgba(255, 255, 255, 0.075);
+  }
+  .swiper-preview-details,
+  .swiper-preview-details,
+  .related-product-view1,
+  .related-product-view1 {
+    .swiper-button-next,
+    .swiper-button-prev {
+      background: rgba(0, 0, 0, 0.2);
+    }
+  }
+  .review-quote {
+    color: rgba(255, 255, 255, 0.5);
+  }
+  .dropdown-divider {
+    border-top-color: rgba(255, 255, 255, 0.1);
+  }
+}
+/* ######## DARK-STYLES END ######## */

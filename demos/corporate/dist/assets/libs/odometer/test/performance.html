@@ -21,12 +21,12 @@
 </header>
 
 <script>
-  $('.slider').slider({
+  $(".slider").slider({
     value: 4,
     max: 10,
-    change: function(event, ui){
+    change: function (event, ui) {
       updateOdometerCount(Math.pow(2, ui.value));
-    }
+    },
   });
 </script>
 
@@ -34,44 +34,42 @@
 
 <script>
   var odometers = [];
-  var container = document.querySelector('.container');
+  var container = document.querySelector(".container");
 
-  setInterval(function(){
-    for(var i=0; i < odometers.length; i++)
-      odometers[i].update((Math.random() * 10000000)|0);
+  setInterval(function () {
+    for (var i = 0; i < odometers.length; i++) odometers[i].update((Math.random() * 10000000) | 0);
   }, 3000);
 
+  function createOdometer() {
+    var el = document.createElement("div");
 
-  function createOdometer(){
-    var el = document.createElement('div');
-
-    var cont = document.createElement('div');
-    cont.className = 'odometer-container';
+    var cont = document.createElement("div");
+    cont.className = "odometer-container";
     cont.appendChild(el);
     container.appendChild(cont);
 
     var od = new Odometer({
       el: el,
-      value: 0
+      value: 0,
     });
 
     return od;
   }
 
-  function destroyOdometer(od){
+  function destroyOdometer(od) {
     container.removeChild(od.el.parentNode);
   }
 
-  function updateOdometerCount(num){
-    if (num > odometers.length){
-      for(var i=odometers.length; i < num; i++){
+  function updateOdometerCount(num) {
+    if (num > odometers.length) {
+      for (var i = odometers.length; i < num; i++) {
         odometers.push(createOdometer());
       }
-    } else if (num < odometers.length){
-      for(var i=num - 1; i < odometers.length; i++){
+    } else if (num < odometers.length) {
+      for (var i = num - 1; i < odometers.length; i++) {
         destroyOdometer(odometers[i]);
       }
-      odometers.splice(num - 1, (odometers.length - num));
+      odometers.splice(num - 1, odometers.length - num);
     }
   }
 

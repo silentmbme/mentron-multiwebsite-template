@@ -160,6 +160,9 @@ function normalizeHeadMetadata(html) {
       return seoMeta.has(key) ? "" : tag;
     });
   if (/<\/head>/i.test(html)) return html.replace(/<\/head>/i, `${normalized}\n  </head>`);
+  if (/<head\b/i.test(html) && /<body\b/i.test(html)) {
+    return html.replace(/<body\b/i, `${normalized}\n  </head>\n  <body`);
+  }
   if (/<body\b/i.test(html)) return html.replace(/<body\b/i, `<head>\n    ${normalized}\n  </head>\n  <body`);
   return `${normalized}\n${html}`;
 }

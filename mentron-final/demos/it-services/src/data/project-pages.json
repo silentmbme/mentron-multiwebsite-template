@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "multi-site-retail",
+    "sector": "RETAIL & HOSPITALITY",
+    "title": "One dependable setup across 24 locations.",
+    "result": "+42%",
+    "resultLabel": "faster support resolution",
+    "image": "enterprise.png",
+    "imageAlt": "Retail operations and IT colleagues planning a connected setup",
+    "summary": "A growing retail group needed reliable technology in every store without adding more operational complexity.",
+    "challenge": "Different site configurations, repeat support requests and inconsistent network practices made it difficult for local teams to keep trading smoothly.",
+    "approach": "We standardised endpoint setup, improved network visibility and created a clear support route for store teams. Changes were staged around trading hours and documented for local managers.",
+    "outcome": "Store teams now work from a consistent baseline, issues reach the right people sooner and central operations can see where attention is needed.",
+    "metrics": [
+      { "value": "24", "label": "locations aligned" },
+      { "value": "+42%", "label": "faster issue resolution" },
+      { "value": "1", "label": "shared support route" }
+    ]
+  },
+  {
+    "slug": "professional-services-cloud",
+    "sector": "PROFESSIONAL SERVICES",
+    "title": "A cloud move that kept client work moving.",
+    "result": "99.98%",
+    "resultLabel": "service availability, year one",
+    "image": "finance.png",
+    "imageAlt": "Professional services team reviewing a cloud work plan",
+    "summary": "A 380-person advisory firm wanted a more secure, flexible workplace while protecting the client service its reputation depended on.",
+    "challenge": "Teams relied on a mix of older file systems and local servers. Access was inconsistent outside the office, and the business needed a careful transition with clear ownership.",
+    "approach": "We mapped priority workflows, designed a phased cloud migration and strengthened identity and device controls. Team leads received concise guidance before each stage moved.",
+    "outcome": "The firm gained dependable access across locations, stronger account protection and a simpler foundation for collaboration and ongoing support.",
+    "metrics": [
+      { "value": "380", "label": "people supported" },
+      { "value": "99.98%", "label": "service availability" },
+      { "value": "0", "label": "lost workdays during transition" }
+    ]
+  },
+  {
+    "slug": "healthcare-continuity",
+    "sector": "HEALTHCARE & LIFE SCIENCES",
+    "title": "Modern systems, with care teams connected.",
+    "result": "0",
+    "resultLabel": "unplanned interruptions during rollout",
+    "image": "workshop.png",
+    "imageAlt": "Healthcare operations and technology colleagues coordinating a systems update",
+    "summary": "A regional care provider needed to refresh core systems while keeping busy clinical and administrative teams connected.",
+    "challenge": "The existing environment had grown over time. Planned changes needed to respect service hours, protect sensitive access and avoid creating more work for frontline teams.",
+    "approach": "We coordinated discovery with department leads, staged system changes and confirmed access paths before each cutover. Support coverage was increased during key transition windows.",
+    "outcome": "The provider moved to a more consistent environment with clearer ownership, improved access controls and no unplanned interruption during the rollout.",
+    "metrics": [
+      { "value": "4", "label": "care sites coordinated" },
+      { "value": "0", "label": "unplanned rollout interruptions" },
+      { "value": "16 wk", "label": "phased delivery window" }
+    ]
+  },
+  {
+    "slug": "growing-business-it",
+    "sector": "GROWING BUSINESSES",
+    "title": "A growing team, backed by one IT partner.",
+    "result": "41%",
+    "resultLabel": "fewer repeat support requests",
+    "image": "boardroom.png",
+    "imageAlt": "A growing business team planning technology priorities with an IT partner",
+    "summary": "A fast-growing company needed the structure of a capable IT function before it was ready to build one in-house.",
+    "challenge": "New joiners, devices and software were being managed informally. Leadership lacked a joined-up view of risks, priorities and the next investments to make.",
+    "approach": "We introduced a managed support model, documented the environment, tightened account and device setup, then agreed a practical roadmap with leadership.",
+    "outcome": "Staff now have a consistent way to get help, new starters are onboarded more smoothly and the business has a clear sequence for future IT decisions.",
+    "metrics": [
+      { "value": "+41%", "label": "fewer repeat support requests" },
+      { "value": "1", "label": "accountable IT partner" },
+      { "value": "90 days", "label": "to an agreed roadmap" }
+    ]
+  }
+]

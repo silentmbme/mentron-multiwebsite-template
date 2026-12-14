@@ -1,0 +1,53 @@
+/* ######## WIDTH ######## */
+/* Start::minimum width */
+.min-w-fit-content {
+  min-width: fit-content;
+}
+
+.w-20p {
+  width: 20%;
+}
+
+.w-20px {
+  width: 20px;
+}
+
+.w-33p {
+  width: 33%;
+}
+
+.w-30 {
+  width: 30%;
+}
+
+.w-82 {
+  width: 82%;
+}
+
+@media (min-width: 992px) {
+  .w-lg-12p {
+    width: 12% !important;
+  }
+  .w-lg-50 {
+    width: 50% !important;
+  }
+}
+
+.w-55 {
+  width: 50% !important;
+}
+
+.w-lg {
+  min-width: 150px;
+}
+
+.w-100p {
+  width: 100px !important;
+}
+
+.w-lg-30 {
+  width: 30%;
+}
+
+/* End::minimum width */
+/* ######## WIDTH END ######## */

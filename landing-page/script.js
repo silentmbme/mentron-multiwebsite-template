@@ -64,8 +64,8 @@
     const url = `../demos/${slug}/dist/html/index.html`;
     const searchTerms = `${title} ${category} ${description}`.toLowerCase();
     return `<article class="demo-card reveal" data-search="${escapeHtml(searchTerms)}" data-category="${escapeHtml(category)}">
-      <div class="preview" data-preview="${url}">
-        <span class="preview-empty">${escapeHtml(title)}</span>
+      <div class="preview">
+        <img class="preview-image" src="previews/${slug}.jpg" alt="" loading="lazy" decoding="async" />
         <a class="preview-link" href="${url}" target="_blank" rel="noopener" aria-label="Open ${escapeHtml(title)} demo"></a>
       </div>
       <div class="card-body">
@@ -76,26 +76,6 @@
       </div>
     </article>`;
   }).join("") + '<div class="empty-state" id="empty-state">No demos match that search. Try a different term or category.</div>';
-
-  const previewObserver = new IntersectionObserver((entries, observer) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      const box = entry.target;
-      const frame = document.createElement("iframe");
-      frame.className = "preview-frame";
-      frame.src = box.dataset.preview;
-      frame.title = `${box.closest(".demo-card").querySelector("h3").textContent} website preview`;
-      frame.loading = "lazy";
-      frame.setAttribute("tabindex", "-1");
-      frame.setAttribute("aria-hidden", "true");
-      box.append(frame);
-      const resizeFrame = () => { frame.style.transform = `scale(${box.clientWidth / 1440})`; };
-      resizeFrame();
-      new ResizeObserver(resizeFrame).observe(box);
-      observer.unobserve(box);
-    });
-  }, { rootMargin: "240px 0px" });
-  document.querySelectorAll(".preview").forEach((preview) => previewObserver.observe(preview));
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const hasGsap = window.gsap && window.ScrollTrigger && !reduceMotion;

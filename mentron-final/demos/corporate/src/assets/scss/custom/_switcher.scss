@@ -1,0 +1,487 @@
+@use "../variables";
+/* ######## SWITCHER ######## */
+.switcher-icon {
+  position: fixed;
+  height: 45px;
+  width: 55px;
+  background: variables.$dark;
+  color: variables.$custom-white !important;
+  border-start-start-radius: 50px;
+  border-start-end-radius: 0px;
+  border-end-end-radius: 0px;
+  border-end-start-radius: 50px;
+  inset-inline-end: 0;
+  inset-block-start: 30rem;
+  text-align: center;
+  line-height: 2.75;
+  z-index: 99;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  i {
+    font-size: 18px;
+    line-height: 1;
+  }
+}
+
+.cart-icon {
+  position: fixed;
+  height: 45px;
+  width: 55px;
+  background-image: linear-gradient(
+    to right,
+    var(--primary-color) 0%,
+    rgb(var(--secondary-rgb)) 100%
+  );
+  color: #000 !important;
+  border-start-start-radius: 50px;
+  border-start-end-radius: 0px;
+  border-end-end-radius: 0px;
+  border-end-start-radius: 50px;
+  inset-inline-end: 0;
+  inset-block-start: 26.5rem;
+  text-align: center;
+  line-height: 2.75;
+  z-index: 99;
+  outline: none;
+  i {
+    font-size: 18px;
+    line-height: 1;
+  }
+  .cart-badge {
+    padding: 0.25rem;
+    border-radius: 50px;
+    position: absolute;
+    background-color: variables.$custom-white;
+    width: 1.1rem;
+    height: 1.1rem;
+    color: variables.$color;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    inset-block-start: -2px;
+    inset-inline-end: 6px;
+    font-weight: 600;
+  }
+}
+
+/* Start::OffCanvas */
+.offcanvas {
+  background-color: variables.$custom-white;
+  color: variables.$custom-black;
+}
+
+.offcanvas-body {
+  flex-grow: 1;
+  padding: 1rem 1rem;
+  overflow-y: auto;
+}
+
+/* End::OffCanvas */
+
+/* Start::Switcher */
+
+#switcher-canvas {
+  width: 400px;
+  padding-bottom: 5rem !important;
+
+  .offcanvas-body {
+    padding: 1rem;
+    overflow-x: hidden;
+  }
+
+  .canvas-footer {
+    padding: 0.75rem 1.563rem;
+    position: absolute;
+    inset-block-end: 0;
+    width: 100%;
+    background-color: variables.$custom-white;
+    box-shadow: variables.$shadow;
+    border-bottom-left-radius: 0.5rem;
+  }
+
+  .pickr .pcr-button {
+    border-radius: 50%;
+    &::before,
+    &::after {
+      border-radius: 50%;
+    }
+  }
+}
+
+.switcher-style {
+  padding: 0.875rem 1.563rem;
+
+  h6 {
+    margin-block-end: 0.625rem;
+  }
+}
+
+.switch-select {
+  .form-check-label {
+    font-size: 16px;
+    font-weight: 400;
+  }
+
+  &.form-check {
+    margin-block-end: 0;
+    min-height: auto;
+  }
+}
+
+#switcher-canvas .pickr .pcr-button {
+  position: relative;
+  height: 1.65em;
+  width: 1.65em;
+  background-color: variables.$primary;
+}
+.pickr .pcr-button::before {
+  background: none !important;
+}
+.pickr-container-primary .pickr .pcr-button::after,
+.pickr-container-background .pickr .pcr-button::after {
+  content: "\efc5" !important;
+  font-family: remixicon !important;
+  line-height: 2;
+  background: none;
+  top: -3px;
+  z-index: 1;
+  color: #000 !important;
+}
+.theme-colors {
+  &.switcher-style {
+    padding: 0.938rem 1.563rem;
+  }
+
+  .switch-select {
+    .color-input {
+      width: 2rem;
+      height: 2rem;
+      border-radius: 50%;
+      border: 0.188rem solid variables.$light;
+
+      &.color-white {
+        background-color: variables.$white;
+
+        &.form-check-input:checked[type="radio"] {
+          box-shadow: 0 0 0 0.1rem rgba(0, 0, 0, 0.05) !important;
+        }
+      }
+
+      &.color-dark {
+        background-color: variables.$dark;
+
+        &.form-check-input:checked[type="radio"] {
+          box-shadow: 0 0 0 0.1rem rgba(14, 16, 20, 0.2);
+        }
+      }
+
+      &.color-primary {
+        background-color: variables.$primary;
+
+        &.form-check-input:checked[type="radio"] {
+          box-shadow: 0 0 0 0.1rem rgba(var(--primary-rgb), 0.2);
+        }
+      }
+
+      &.color-primary-1 {
+        background-color: rgb(88, 102, 238);
+
+        &.form-check-input:checked[type="radio"] {
+          box-shadow: 0 0 0 0.1rem rgba(88, 102, 238, 0.2);
+        }
+      }
+
+      &.color-primary-2 {
+        background-color: rgb(160, 58, 194);
+
+        &.form-check-input:checked[type="radio"] {
+          box-shadow: 0 0 0 0.1rem rgba(160, 58, 194, 0.2);
+        }
+      }
+
+      &.color-primary-3 {
+        background-color: rgb(59, 145, 73);
+
+        &.form-check-input:checked[type="radio"] {
+          box-shadow: 0 0 0 0.1rem rgba(59, 145, 73, 0.2);
+        }
+      }
+
+      &.color-primary-4 {
+        background-color: rgb(46, 126, 255);
+
+        &.form-check-input:checked[type="radio"] {
+          box-shadow: 0 0 0 0.1rem rgba(46, 126, 255, 0.2);
+        }
+      }
+
+      &.color-primary-5 {
+        background-color: rgb(51, 170, 169);
+
+        &.form-check-input:checked[type="radio"] {
+          box-shadow: 0 0 0 0.1rem rgba(51, 170, 169, 0.2);
+        }
+      }
+
+      &.color-bg-1 {
+        background-color: rgb(21, 1, 123);
+      }
+
+      &.color-bg-2 {
+        background-color: rgb(77, 4, 139);
+      }
+
+      &.color-bg-3 {
+        background-color: rgb(39, 60, 42);
+      }
+
+      &.color-bg-4 {
+        background-color: rgb(12, 73, 170);
+      }
+
+      &.color-bg-5 {
+        background-color: rgb(2, 109, 150);
+      }
+    }
+
+    .form-check-input:checked[type="radio"] {
+      background-image: none;
+    }
+
+    .form-check-input:focus {
+      box-shadow: none;
+    }
+
+    .form-check-input:active {
+      filter: brightness(100%);
+    }
+  }
+}
+
+.switcher-style-head {
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-block-end: 0;
+  padding: 0.313rem 0.625rem;
+  color: variables.$color-dark;
+  background-color: variables.$light;
+  border-radius: 0.3rem;
+
+  .switcher-style-description {
+    float: variables.$float-end;
+    font-size: 0.625rem;
+    background-color: rgba(var(--secondary-rgb), 0.2);
+    color: variables.$secondary;
+    padding: 0.125rem 0.313rem;
+    border-radius: 0.3rem;
+  }
+}
+
+.theme-container-primary,
+.theme-container-background {
+  button {
+    display: none;
+  }
+}
+
+.form-check-input {
+  background-color: variables.$custom-white;
+  &:checked {
+    background-color: variables.$primary;
+    border-color: variables.$primary;
+  }
+}
+
+/* End::Switcher */
+
+/* Start::Buynow */
+.buynow .money-bag,
+.free-img {
+  margin: 0 auto;
+  display: block;
+  margin-top: -20px;
+}
+
+.buynow .dropdown-item {
+  display: block;
+  width: 100%;
+  padding: 0.45rem 0.8rem;
+  clear: both;
+  font-weight: 400;
+  color: #576074;
+  text-align: inherit;
+  white-space: nowrap;
+  background-color: transparent;
+  border: 0;
+  font-size: 15px;
+}
+.buynow .dropdown-item:hover {
+  background-color: #f5f4ff !important;
+}
+.buynow .btn {
+  padding: 0.375rem 0.75rem;
+}
+.buynow .dropdown-menu {
+  border-radius: 5px !important;
+  background-color: #ffffff;
+  border: 1px solid #ffffff8a;
+  box-shadow: 0 0px 90px rgb(155 153 153 / 48%) !important;
+}
+.buynow .card-block {
+  border: 1px solid rgb(231 229 245 / 11%) !important;
+  box-shadow: 0 0.15rem 1.75rem 0 rgb(255 255 255 / 6%);
+  top: 0;
+  bottom: 0;
+  background: #6a1cbb69;
+  left: 0;
+  border-radius: 7px;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset-inline-end: 0;
+  bottom: 0;
+  inset-inline-start: 0;
+}
+
+@media (max-width: 480px) {
+  .buynow .card .btn {
+    display: initial !important;
+  }
+}
+.buynow.modal .btn-close:focus {
+  box-shadow: none;
+}
+.buynow .modal-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  pointer-events: auto;
+  background-color: #000000a8;
+  background-clip: padding-box;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 1rem;
+  outline: 0;
+}
+
+.buynow .modal-dialog .image-top {
+  margin-top: -10px !important;
+}
+.buynow .modal-dialog .card-block {
+  background: #6a1cbbbf;
+}
+.buynow .regular-license {
+  z-index: 9;
+}
+.border-0 {
+  border: 0px !important;
+}
+.modal .modal-header {
+  padding: 10px 20px;
+}
+@media (max-width: 480px) {
+  .buynow .modal-dialog .modal-body {
+    margin: 15px;
+  }
+}
+.buynow .modal-dialog .btn-close {
+  position: absolute;
+  float: right;
+  margin-right: auto;
+  right: 33px;
+  top: 30px;
+  padding: 7px;
+  background-image: none;
+  border: 1px solid #ffffff47;
+  border-radius: 5px;
+  line-height: 0;
+}
+.buynow .modal-dialog .btn-close span {
+  color: variables.$custom-white;
+  font-size: 24px;
+  padding: 9px 0px;
+  line-height: 0.55;
+}
+.lh-xs {
+  line-height: 0.75 !important;
+  margin-top: 6px;
+}
+.buynow .license-view {
+  text-align: center;
+  text-decoration: underline;
+}
+.buynow .license-view a {
+  padding: 10px;
+  border-radius: 5px;
+}
+.buynow .license-view a:hover {
+  padding: 10px;
+  background-color: rgb(255 255 255 / 12%);
+  border-radius: 5px;
+}
+.buynow .modal-backdrop {
+  background-color: #000000b8;
+}
+.buynow .card-body.imag-list {
+  overflow: visible;
+}
+.buynow .imag-list {
+  position: relative;
+  content: "";
+  left: 0;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: cover !important;
+  width: 100%;
+  height: 100%;
+  border-radius: 7px;
+  overflow: hidden;
+  z-index: 1;
+}
+.buynow .imag-list::before {
+  content: "";
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  top: 0;
+  left: 0;
+  right: 0;
+  border-radius: 7px;
+  position: absolute;
+  background: #6a1cbb82;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+.buynow .modal-content {
+  z-index: 0;
+  border: 0px #000 solid !important;
+}
+.buynow .modal-content::before {
+  content: "";
+  content: "";
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  top: 0;
+  left: 0;
+  right: 0;
+  border-radius: 1rem;
+  position: absolute;
+  background: #000000b3;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+.buynow .Licenses-img {
+  border: 1px solid #ffffff2e;
+  border-radius: 7px;
+}
+.modal.buynow .modal-body .card {
+  background: transparent;
+}
+/* End::Buynow */
+/* ######## SWITCHER END ######## */

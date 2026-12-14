@@ -1,0 +1,23 @@
+:root {
+  --as-ink: #19182a;
+  --as-muted: #747389;
+  --as-paper: #fff;
+  --as-lilac: #f4f1ff;
+  --as-lilac-2: #e9e5ff;
+  --as-violet: #7555e9;
+  --as-violet-dark: #5c3bd1;
+  --as-pink: #f49f9d;
+  --as-peach: #fff0e9;
+  --as-line: #e9e7f1;
+  --as-deep: #211942;
+  --as-accent: var(--as-violet);
+  --as-accent-strong: var(--as-violet-dark);
+  --as-accent-2: var(--as-pink);
+  --as-accent-soft: var(--as-lilac);
+  --as-surface: var(--as-paper);
+  --as-surface-2: #fbfaff;
+  --as-text: var(--as-ink);
+  --as-border: var(--as-line);
+  --as-font: "Inter", "Aptos", "Segoe UI", sans-serif;
+  --as-shadow: 0 24px 70px rgba(67, 52, 125, 0.12);
+}

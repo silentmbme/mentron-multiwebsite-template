@@ -1,0 +1,232 @@
+@use "../variables";
+/* ######## RTL ######## */
+[dir="rtl"] {
+  .tab-style-3 {
+    .nav .nav-item {
+      &:first-child {
+        .card {
+          border-radius: 0 0.3rem 0.3rem 0;
+        }
+      }
+      &:last-child {
+        .card {
+          border-radius: 0.3rem 0 0 0.3rem;
+        }
+      }
+    }
+  }
+  .table {
+    margin-inline-end: 1px;
+  }
+  .TeamContainer .swiper-button-next:after {
+    font-family: "feather";
+    content: "\e92e";
+  }
+  .TeamContainer .swiper-button-prev:after {
+    font-family: "feather";
+    content: "\e92f";
+  }
+  [type="email"],
+  [type="number"],
+  [type="tel"],
+  [type="url"] {
+    direction: rtl;
+  }
+
+  @media (min-width: 992px) {
+    &[data-nav-layout="horizontal"]
+      .app-sidebar
+      .slide.has-sub
+      .slide-menu.child1 {
+      right: 0;
+      left: inherit !important;
+    }
+
+    &[data-nav-layout="horizontal"] .app-sidebar .slide-menu::before {
+      transform: rotate(-45deg);
+    }
+  }
+
+  .ribbone span {
+    transform: rotate(45deg);
+  }
+  .patterns-7 {
+    transform: rotate(270deg);
+  }
+  .patterns-8.sub-pattern-1 {
+    transform: rotate(0deg);
+  }
+
+  .patterns-8 {
+    &.sub-pattern-4 {
+      transform: rotate(180deg);
+    }
+    &.sub-pattern-5 {
+      transform: rotate(0deg);
+    }
+  }
+
+  .patterns-2 {
+    transform: rotate(180deg);
+  }
+  .patterns-8,
+  .patterns-6 {
+    transform: rotate(270deg);
+  }
+
+  .transform-rotate-180 {
+    transform: rotate(90deg);
+  }
+
+  .categories-dropdowns ul::before {
+    transform: rotate(-45deg);
+  }
+
+  .feature-card-5::after {
+    transform: translateX(50%);
+  }
+
+  .patterns-1 {
+    transform: rotate(0deg);
+  }
+
+  .banner-arrow-down::after {
+    transform: translateX(50%) rotate(-45deg);
+  }
+
+  .feature-card-7 {
+    &::before {
+      transform: translateX(50%) translateZ(-1px);
+    }
+    &::after {
+      transform: translateX(50%) translateZ(-2px);
+    }
+  }
+
+  .custom-card-1,
+  .custom-card-2 {
+    &:before {
+      transform: rotate(-45deg);
+    }
+  }
+
+  .blog-reply::before {
+    transform: rotate(-45deg);
+  }
+
+  .patterns-8.sub-pattern-3 {
+    transform: rotate(180deg);
+  }
+
+  .choices {
+    direction: rtl;
+  }
+
+  .choices[data-type*="select-one"]:after {
+    left: 11.5px;
+    right: inherit;
+  }
+  .choices[data-type*="select-one"] .choices__button {
+    right: inherit;
+    left: 0;
+    margin-left: 25px;
+    margin-right: inherit;
+  }
+
+  .footer-icon .list-item::before,
+  .fe-chevron-right,
+  .fe-arrow-right,
+  .bi-arrow-right::before {
+    transform: rotate(180deg);
+  }
+  .bi-chevron-right::before {
+    content: "\f284";
+  }
+  .bi-text-indent-left::before {
+    content: "\f5c6";
+  }
+  .feature-card-11:hover .icon {
+    transform: rotate(-45deg);
+  }
+  .bxs-quote-alt-left:before {
+    content: "\ee33";
+  }
+  .bxs-quote-alt-right:before {
+    content: "\ee32";
+  }
+  .fe-chevrons-right:before {
+    content: "\e932";
+  }
+
+  .fe-phone,
+  .card-stats::before,
+  .feature-hover-card::before,
+  .bx-send,
+  .ecommerce-landing .carousel-control-next-icon,
+  .ecommerce-landing .carousel-control-prev-icon {
+    transform: scaleX(-1);
+  }
+
+  .bx-chevrons-right:before {
+    content: "\ea21";
+  }
+
+  .banner-6::before {
+    inset-inline-end: -64%;
+    transform: skewY(42deg);
+  }
+
+  .patterns-14 {
+    inset-inline-start: -114px;
+    transform: rotate(358deg);
+  }
+
+  .accordion-style-1 .accordion-button::after {
+    content: "\e92e";
+  }
+  .accordion-style-1 .accordion-button:not(.collapsed)::after {
+    content: "\e92d";
+  }
+
+  .feature-card-15.bg-image {
+    background-image: radial-gradient(
+      circle at 10% 10%,
+      variables.$primary-005 9.5%,
+      transparent -4%
+    );
+  }
+
+  .card-style-2 .btns-container-1 {
+    transform: translate(50%, -50%);
+  }
+
+  .fe-arrow-right-circle:before {
+    content: "\e910";
+  }
+
+  .swiper {
+    direction: ltr;
+  }
+  .swiper {
+    .swiper-slide {
+      direction: rtl;
+    }
+  }
+
+  .patterns-15 {
+    transform: rotate(-90deg);
+  }
+  .bx-right-arrow-alt:before {
+    content: "\eaff";
+  }
+  .bx-chevron-right:before {
+    content: "\ea1a";
+  }
+  .ri-arrow-right-fill:before {
+    content: "\ea5f";
+  }
+  .ri-arrow-right-s-line:before {
+    content: "\ea64";
+  }
+}
+/* ######## RTL END ######## */

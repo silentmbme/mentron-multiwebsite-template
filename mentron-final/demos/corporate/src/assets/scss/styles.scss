@@ -1,0 +1,50 @@
+
+
+/* ######## BOOTSTRAP ######## */
+@forward "bootstrap/accordion";
+@forward "bootstrap/alerts";
+@forward "bootstrap/buttons";
+@forward "bootstrap/cards";
+@forward "bootstrap/carousel";
+@forward "bootstrap/dropdown";
+@forward "bootstrap/forms";
+@forward "bootstrap/modal";
+@forward "bootstrap/nav";
+@forward "bootstrap/pagination";
+@forward "bootstrap/table";
+@forward "bootstrap/tabs";
+@forward "bootstrap/tooltip";
+
+/* ######## CUSTOM ######## */
+@forward "custom/customs";
+@forward "custom/header";
+@forward "custom/image";
+@forward "custom/plugins";
+@forward "custom/switcher";
+@forward "custom/pages";
+@forward "custom/corporate-home";
+
+/* ######## LAYOUT ######## */
+@forward "layouts/horizontal";
+@forward "layouts/vertical";
+@forward "layouts/menu_hover";
+
+/* ######## SWITCHER-STYLES ######## */
+@forward "switcher-styles/boxed";
+@forward "switcher-styles/dark-styles";
+@forward "switcher-styles/rtl";
+
+/* ######## UTILITIES ######## */
+@forward "util/avatars";
+@forward "util/background";
+@forward "util/border";
+@forward "util/extras";
+@forward "util/margin";
+@forward "util/opacity";
+@forward "util/padding";
+@forward "util/typography";
+@forward "util/width";
+
+/* ######## FONT ######## */
+// Fonts used by the corporate demo theme.
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300..800&family=Plus+Jakarta+Sans:wght@400..800&display=swap");

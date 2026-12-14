@@ -1,0 +1,55 @@
+@use "../variables";
+/* ######## BOXED ######## */
+[data-width="boxed"] {
+  @media (min-width: 1400px) {
+    body {
+      background-color: variables.$black-1;
+    }
+    // .container {
+    //     max-width: 1150px;
+    // }
+    .error-bg {
+      .page {
+        width: 100%;
+      }
+    }
+    .page {
+      width: 85% !important;
+      margin: 0 auto;
+      position: relative;
+      box-shadow: 0 0 1rem variables.$black-1;
+      background-color: variables.$background;
+
+      .app-header {
+        width: 85%;
+        margin: 0 auto;
+      }
+    }
+
+    #scroll-shell {
+      width: 85% !important;
+      margin: 0 auto;
+      background-color: var(--default-body-bg-color);
+    }
+
+    &[page-style="classic"] {
+      .page {
+        background-color: variables.$custom-white;
+      }
+
+      .card {
+        box-shadow: none;
+      }
+    }
+
+    .custom-card .navbar-expand-xxl .navbar-collapse {
+      flex-wrap: wrap;
+    }
+
+    &[data-nav-layout="horizontal"] .sticky.sticky-pin .app-sidebar {
+      width: 85% !important;
+    }
+  }
+}
+
+/* ######## BOXED END ######## */

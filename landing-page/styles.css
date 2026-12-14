@@ -101,8 +101,7 @@ h1 em { color: var(--lime); font-family: var(--serif); font-weight: 500; letter-
 .demo-card[hidden] { display: none; }
 .preview { position: relative; aspect-ratio: 1.55; overflow: hidden; background: linear-gradient(140deg, #e9eee4, #d9dfd7); }
 .preview::before { position: absolute; z-index: 1; inset: 0; border-bottom: 1px solid #1f2d2014; background: linear-gradient(180deg, #10191424, transparent 15%); content: ""; pointer-events: none; }
-.preview-frame { position: absolute; inset: 0; width: 1440px; height: 930px; transform-origin: top left; border: 0; background: #fff; pointer-events: none; }
-.preview-empty { position: absolute; inset: 30px; display: grid; place-items: center; color: #89958b; font: 18px var(--serif); }
+.preview-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .preview-link { position: absolute; z-index: 3; inset: 0; }
 .card-body { padding: 16px 17px 17px; }
 .card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
@@ -380,8 +379,8 @@ body { font-size: 16px; }
 .open-link:hover i, .review-card a:hover i, .footer a:hover i { color: #87ad20; }
 .filter:focus-visible, .button:focus-visible, .top-links a:focus-visible, .open-link:focus-visible,
 .review-card a:focus-visible, .footer a:focus-visible, .menu-toggle:focus-visible { outline: 3px solid #91b633; outline-offset: 3px; }
-.preview-frame { transition: filter .35s ease; }
-.demo-card:hover .preview-frame { filter: saturate(1.08) contrast(1.02); }
+.preview-image { transition: filter .35s ease; }
+.demo-card:hover .preview-image { filter: saturate(1.08) contrast(1.02); }
 
 @media (max-width: 680px) {
   body { font-size: 15px; }

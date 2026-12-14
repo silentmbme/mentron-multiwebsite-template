@@ -1,0 +1,108 @@
+[
+  {
+    "slug": "primary",
+    "title": "Everyday health visits",
+    "eyebrow": "01 / EVERYDAY HEALTH",
+    "shortTitle": "Everyday health",
+    "lead": "A calm, practical place to talk through what you are noticing and decide what would help next.",
+    "description": "Explore Mentron Care's illustrative everyday health visits for questions, check-ins and practical care plans.",
+    "icon": "ri-stethoscope-line",
+    "careValue": "Everyday health visit",
+    "intro": "Health questions rarely arrive one at a time. A first conversation gives you space to describe the full picture, understand your options and leave with a useful next step.",
+    "moments": [
+      { "icon": "ri-chat-voice-line", "title": "A question you cannot place", "text": "Talk through a new concern, a change you have noticed or something that has been on your mind." },
+      { "icon": "ri-file-list-3-line", "title": "A plan you can understand", "text": "Review options in plain language and decide what to do now, what to watch and when to follow up." },
+      { "icon": "ri-refresh-line", "title": "A check-in that keeps pace", "text": "Return to the conversation when your symptoms, priorities or circumstances change." }
+    ],
+    "steps": [
+      { "title": "Share the context", "text": "Tell us what changed and what you would like to understand." },
+      { "title": "Explore the options", "text": "Your clinician helps make sense of the information and possible next moves." },
+      { "title": "Choose a next step", "text": "Leave with a clear plan that fits your day-to-day life." }
+    ],
+    "faqs": [
+      { "question": "What can I bring to an everyday health visit?", "answer": "Bring the question you have, any relevant history you know and the things you would like to feel clearer about. You do not need to prepare a perfect summary." },
+      { "question": "Can this be a virtual visit?", "answer": "Some conversations can happen virtually. The appointment team can help you choose a format that suits the topic and your preference." },
+      { "question": "What happens after the visit?", "answer": "You will review the agreed next step with your clinician and discuss whether a follow-up conversation would be useful." }
+    ],
+    "related": [{ "slug": "prevention", "title": "Preventive check-ins" }, { "slug": "continuity", "title": "Ongoing care plans" }]
+  },
+  {
+    "slug": "wellbeing",
+    "title": "Mental health support",
+    "eyebrow": "02 / WELLBEING",
+    "shortTitle": "Mental wellbeing",
+    "lead": "A thoughtful conversation can help you understand what you are experiencing and what support may fit.",
+    "description": "Explore Mentron Care's illustrative mental health support service for thoughtful conversations and clear next steps.",
+    "icon": "ri-mental-health-line",
+    "careValue": "Mental health support",
+    "intro": "You do not have to wait until everything feels overwhelming to ask for support. Start where you are, in a space designed for honesty, context and small useful steps.",
+    "moments": [
+      { "icon": "ri-emotion-line", "title": "Make space for how you feel", "text": "Talk openly about stress, mood, sleep, focus or changes that are affecting everyday life." },
+      { "icon": "ri-compass-3-line", "title": "Find a direction", "text": "Together, identify patterns and possible supports without forcing a one-size-fits-all answer." },
+      { "icon": "ri-seedling-line", "title": "Build a steadier rhythm", "text": "Keep the plan practical with check-ins and steps you can return to between visits." }
+    ],
+    "steps": [{ "title": "Start with your experience", "text": "There is no perfect way to describe how you feel. Begin with what feels most present." }, { "title": "Make sense together", "text": "Your clinician helps organise the conversation and consider support options." }, { "title": "Keep the next step manageable", "text": "Choose one useful action and a time to check in again if you need it." }],
+    "faqs": [{ "question": "Do I need a diagnosis before I reach out?", "answer": "No. You can begin with a conversation about what you are noticing and what support you are looking for." }, { "question": "Can I request a virtual conversation?", "answer": "Virtual appointments may be appropriate for many wellbeing conversations. The team can help confirm the best format." }, { "question": "Will my conversation stay private?", "answer": "This is a concept demonstration. In a real clinic, privacy and consent practices would be explained before care begins." }],
+    "related": [{ "slug": "continuity", "title": "Ongoing care plans" }, { "slug": "virtual", "title": "Virtual consultations" }]
+  },
+  {
+    "slug": "prevention",
+    "title": "Preventive check-ins",
+    "eyebrow": "03 / PREVENTION",
+    "shortTitle": "Preventive care",
+    "lead": "Give future health a little attention today with a considered, personal check-in.",
+    "description": "Explore Mentron Care's illustrative preventive check-ins for screenings, healthy habits and early questions.",
+    "icon": "ri-heart-pulse-line",
+    "careValue": "Preventive check-in",
+    "intro": "Prevention is not a checklist. It is an opportunity to notice what matters to you now and build a realistic way to care for it over time.",
+    "moments": [{ "icon": "ri-search-eye-line", "title": "Review the bigger picture", "text": "Bring together habits, history and questions that deserve a closer look." }, { "icon": "ri-pulse-line", "title": "Choose what is useful", "text": "Prioritise the checks and changes that make sense for your current stage of life." }, { "icon": "ri-calendar-check-line", "title": "Create a rhythm", "text": "Set a follow-up point so prevention has a place in the calendar, not just good intentions." }],
+    "steps": [{ "title": "Map your priorities", "text": "Share what you want to protect, improve or understand." }, { "title": "Review the options", "text": "Discuss screenings, habits and a plan that is relevant to you." }, { "title": "Set a follow-up", "text": "Leave with a clear point to revisit progress and questions." }],
+    "faqs": [{ "question": "When should I book a preventive check-in?", "answer": "You can use a check-in when you want to review your health priorities or make time for questions that have been easy to postpone." }, { "question": "Will every screening be included?", "answer": "The appropriate options depend on your context. A clinician can help you understand what is relevant to discuss." }, { "question": "Can I combine prevention with another visit?", "answer": "Sometimes. Tell the team what you hope to cover so the visit can be planned thoughtfully." }],
+    "related": [{ "slug": "primary", "title": "Everyday health visits" }, { "slug": "family", "title": "Family care" }]
+  },
+  {
+    "slug": "family",
+    "title": "Family care",
+    "eyebrow": "04 / FAMILY",
+    "shortTitle": "Family care",
+    "lead": "Support for changing needs across life stages, with a care team that listens to the whole picture.",
+    "description": "Explore Mentron Care's illustrative family care service for changing needs across life stages.",
+    "icon": "ri-user-heart-line",
+    "careValue": "Family care",
+    "intro": "When care involves a family, the context matters. We make room for individual needs, shared questions and the practical details that shape support at home.",
+    "moments": [{ "icon": "ri-group-line", "title": "Support more than one perspective", "text": "Make space for the person receiving care and the people helping them navigate it." }, { "icon": "ri-home-heart-line", "title": "Fit the plan to real life", "text": "Talk about routines, responsibilities and what can work at home." }, { "icon": "ri-links-line", "title": "Keep everyone connected", "text": "Create clear next steps so the right people know how to support the plan." }],
+    "steps": [{ "title": "Share the family context", "text": "Tell us what is changing and who needs to be part of the conversation." }, { "title": "Shape the support", "text": "Work through options that respect individual needs and shared routines." }, { "title": "Agree who does what", "text": "Leave with roles, follow-up and a plan everyone can understand." }],
+    "faqs": [{ "question": "Can a family member join the visit?", "answer": "A support person may be welcome when it helps the conversation. The team can discuss consent and practical details first." }, { "question": "Does family care cover different ages?", "answer": "This concept service is designed around support across life stages. A real clinic would confirm the scope and referrals available." }, { "question": "Can each person have a separate conversation?", "answer": "Separate conversations can be useful when personal context needs room. Discuss the best structure when booking." }],
+    "related": [{ "slug": "primary", "title": "Everyday health visits" }, { "slug": "continuity", "title": "Ongoing care plans" }]
+  },
+  {
+    "slug": "virtual",
+    "title": "Virtual consultations",
+    "eyebrow": "05 / VIRTUAL",
+    "shortTitle": "Virtual visits",
+    "lead": "Connect with a clinician from a place that works for you when a remote visit is appropriate.",
+    "description": "Explore Mentron Care's illustrative virtual consultation service for flexible, thoughtful conversations.",
+    "icon": "ri-video-chat-line",
+    "careValue": "Virtual consultation",
+    "intro": "A useful visit can happen in more than one place. Virtual care gives you a considered way to connect when an online conversation is the right fit.",
+    "moments": [{ "icon": "ri-wifi-line", "title": "Meet from your space", "text": "Choose a setting that helps you feel comfortable and present for the conversation." }, { "icon": "ri-time-line", "title": "Keep the day moving", "text": "Reduce travel and make room for care around the rest of your responsibilities." }, { "icon": "ri-device-line", "title": "Stay connected", "text": "Use the same clear, human conversation to decide what happens next." }],
+    "steps": [{ "title": "Choose a format", "text": "Tell us whether a virtual visit would make care easier for you." }, { "title": "Join the conversation", "text": "Use the secure appointment details shared with you before the visit." }, { "title": "Confirm the follow-through", "text": "Review your plan and any next contact before you sign off." }],
+    "faqs": [{ "question": "Is every appointment available virtually?", "answer": "Some topics are better handled in person. The care team can help decide what format is suitable." }, { "question": "What do I need for a virtual visit?", "answer": "A private space, a supported device and a reliable connection are helpful. The appointment details would include any technical guidance." }, { "question": "Can I switch to an in-person visit?", "answer": "If the conversation needs a different format, discuss it with the team so the next step can be adjusted." }],
+    "related": [{ "slug": "wellbeing", "title": "Mental health support" }, { "slug": "continuity", "title": "Ongoing care plans" }]
+  },
+  {
+    "slug": "continuity",
+    "title": "Ongoing care plans",
+    "eyebrow": "06 / CONTINUITY",
+    "shortTitle": "Ongoing support",
+    "lead": "Stay connected with follow-up that can change as your needs do.",
+    "description": "Explore Mentron Care's illustrative ongoing care plans for clear follow-up and steady support.",
+    "icon": "ri-community-line",
+    "careValue": "Ongoing care plan",
+    "intro": "Care should not stop at the end of a visit. A simple follow-up rhythm keeps your questions visible and your plan useful as life changes.",
+    "moments": [{ "icon": "ri-calendar-schedule-line", "title": "Know when to check in", "text": "Choose a follow-up rhythm that gives you support without adding unnecessary appointments." }, { "icon": "ri-line-chart-line", "title": "Notice what changes", "text": "Review what is helping, what is different and what needs a new look." }, { "icon": "ri-hand-heart-line", "title": "Keep the plan human", "text": "Adjust care around your priorities so it continues to fit the person, not just the notes." }],
+    "steps": [{ "title": "Set the baseline", "text": "Agree on what you are working toward and what to pay attention to." }, { "title": "Check in with purpose", "text": "Use follow-up time to review progress, questions and new context." }, { "title": "Adapt as needed", "text": "Keep, change or close the plan when it has done what you need." }],
+    "faqs": [{ "question": "How often would follow-up happen?", "answer": "The rhythm depends on your needs and the plan you agree with your clinician. It can be adjusted over time." }, { "question": "Can ongoing care include virtual visits?", "answer": "Virtual follow-up may be useful when it is appropriate for the topic and your preference." }, { "question": "Can I pause the plan?", "answer": "You can discuss changing or pausing follow-up with the care team so the next step is clear." }],
+    "related": [{ "slug": "primary", "title": "Everyday health visits" }, { "slug": "wellbeing", "title": "Mental health support" }]
+  }
+]

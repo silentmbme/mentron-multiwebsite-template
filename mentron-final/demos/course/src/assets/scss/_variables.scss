@@ -1,0 +1,25 @@
+$cn-ink: #162d29;
+$cn-muted: #64736d;
+$cn-green: #174d45;
+$cn-green-deep: #103b35;
+$cn-lime: #d7ee72;
+$cn-sage: #edf3e8;
+$cn-cream: #faf9f4;
+$cn-paper: #ffffff;
+$cn-line: #dce4db;
+$cn-orange: #e99358;
+$cn-body: "Inter Local", Inter, Arial, sans-serif;
+
+:root {
+  --cn-ink: #{$cn-ink};
+  --cn-muted: #{$cn-muted};
+  --cn-green: #{$cn-green};
+  --cn-green-deep: #{$cn-green-deep};
+  --cn-lime: #{$cn-lime};
+  --cn-sage: #{$cn-sage};
+  --cn-cream: #{$cn-cream};
+  --cn-paper: #{$cn-paper};
+  --cn-line: #{$cn-line};
+  --cn-orange: #{$cn-orange};
+  --cn-body: #{$cn-body};
+}
