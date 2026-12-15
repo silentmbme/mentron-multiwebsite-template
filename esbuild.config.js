@@ -54,6 +54,8 @@ function expandIncludes(source, partialDir, stack = []) {
 }
 
 function normalizeHeadMetadata(html) {
+  const chatWidgetOrganization = "306bb946-52a1-41b9-b90e-10b8ce8a48c2";
+  const chatWidgetScript = `<script type="module" async src="https://sramatech.com/build/chat-widget.js" data-organization="${chatWidgetOrganization}"></script>`;
   const titleTags = [...html.matchAll(/<title\b[^>]*>[\s\S]*?<\/title>/gi)].map(
     (match) => match[0],
   );
@@ -154,17 +156,35 @@ function normalizeHeadMetadata(html) {
     meta("twitter:description", descriptionText),
   ].join("\n    ");
   html = html
+    .replace(
+      new RegExp(
+        `<script\\b[^>]*\\bdata-organization\\s*=\\s*(["'])${chatWidgetOrganization}\\1[^>]*>[\\s\\S]*?<\\/script>`,
+        "gi",
+      ),
+      "",
+    )
     .replace(/<title\b[^>]*>[\s\S]*?<\/title>/gi, "")
     .replace(seoPattern, (tag) => {
       const key = attr(tag, "name").toLowerCase() || attr(tag, "property").toLowerCase();
       return seoMeta.has(key) ? "" : tag;
     });
-  if (/<\/head>/i.test(html)) return html.replace(/<\/head>/i, `${normalized}\n  </head>`);
+  if (/<\/head>/i.test(html))
+    return html.replace(
+      /<\/head>/i,
+      `${normalized}\n    ${chatWidgetScript}\n  </head>`,
+    );
   if (/<head\b/i.test(html) && /<body\b/i.test(html)) {
-    return html.replace(/<body\b/i, `${normalized}\n  </head>\n  <body`);
+    return html.replace(
+      /<body\b/i,
+      `${normalized}\n    ${chatWidgetScript}\n  </head>\n  <body`,
+    );
   }
-  if (/<body\b/i.test(html)) return html.replace(/<body\b/i, `<head>\n    ${normalized}\n  </head>\n  <body`);
-  return `${normalized}\n${html}`;
+  if (/<body\b/i.test(html))
+    return html.replace(
+      /<body\b/i,
+      `<head>\n    ${normalized}\n    ${chatWidgetScript}\n  </head>\n  <body`,
+    );
+  return `${normalized}\n${chatWidgetScript}\n${html}`;
 }
 
 async function copyLibraries() {
